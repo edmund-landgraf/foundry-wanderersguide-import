@@ -6,7 +6,7 @@ import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
-import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers } from "./mapping.js";
+import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -1058,9 +1058,112 @@ export function sameThing(entry, item) {
 }
 export class InjectedFailure extends Error {}
 
+const nextMappedId = (map, id) => (typeof id === "string" && map.has(id) ? map.get(id) : id);
+
+/** Rewrite embedded-item links that point at an id this batch had to change. */
+export function rewriteItemIdLinks(data, map) {
+  if (!data || !map?.size) return;
+  const system = data.system;
+  if (system) {
+    if (typeof system.containerId === "string") system.containerId = nextMappedId(map, system.containerId);
+    if (typeof system.location === "string") system.location = nextMappedId(map, system.location);
+    else if (typeof system.location?.value === "string") system.location.value = nextMappedId(map, system.location.value);
+    for (const rule of system.rules ?? []) {
+      if (typeof rule?.selection === "string") rule.selection = nextMappedId(map, rule.selection);
+      for (const [key, value] of Object.entries(rule?.preselectChoices ?? {})) rule.preselectChoices[key] = nextMappedId(map, value);
+    }
+  }
+  const pf2e = data.flags?.pf2e;
+  if (pf2e?.grantedBy && typeof pf2e.grantedBy.id === "string") pf2e.grantedBy.id = nextMappedId(map, pf2e.grantedBy.id);
+  for (const grant of Object.values(pf2e?.itemGrants ?? {})) if (typeof grant?.id === "string") grant.id = nextMappedId(map, grant.id);
+  for (const [key, value] of Object.entries(pf2e?.rulesSelections ?? {})) pf2e.rulesSelections[key] = nextMappedId(map, value);
+}
+
+/**
+ * Foundry 14.371 rejects create with keepId when that _id is already in the parent collection.
+ * `taken` is every id already on the actor plus ids claimed earlier in this batch.
+ * An id that another doc in the batch still uses is left in place; only the duplicate is minted.
+ * An id nobody in the batch keeps is remapped, and links follow it.
+ * `randomID` must be foundry.utils.randomID so the new value is a valid 16-character id.
+ * Mutates `docs`. Returns old id -> new id for ids that moved and were not kept.
+ */
+export function retargetTakenIds(docs, taken, randomID) {
+  const used = new Set(taken ?? []);
+  const map = new Map();
+  for (const d of docs ?? []) {
+    if (!d?._id) continue;
+    if (!used.has(d._id)) { used.add(d._id); continue; }
+    const previous = d._id;
+    let next;
+    do { next = randomID(); } while (!next || used.has(next));
+    d._id = next;
+    used.add(next);
+    if (!(docs ?? []).some((other) => other._id === previous)) map.set(previous, next);
+  }
+  for (const d of docs ?? []) rewriteItemIdLinks(d, map);
+  return map;
+}
+
+/** Point not-yet-created plan rows at ids rewritten by retargetTakenIds. */
+function retargetPlannedIds(matched, map) {
+  if (!map?.size) return;
+  for (const e of matched ?? []) {
+    if (e.entryId) e.entryId = nextMappedId(map, e.entryId);
+    const data = e.data;
+    if (!data) continue;
+    if (data._id) data._id = nextMappedId(map, data._id);
+    rewriteItemIdLinks(data, map);
+  }
+}
+
+const PORTRAIT_MIME_EXT = { "image/jpeg": "jpg", "image/jpg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif", "image/svg+xml": "svg", "image/bmp": "bmp", "image/tiff": "tiff", "image/avif": "avif", "image/apng": "apng" };
+
+/** File extension for bytes Foundry will accept. Null when the body is not a known image. */
+export function extensionFromImageBytes(bytes, mime) {
+  const fromMime = PORTRAIT_MIME_EXT[String(mime ?? "").split(";")[0].trim().toLowerCase()];
+  if (fromMime) return fromMime;
+  const b = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes ?? []);
+  if (b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return "png";
+  if (b[0] === 0xff && b[1] === 0xd8) return "jpg";
+  if (b[0] === 0x47 && b[1] === 0x49 && b[2] === 0x46) return "gif";
+  if (b.length >= 12 && b[0] === 0x52 && b[1] === 0x49 && b[2] === 0x46 && b[3] === 0x46 && b[8] === 0x57 && b[9] === 0x45 && b[10] === 0x42 && b[11] === 0x50) return "webp";
+  if (b.length >= 12 && b[4] === 0x66 && b[5] === 0x74 && b[6] === 0x79 && b[7] === 0x70 && b[8] === 0x61 && b[9] === 0x76 && b[10] === 0x69 && (b[11] === 0x66 || b[11] === 0x73)) return "avif";
+  return null;
+}
+
+/**
+ * Copy an extensionless portrait (Google thumbnails, and similar) into the world's Data folder.
+ * Google thumbnail hosts often omit CORS headers, so this fetch fails in the browser and the caller
+ * falls back to the default image. Returns a Foundry path such as `wg-avatars/81.jpg`, or null.
+ */
+export async function localizePortrait(wgId, url) {
+  const FP = globalThis.foundry?.applications?.apps?.FilePicker ?? globalThis.FilePicker;
+  if (!FP?.upload || typeof fetch !== "function") return null;
+  let res;
+  try { res = await fetch(url); } catch { return null; }
+  if (!res?.ok) return null;
+  const buf = new Uint8Array(await res.arrayBuffer());
+  const ext = extensionFromImageBytes(buf, res.headers?.get?.("content-type"));
+  if (!ext || !buf.length) return null;
+  const safeId = String(wgId ?? "portrait").replace(/[^\w.-]+/g, "_") || "portrait";
+  const type = ext === "jpg" ? "image/jpeg" : ext === "svg" ? "image/svg+xml" : `image/${ext}`;
+  const file = new File([buf], `${safeId}.${ext}`, { type });
+  try {
+    if (FP.createDirectory) await FP.createDirectory("data", "wg-avatars", { notify: false }).catch(() => {});
+    const uploaded = await FP.upload("data", "wg-avatars", file, {}, { notify: false });
+    return uploaded?.path ?? (typeof uploaded === "string" ? uploaded : null);
+  } catch (err) {
+    console.warn(`${MODULE_ID} | could not save portrait`, err);
+    return null;
+  }
+}
+
 export function forcedFields(plan, host, actor, existing) {
   const keepImg = actor?.img && !/mystery-man|default-icons/.test(actor.img) ? actor.img : null;
-  const img = resolveImageUrl(plan.imageUrl, host) ?? keepImg ?? FALLBACK_IMG;
+  const resolved = resolveImageUrl(plan.imageUrl, host);
+  // An extensionless URL is rejected by Foundry 14. Use a local copy when the importer saved one.
+  const direct = resolved && imageUrlFoundryAccepts(resolved) ? resolved : null;
+  const img = plan.localImage || direct || keepImg || FALLBACK_IMG;
   const forced = {
     name: plan.name,
     img,
@@ -1226,12 +1329,37 @@ async function applyImport(p, { onStep, parity, failAfter }) {
   let createdActor = null;
   let createdCount = 0;
   const bump = (n) => { createdCount += n; if (failAfter != null && createdCount >= failAfter) throw new InjectedFailure(`injected failure after ${createdCount} created items`); };
+  // Filled once the actor exists. Managed ids are replaced on purpose before a keepId create,
+  // so a collision does not leave the old item beside a new copy.
+  let old = new Set();
   const createItems = async (docs, opts = {}) => {
     if (!docs.length) return [];
-    if (failAfter == null) { const out = await actor.createEmbeddedDocuments("Item", docs, { render: false, ...opts }); bump(0); return out; }
-    const out = [];
-    for (const d of docs) { out.push(...await actor.createEmbeddedDocuments("Item", [d], { render: false, ...opts })); bump(1); }
-    return out;
+    let removed = [];
+    if (opts.keepId) {
+      const onActor = new Set([...actor.items].map((i) => i.id));
+      const replacing = [...new Set(docs.map((d) => d?._id).filter((id) => id && onActor.has(id) && old.has(id)))];
+      // Snapshot before the delete. A failed create puts these back with keepId; the ids are free again.
+      removed = replacing.map((id) => actor.items.get(id).toObject());
+      if (replacing.length) {
+        await actor.deleteEmbeddedDocuments("Item", replacing, { render: false });
+        for (const id of replacing) old.delete(id);
+      }
+      retargetPlannedIds(matched, retargetTakenIds(docs, [...actor.items].map((i) => i.id), () => foundry.utils.randomID()));
+    }
+    try {
+      if (failAfter == null) { const out = await actor.createEmbeddedDocuments("Item", docs, { render: false, ...opts }); bump(0); return out; }
+      const out = [];
+      for (const d of docs) { out.push(...await actor.createEmbeddedDocuments("Item", [d], { render: false, ...opts })); bump(1); }
+      return out;
+    } catch (err) {
+      if (removed.length) {
+        const blocking = removed.map((d) => d._id).filter((id) => actor.items.has(id));
+        if (blocking.length) await actor.deleteEmbeddedDocuments("Item", blocking, { render: false });
+        await actor.createEmbeddedDocuments("Item", removed, { keepId: true, render: false });
+        for (const d of removed) old.add(d._id);
+      }
+      throw err;
+    }
   };
   const stopPrompts = watchPrompts(p.ctx, notes);
   // Re-import creates replacements before removing the old managed items (so a failure can roll
@@ -1260,9 +1388,14 @@ async function applyImport(p, { onStep, parity, failAfter }) {
     }
     // Fresh imports plan with a null actor; grant-child prompts (Fire Gate impulses, #52) need it.
     p.ctx.actor = actor;
-    // Old managed items stay until every replacement exists.
-    const old = existing ? managedTree(actor.items) : new Set();
+    // Old managed items stay until every replacement exists, except ids recreated with keepId.
+    old = existing ? managedTree(actor.items) : new Set();
     step("actor");
+    const remotePortrait = resolveImageUrl(plan.imageUrl, host);
+    if (remotePortrait && !imageUrlFoundryAccepts(remotePortrait)) {
+      plan.localImage = await localizePortrait(plan.wgId, remotePortrait);
+      if (!plan.localImage) notes.push("Portrait URL has no image extension and could not be saved into Data/wg-avatars, so the default image is used.");
+    }
     await actor.update(forcedFields(plan, host, actor, existing));
     step("forced");
     // Create inventory before class features so PF2e ChoiceSets can see owned ikon items.
@@ -1468,6 +1601,7 @@ async function rollback({ actor, snapshot, createdActor, createdWorld, createdFo
       if (!out.restored) throw new Error("restored item set differs from snapshot");
     }
   } catch (e) {
+    console.error(`${MODULE_ID} | restore after a failed import also failed`, e);
     // Keep a recoverable copy rather than lose the pre-import state.
     try {
       const data = foundry.utils.deepClone(snapshot);

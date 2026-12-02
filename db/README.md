@@ -165,7 +165,7 @@ facts such as matched counts, unresolved choices, warnings, and parity results.
 
 Rows match on `source_path`. A Foundry document id is used as a move only when that id is unique in both the packs and the catalog. Content changes update the catalog row and stamp `pf2e_version`. New paths are inserted. Paths missing from the new packs stay in the catalog, because `wg_pf2e_catalog_matches.entry_id` is deleted with the catalog row. NPC headers in `pf2e_bestiary_headers` are updated from the same pass. Grant rules, keyword tables, aliases, and `data/match-catalog.json` are left for review after the report.
 
-Check out the `pf2e-<version>` tag in the Foundry repo first. The script talks to the `my-postgres` container as `appuser` on database `wgi_rules`.
+Check out the `pf2e-<version>` tag in the Foundry repo first. `node db/tools/upgrade-wgi-rules.mjs <version> <foundryvtt_pf2e> [--apply]` runs that sync only when `system.pf2e.json` is exactly `<version>`. The script talks to the `my-postgres` container on database `wgi_rules`, as `appuser`, or as `WGI_PG_USER` (`postgres` on the VPS).
 
 ## Match catalog export
 

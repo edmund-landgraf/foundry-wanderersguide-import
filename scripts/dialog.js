@@ -31,7 +31,7 @@ function charTable(rows, host, { checked = false, tab, names }) {
     const ok = r.granted !== false;
     const action = !ok ? "not granted" : inWorld(r.id) ? "Update" : "Insert";
     const portrait = resolveImageUrl(r.imageUrl, host) || FALLBACK_IMG;
-    return `<tr${ok ? "" : ' style="opacity:.5"'}><td class="wgi-col-check"><input type="checkbox" name="wgi" value="${r.id}" ${ok ? "" : "disabled"} ${ok && checked ? "checked" : ""}></td><td class="wgi-portrait wgi-col-portrait">${portraitThumb(portrait, r.name)}</td><td>${esc(r.name)}${r.player ? ` <span class="notes">(${esc(r.player)})</span>` : ""}</td><td class="wgi-col-lvl">${esc(r.level)}</td><td>${esc(r.ancestry)}</td><td>${esc(r.class)}</td><td>${esc(campaignLabel(r.campaignId, names))}</td><td class="wgi-col-id">${r.id}</td><td class="wgi-action">${action}</td></tr>`;
+    return `<tr${ok ? "" : ' style="opacity:.5"'}><td class="wgi-col-check"><input type="checkbox" name="wgi" value="${esc(r.id)}" ${ok ? "" : "disabled"} ${ok && checked ? "checked" : ""}></td><td class="wgi-portrait wgi-col-portrait">${portraitThumb(portrait, r.name)}</td><td>${esc(r.name)}${r.player ? ` <span class="notes">(${esc(r.player)})</span>` : ""}</td><td class="wgi-col-lvl">${esc(r.level)}</td><td>${esc(r.ancestry)}</td><td>${esc(r.class)}</td><td>${esc(campaignLabel(r.campaignId, names))}</td><td class="wgi-col-id">${esc(r.id)}</td><td class="wgi-action">${action}</td></tr>`;
   };
   return `<div class="wgi-table-wrap"><table class="wgi-table" data-tab="${tab}"><thead><tr><th class="wgi-col-check" aria-label="Select"></th><th class="wgi-col-portrait" aria-label="Portrait"></th><th>Name</th><th class="wgi-col-lvl">Lvl</th><th>Ancestry</th><th>Class</th><th>Campaign</th><th class="wgi-col-id">WG id</th><th class="wgi-action">Action</th></tr></thead><tbody>${rows.map(tr).join("") || '<tr><td colspan="9">No characters.</td></tr>'}</tbody></table></div>`;
 }
@@ -56,9 +56,11 @@ async function runImport(ids, host, { dryRun = false, parity = false, review = t
   const failAfter = CONFIG.wgiTest?.failAfter ?? null;
   for (const id of ids) {
     // One character at a time (PLAN 4.2).
+    let phase = "export";
     try {
       ui.notifications.info(`Wanderer's Guide: importing ${id}...`);
       const exp = await exportCharacter(opts(), id);
+      phase = "plan";
       const res = await importCharacter(exp, { host, matchCatalog: await loadMatchCatalog(), parity, confirm: review ? confirmPlan : null, failAfter });
       if (res.cancelled) {
         ui.notifications.info(`Wanderer's Guide: import of ${res.plan.name} cancelled; nothing changed.`);
@@ -68,14 +70,12 @@ async function runImport(ids, host, { dryRun = false, parity = false, review = t
       ui.notifications.info(`Imported ${res.actor.name}.`);
       actors.push(res.actor);
     } catch (e) {
-      ui.notifications.error(`Wanderer's Guide ${id}: ${e.message}`);
+      if (phase === "export") e.phase = "export";
+      const rbText = importFailureMessage(e);
+      ui.notifications.error(`Wanderer's Guide ${id}: ${e.message} ${rbText.replace(/<[^>]+>/g, "")}`);
       // Toasts vanish; leave a whispered card so a failed import is visible afterwards (and scripted runs can see it).
       console.error(`${MODULE_ID} | import ${id} failed`, e);
-      const rb = e.rollback;
-      const rbText = !rb ? "Nothing was written (failed during planning)."
-        : rb.restored ? "All changes were rolled back; the actor is as it was before the import."
-        : `Restore failed (${esc(rb.restoreError ?? "")}); ${rb.backup ? `a backup actor "(WG backup)" (${esc(rb.backup)}) holds the pre-import state.` : `no backup could be created (${esc(rb.backupError ?? "")}).`}`;
-      await ChatMessage.create({ whisper: [game.user.id], content: `<h3>WG import failed: WG id ${esc(id)}</h3><p>${esc(e.message)}</p><p>${rbText}</p>` }).catch(() => {});
+      await ChatMessage.create({ whisper: [game.user.id], content: `<h3>WG import failed: WG id ${esc(id)}</h3><p>${esc(e.message)}</p><p>${esc(rbText)}</p>` }).catch(() => {});
     }
   }
   return actors;
@@ -96,7 +96,7 @@ async function runPreview(ids, host) {
       const { review } = await previewImport(exp, { host, matchCatalog: await loadMatchCatalog() });
       parts.push(review);
     } catch (e) {
-      parts.push(`<h3>WG ${id}</h3><p>${esc(e.message)}</p>`);
+      parts.push(`<h3>WG ${esc(id)}</h3><p>${esc(e.message)}</p>`);
     }
   }
   const content = `<p><em>Preview only. Nothing was imported or changed.</em></p>${parts.join("<hr>")}`;
@@ -143,6 +143,25 @@ export function exportHandoffMessage(status, actorName) {
   if (status?.status === "waiting") return "This browser tab is waiting to own the Foundry read relay.";
   if (status?.status === "disconnected") return "The Foundry read relay is not connected. Check the relay URL and connection code.";
   return status?.reason || "Set a Foundry → WGUI connection code in Wanderer's Guide Import settings.";
+}
+
+/**
+ * What the failure card should say was preserved.
+ * Export fetch errors have no rollback, and so do planning errors. The phase set by
+ * runImport keeps those apart. Apply failures carry rollback from importCharacter.
+ */
+export function importFailureMessage(error) {
+  const rb = error?.rollback;
+  if (rb?.restored) return "All changes were rolled back; the actor is as it was before the import.";
+  if (rb) {
+    return `Restore failed (${rb.restoreError ?? ""}); ${rb.backup ? `a backup actor "(WG backup)" (${rb.backup}) holds the pre-import state.` : `no backup could be created (${rb.backupError ?? ""}).`}`;
+  }
+  if (error?.phase === "export") {
+    const cancelled = /WorkerRequestCancelled|\b546\b/.test(String(error.message ?? ""));
+    const hint = cancelled ? " The Wanderer's Guide server cancelled the export, often because it ran out of memory. A local JSON export can still be imported." : "";
+    return `Nothing was written (Wanderer's Guide export failed).${hint}`;
+  }
+  return "Nothing was written (failed during planning).";
 }
 
 /** Application V1 header buttons. Import, then Export, immediately before Close. */
@@ -228,8 +247,8 @@ export async function openImportDialog() {
     const cards = root.querySelector(".wgi-campaign-cards");
     const art = root.querySelector(".wgi-campaign-art");
     listCampaigns(opts()).then((cs) => {
-      sel.innerHTML = `<option value="">Select a campaign...</option>${cs.map((c) => `<option value="${c.id}">${esc(c.name)}${c.owned ? " (GM)" : ""}</option>`).join("")}`;
-      cards.innerHTML = cs.map((c) => `<a class="wgi-campaign-card" data-campaign-id="${c.id}" title="${esc(c.name)}" style="display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-size:11px;max-width:120px">${artThumb(campaignArtUrl(c, host), c.imageFocusY, { w: 120, h: 45 })}<span>${esc(c.name)}${c.owned ? " (GM)" : ""}</span></a>`).join("");
+      sel.innerHTML = `<option value="">Select a campaign...</option>${cs.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}${c.owned ? " (GM)" : ""}</option>`).join("")}`;
+      cards.innerHTML = cs.map((c) => `<a class="wgi-campaign-card" data-campaign-id="${esc(c.id)}" title="${esc(c.name)}" style="display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-size:11px;max-width:120px">${artThumb(campaignArtUrl(c, host), c.imageFocusY, { w: 120, h: 45 })}<span>${esc(c.name)}${c.owned ? " (GM)" : ""}</span></a>`).join("");
       refit();
       cards.querySelectorAll(".wgi-campaign-card").forEach((a) => a.addEventListener("click", () => { sel.value = a.dataset.campaignId; sel.dispatchEvent(new Event("change")); }));
     }).catch((e) => { sel.innerHTML = `<option value="">${esc(e.message)}</option>`; });

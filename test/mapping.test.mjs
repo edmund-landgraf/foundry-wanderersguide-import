@@ -459,6 +459,21 @@ test("portrait: image_url from v4 export, resolved for Foundry", async () => {
   assert.equal(resolveImageUrl("", f), null);
 });
 
+test("portrait: Google thumbnail paths have no Foundry image extension", async () => {
+  const { imageUrlHasFoundryExtension } = await import("../scripts/mapping.js");
+  const google = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF83PKwdhBSFmn8y2vGQJ6YLluVW41Cv5jzlLSD-jdkg&s=10";
+  assert.equal(imageUrlHasFoundryExtension(google), false);
+  assert.equal(imageUrlHasFoundryExtension("https://h/storage/v1/object/public/portraits/a.PNG"), true);
+  assert.equal(imageUrlHasFoundryExtension("https://h/a.webp?token=1"), true);
+  assert.equal(imageUrlHasFoundryExtension("https://h/a.avif"), true);
+  assert.equal(imageUrlHasFoundryExtension("https://h/a.apng"), true);
+  const { imageUrlFoundryAccepts } = await import("../scripts/mapping.js");
+  assert.equal(imageUrlFoundryAccepts("data:image/png;base64,aaaa"), true);
+  assert.equal(imageUrlFoundryAccepts("data:image/avif;base64,aaaa"), true);
+  assert.equal(imageUrlFoundryAccepts("data:text/html,hi"), false);
+  assert.equal(imageUrlFoundryAccepts("data:image/svg+xml,<svg/>"), true);
+});
+
 // ---- importer TODOs (feat/importer-todos) ------------------------------------------------------
 import { wgChoiceHints, matchChoice, defaultFlag, parseComposedName, spellcastingPlan, entryKeyFor, diffPlan, parityCheck } from "../scripts/mapping.js";
 
