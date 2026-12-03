@@ -5,9 +5,9 @@ Imports Pathfinder 2e player characters from Wanderer's Guide (WGUI) into the cu
 | | |
 |---|---|
 | Module id | `foundry-wanderersguide-import` |
-| Version | 0.1.7 |
-| Foundry | minimum 12, verified 14 (build 370) |
-| System | `pf2e`, minimum 8.7.1, verified 8.7.1 |
+| Version | 0.1.8 |
+| Foundry | minimum 12, verified 14 (build 371) |
+| System | `pf2e`, minimum 8.7.2, verified 8.7.2 |
 | Tests | `npm test` (Node built-in test runner, 94 tests passing as of 2026-11-01) |
 
 ## Install
@@ -85,7 +85,7 @@ Actors sidebar → **Import from Wanderer's Guide** → tick characters → **Im
 
 **Implemented (experimental):** character list, one-at-a-time JSON v4 export with 429 backoff, actor create/update by flags, compendium matching (slug, match-catalog aliases, then an unambiguous name or name+level) for ancestry, heritage, background, class, feats, spells and equipment; ChoiceSet hints; dependency-ordered GrantItem/ChoiceSet evaluation; runtime-grant reconciliation; rune/material parsing; spellcasting entries; WG custom items in a "Wanderer's Guide Homebrew" folder; optional dry-run diff and parity reporting; campaign selection and optional campaign art; level, languages, attributes and HP reconciliation.
 
-**Match catalog:** alias matching comes from a generated `data/match-catalog.json` (git-ignored, built from the rules database; see [db/README.md](db/README.md#match-catalog-export)). The file is stamped with the PF2e version in `module.json` (`verified`, currently 8.7.1) and loads only when the world runs that exact version. Minimum 6.0.0 still imports: without a matching catalog, imports run on exact names only and alias-dependent misses are reported as unresolved ("match catalog not loaded").
+**Match catalog:** alias matching comes from a generated `data/match-catalog.json` (git-ignored, built from the rules database; see [db/README.md](db/README.md#match-catalog-export)). The file is stamped with the PF2e version in `module.json` (`verified`, currently 8.7.2) and loads only when the world runs that exact version. Minimum 6.0.0 still imports: without a matching catalog, imports run on exact names only and alias-dependent misses are reported as unresolved ("match catalog not loaded").
 
 **Known limitations:** no Foundry-world integration test suite; parity covers a subset of the PF2e sheet; skills, saves, AC, perception, currency and several derived/proficiency fields are not yet forced from WG; campaign visibility can exceed exportability when WG has not granted the API client access to a PC. Class status: [docs/CLASS_COVERAGE.md](docs/CLASS_COVERAGE.md).
 
@@ -230,6 +230,7 @@ Not measured: the production copies of both databases, and non-`public` schemas 
 
 ## Changelog
 
+- **0.1.8**: match catalog and compatibility pins move to PF2e 8.7.2 and Foundry 14.371.
 - **0.1.7**: keep existing item ids when Foundry would reject a colliding `keepId` create, and retarget links. Extensionless campaign art is saved locally or skipped. A failed import restore is reported, including when the backup also fails. Image checks accept `avif` and `apng` and reject non-image `data:` URLs.
 - **Current main**: match catalog is generated from `wgi_rules` (migration 033) into a git-ignored `data/match-catalog.json` and loaded at runtime; hard-coded WG alias table removed; class-scoped renames and batched plans (migration 009); update manifests published for AMBA Bridge, PF2 import, Green VTT and the green sheet theme.
 - **0.1.0**: first release; API-key-only auth via `wgui-ext` functions, WG server picker (Production / Custom), planned and reversible imports, coverage ledger and parity report.
