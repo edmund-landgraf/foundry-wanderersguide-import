@@ -157,6 +157,7 @@ export function buildPlan(exp) {
   // characters and is kept here so the importer can initialize the resource.
   const focusBonus = Number(ct.raw_data_dump?.variables?.FOCUS_POINT_BONUS?.value ?? 0);
   const focusMax = (ct.focus_spells ?? []).length ? Math.min(3, 1 + Math.max(0, focusBonus)) : 0;
+  const familiar = familiarPlan(exp);
 
   return {
     wgId: ch.id,
@@ -172,6 +173,32 @@ export function buildPlan(exp) {
     ...(focusMax ? { focusMax } : {}),
     entries,
     ...(skipped.length ? { skipped } : {}), ...(structural.length ? { structural } : {}), ...(grantedExtras.length ? { grantedExtras } : {}),
+    ...(familiar ? { familiar } : {}),
+  };
+}
+
+const FAMILIAR_SLUGS = new Set(["familiar", "leshy-familiar"]);
+
+/**
+ * A PF2e familiar actor for a witch Familiar feature, a Leshy Familiar feat, or a future
+ * character.companions row. Abilities are only those the export actually lists.
+ */
+export function familiarPlan(exp) {
+  const ch = exp?.character ?? {};
+  const ff = exp?.content?.feats_features ?? {};
+  const features = ["classFeatures", "classFeats", "ancestryFeats", "otherFeats", "generalAndSkillFeats"]
+    .flatMap((key) => ff[key] ?? []);
+  const hit = features.find((f) => FAMILIAR_SLUGS.has(sluggify(f?.name)));
+  const companions = Array.isArray(ch.companions) ? ch.companions : [];
+  const row = companions.find((c) => c && /familiar/i.test([c.type, c.kind, c.companion_type, c.name].filter(Boolean).join(" ")));
+  if (!hit && !row) return null;
+  const abilities = (Array.isArray(row?.abilities) ? row.abilities : [])
+    .map((a) => (typeof a === "string" ? a : a?.name))
+    .filter(Boolean);
+  return {
+    name: row?.name || `${ch.name ?? "Unnamed"}'s Familiar`,
+    source: hit?.name ?? "character.companions",
+    abilities,
   };
 }
 
