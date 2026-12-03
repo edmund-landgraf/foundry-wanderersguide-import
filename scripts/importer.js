@@ -1632,6 +1632,7 @@ export async function importCharacter(exp, { host, matchCatalog = null, onStep =
   }
   const { actor, parity: parityResult } = await applyImport(p, { onStep: step, parity, failAfter });
   const { plan, matched, misses, notes } = p;
+  const familiar = await upsertFamiliar(plan, actor, host, notes);
   // Runtime grants can resolve an entry that was a miss in the preview.
   const covered = new Set(matched.filter((e) => e.coveredBy).map((e) => `${e.kind}: ${e.name}`));
   for (let i = misses.length - 1; i >= 0; i--) if (covered.has(misses[i])) misses.splice(i, 1);
@@ -1645,7 +1646,38 @@ export async function importCharacter(exp, { host, matchCatalog = null, onStep =
   });
   const digest = buildImportDigest(p, { parity: parityResult, duplicates: duplicateDiagnostics });
   await attachImportDigest(actor, digest);
-  return { actor, customItems: customReports(matched), misses, notes, warnings: p.warnings, unresolved: p.ctx.unresolved, coverage: p.coverage, matched: matched.length - misses.length, parity: parityResult, digest };
+  return { actor, familiar, customItems: customReports(matched), misses, notes, warnings: p.warnings, unresolved: p.ctx.unresolved, coverage: p.coverage, matched: matched.length - misses.length, parity: parityResult, digest };
+}
+
+/**
+ * Create or update the PF2e familiar actor linked by system.master.id.
+ * Familiar abilities stay off the actor until the export lists them. PF2e Specific Familiars
+ * is a compendium of specific familiars; ordinary familiars are a system actor type, not that module.
+ */
+export async function upsertFamiliar(plan, actor, host, notes = []) {
+  if (!plan?.familiar || !actor) return null;
+  const wgId = `familiar:${plan.wgId}`;
+  const ability = plan.keyAbility ?? null;
+  const existing = [...(game.actors ?? [])].find((doc) => doc.type === "familiar" && doc.getFlag?.(MODULE_ID, "wgId") === wgId && doc.getFlag?.(MODULE_ID, "host") === host);
+  const patch = {
+    name: plan.familiar.name,
+    folder: actor.folder?.id ?? null,
+    "system.master.id": actor.id,
+    "system.master.ability": ability,
+  };
+  const familiar = existing
+    ? (await existing.update(patch), existing)
+    : await Actor.create({
+      name: plan.familiar.name,
+      type: "familiar",
+      folder: actor.folder?.id ?? null,
+      ownership: { default: 0, [game.user.id]: 3 },
+      system: { master: { id: actor.id, ability } },
+      flags: { [MODULE_ID]: { wgId, host, masterWgId: plan.wgId, kind: "familiar" } },
+    });
+  if (!plan.familiar.abilities?.length) notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Wanderer's Guide did not export familiar abilities, so none were added.`);
+  else notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Exported abilities were not added: ${plan.familiar.abilities.join(", ")}.`);
+  return familiar;
 }
 
 const DIGEST_START = "<!-- wgi-import-digest -->";

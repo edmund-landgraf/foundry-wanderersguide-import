@@ -130,7 +130,12 @@
     "focus": true,
     "sourcePath": "content.focus_spells[0]"
    }
-  ]
+  ],
+  "familiar": {
+   "name": "Thorncup's Familiar",
+   "source": "Leshy Familiar",
+   "abilities": []
+  }
  },
  "match": [
   "ancestry: Leshy -> Compendium.pf2e.ancestries.Item.cdhgByGG1WtuaK73 (slug)",
