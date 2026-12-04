@@ -2,6 +2,20 @@
 // This does not modify the existing Wanderer's Guide -> Foundry importer.
 
 export const DEFAULT_RELAY_URL = "http://127.0.0.1:8787";
+export const HOSTED_RELAY_URL = "https://wgui.wandersguide.site";
+
+/** Hosted Foundry cannot reach a loopback relay. A saved localhost default follows the page to the HTTPS relay. */
+export function relayUrlForWorld(pageOrigin, saved) {
+  const value = String(saved ?? "").trim();
+  let hosted = false;
+  try {
+    const url = new URL(pageOrigin);
+    hosted = url.protocol === "https:" && !["localhost", "127.0.0.1"].includes(url.hostname);
+  } catch { /* a missing page origin keeps the loopback default */ }
+  if (!value) return hosted ? HOSTED_RELAY_URL : DEFAULT_RELAY_URL;
+  if (hosted && value === DEFAULT_RELAY_URL) return HOSTED_RELAY_URL;
+  return value;
+}
 export const FOUNDRY_CONNECTION_CODE_LENGTH = 16;
 
 /** Shared secret for the read relay. Sixteen decimal digits; not a password. */

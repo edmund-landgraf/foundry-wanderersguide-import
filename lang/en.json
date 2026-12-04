@@ -14,6 +14,6 @@
   "WGI.Settings.ReadRelayCode.Name": "Foundry → WGUI connection code",
   "WGI.Settings.ReadRelayCode.Hint": "GM only. Generate random number, then paste the same code into Wanderer's Guide Import from Foundry. Stored in this browser only.",
   "WGI.Settings.ReadRelayUrl.Name": "Foundry → WGUI relay URL",
-  "WGI.Settings.ReadRelayUrl.Hint": "Local relay: http://127.0.0.1:8787 (npm run foundry-relay in WandersGuideUI). Use HTTPS for a remote relay.",
+  "WGI.Settings.ReadRelayUrl.Hint": "Local relay: http://127.0.0.1:8787. A hosted world uses https://wgui.wandersguide.site unless you set another HTTPS relay.",
   "WGI.Settings.ReadRelayGenerate": "Generate random number"
 }

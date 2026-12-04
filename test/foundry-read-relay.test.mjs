@@ -4,7 +4,7 @@ import {
   validateRelayUrl, validateReadConfig, listFoundryCharacters,
   readFoundryCharacter, runFoundryReadRelay, jsonUtf8ByteLength, createRelayLease,
   sameFunctionsHost, reduceRelayStatus, initialRelayStatus, LINK_FLAG,
-  generateFoundryConnectionCode,
+  generateFoundryConnectionCode, relayUrlForWorld, HOSTED_RELAY_URL, DEFAULT_RELAY_URL,
 } from "../scripts/foundry-read-relay.js";
 
 const CODE = "random-test-code-0123456789";
@@ -61,6 +61,13 @@ function fixture({ isGM = true } = {}) {
     actors: { contents: [actor, npc], get: (id) => id === actor.id ? actor : npc },
   };
 }
+
+test("a hosted Foundry page uses the HTTPS relay instead of a saved loopback default", () => {
+  assert.equal(relayUrlForWorld("https://foundry.unwhelm.net", ""), HOSTED_RELAY_URL);
+  assert.equal(relayUrlForWorld("https://foundry.unwhelm.net", DEFAULT_RELAY_URL), HOSTED_RELAY_URL);
+  assert.equal(relayUrlForWorld("https://foundry.unwhelm.net", "https://relay.example.org"), "https://relay.example.org");
+  assert.equal(relayUrlForWorld("http://localhost:30000", ""), DEFAULT_RELAY_URL);
+});
 
 test("connection code generator returns sixteen decimal digits", () => {
   const code = generateFoundryConnectionCode();

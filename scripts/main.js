@@ -1,6 +1,6 @@
 import { MODULE_ID, DEFAULT_FUNCTIONS_URL } from "./constants.js";
 import { addSheetHeaderButtons, exportHandoffMessage, importLinkedCharacter, openImportDialog } from "./dialog.js";
-import { DEFAULT_RELAY_URL, createRelayLease, generateFoundryConnectionCode, getFoundryReadRelayStatus, runFoundryReadRelay, setFoundryReadRelayStatus, validateReadConfig } from "./foundry-read-relay.js";
+import { DEFAULT_RELAY_URL, createRelayLease, generateFoundryConnectionCode, getFoundryReadRelayStatus, relayUrlForWorld, runFoundryReadRelay, setFoundryReadRelayStatus, validateReadConfig } from "./foundry-read-relay.js";
 import { assertSecureFunctionsUrl } from "./api.js";
 
 let foundryReadController = null;
@@ -19,7 +19,7 @@ function startFoundryReadRelay() {
   }
   const config = {
     code,
-    relayUrl: game.settings.get(MODULE_ID, "readRelayUrl"),
+    relayUrl: relayUrlForWorld(globalThis.location?.origin, game.settings.get(MODULE_ID, "readRelayUrl")),
     worldId: game.world.id,
     origin: globalThis.location?.origin ?? "",
   };
@@ -31,6 +31,7 @@ function startFoundryReadRelay() {
     return;
   }
   setFoundryReadRelayStatus({ type: "waiting" });
+  console.info(`WGUI Foundry read relay: dialing ${config.relayUrl} for ${config.origin} world ${config.worldId}`);
   const controller = new AbortController();
   foundryReadController = controller;
   const ownerId = globalThis.crypto?.randomUUID?.() ?? `tab-${Date.now()}-${Math.random()}`;
@@ -45,6 +46,7 @@ function startFoundryReadRelay() {
     signal: controller.signal,
     lease,
     onState: (state) => {
+      console.info(`WGUI Foundry read relay: ${state} (${config.relayUrl})`);
       if (state === "connected") setFoundryReadRelayStatus({ type: "connected", ownsLease: true, session: true });
       else if (state === "waiting") setFoundryReadRelayStatus({ type: "waiting" });
       else if (state === "disconnected") setFoundryReadRelayStatus({ type: "disconnected" });
