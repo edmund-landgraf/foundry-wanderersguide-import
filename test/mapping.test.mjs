@@ -471,6 +471,10 @@ test("a witch Familiar or Leshy Familiar plans one linked familiar actor and no 
   assert.equal(named.name, "Nightbloom");
   assert.deepEqual(named.abilities, ["Flier"]);
   assert.equal(familiarPlan({ character: { name: "Fighter", companions: null }, content: { feats_features: { classFeats: [{ name: "Toughness" }] } } }), null);
+  const { familiarNeedsAbilityBrowser } = await import("../scripts/mapping.js");
+  assert.equal(familiarNeedsAbilityBrowser(witch, 0), true);
+  assert.equal(familiarNeedsAbilityBrowser(witch, 2), false);
+  assert.equal(familiarNeedsAbilityBrowser(named, 0), false);
 });
 
 test("portrait: Google thumbnail paths have no Foundry image extension", async () => {

@@ -21,25 +21,6 @@
   width: 1.75rem;
 }
 
-.wgi-table .wgi-col-portrait {
-  width: 2.75rem;
-  min-width: 2.75rem;
-  padding-left: 2px;
-  padding-right: 2px;
-}
-
-.wgi-table .wgi-portrait-thumb {
-  width: 36px;
-  height: 36px;
-  max-width: none;
-  min-width: 36px;
-  object-fit: cover;
-  border: 1px solid #0006;
-  border-radius: 50%;
-  display: block;
-  vertical-align: middle;
-}
-
 .wgi-table .wgi-col-lvl {
   width: 2.25rem;
   white-space: nowrap;
