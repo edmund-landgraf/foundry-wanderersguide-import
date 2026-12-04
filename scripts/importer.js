@@ -6,7 +6,7 @@ import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
-import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers } from "./mapping.js";
+import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -1675,8 +1675,18 @@ export async function upsertFamiliar(plan, actor, host, notes = []) {
       system: { master: { id: actor.id, ability } },
       flags: { [MODULE_ID]: { wgId, host, masterWgId: plan.wgId, kind: "familiar" } },
     });
-  if (!plan.familiar.abilities?.length) notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Wanderer's Guide did not export familiar abilities, so none were added.`);
-  else notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Exported abilities were not added: ${plan.familiar.abilities.join(", ")}.`);
+  const placed = [...(familiar.items ?? [])].filter((item) => item.type === "action").length;
+  if (familiarNeedsAbilityBrowser(plan.familiar, placed)) {
+    notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Wanderer's Guide did not export familiar abilities. The familiar sheet and the familiar-ability browser are open so you can add them.`);
+    try {
+      await familiar.sheet?.render?.(true);
+      await game.pf2e?.compendiumBrowser?.openActionTab?.({ categories: ["familiar"] });
+    } catch (err) {
+      console.warn(`${MODULE_ID} | could not open the familiar ability browser`, err);
+    }
+  } else if (plan.familiar.abilities?.length && !placed) {
+    notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Exported abilities were not added: ${plan.familiar.abilities.join(", ")}.`);
+  }
   return familiar;
 }
 

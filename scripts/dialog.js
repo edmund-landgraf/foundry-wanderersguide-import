@@ -4,6 +4,7 @@ import { listCharacters, listCampaigns, getCampaign, campaignLabel, exportCharac
 import { importCharacter, previewImport, diffHtml, reviewHtml } from "./importer.js";
 import { loadMatchCatalog } from "./match-catalog.js";
 import { FALLBACK_IMG, resolveImageUrl } from "./mapping.js";
+import { portraitThumbHtml } from "./shared/importTablePortrait.mjs";
 
 /** Monotonic campaign loads. A slower response for an earlier selection is ignored. */
 export function campaignRequestToken() {
@@ -20,18 +21,13 @@ function opts() {
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-const portraitThumb = (src, name, { size = 36 } = {}) => {
-  const label = esc(name);
-  return `<img class="wgi-portrait-thumb" src="${esc(src)}" alt="${label}" title="${label}" width="${size}" height="${size}">`;
-};
-
 function charTable(rows, host, { checked = false, tab, names }) {
   const inWorld = (id) => game.actors.some((a) => a.getFlag(MODULE_ID, "wgId") === id && a.getFlag(MODULE_ID, "host") === host);
   const tr = (r) => {
     const ok = r.granted !== false;
     const action = !ok ? "not granted" : inWorld(r.id) ? "Update" : "Insert";
     const portrait = resolveImageUrl(r.imageUrl, host) || FALLBACK_IMG;
-    return `<tr${ok ? "" : ' style="opacity:.5"'}><td class="wgi-col-check"><input type="checkbox" name="wgi" value="${esc(r.id)}" ${ok ? "" : "disabled"} ${ok && checked ? "checked" : ""}></td><td class="wgi-portrait wgi-col-portrait">${portraitThumb(portrait, r.name)}</td><td>${esc(r.name)}${r.player ? ` <span class="notes">(${esc(r.player)})</span>` : ""}</td><td class="wgi-col-lvl">${esc(r.level)}</td><td>${esc(r.ancestry)}</td><td>${esc(r.class)}</td><td>${esc(campaignLabel(r.campaignId, names))}</td><td class="wgi-col-id">${esc(r.id)}</td><td class="wgi-action">${action}</td></tr>`;
+    return `<tr${ok ? "" : ' style="opacity:.5"'}><td class="wgi-col-check"><input type="checkbox" name="wgi" value="${esc(r.id)}" ${ok ? "" : "disabled"} ${ok && checked ? "checked" : ""}></td><td class="wgi-portrait wgi-col-portrait">${portraitThumbHtml(portrait, r.name)}</td><td>${esc(r.name)}${r.player ? ` <span class="notes">(${esc(r.player)})</span>` : ""}</td><td class="wgi-col-lvl">${esc(r.level)}</td><td>${esc(r.ancestry)}</td><td>${esc(r.class)}</td><td>${esc(campaignLabel(r.campaignId, names))}</td><td class="wgi-col-id">${esc(r.id)}</td><td class="wgi-action">${action}</td></tr>`;
   };
   return `<div class="wgi-table-wrap"><table class="wgi-table" data-tab="${tab}"><thead><tr><th class="wgi-col-check" aria-label="Select"></th><th class="wgi-col-portrait" aria-label="Portrait"></th><th>Name</th><th class="wgi-col-lvl">Lvl</th><th>Ancestry</th><th>Class</th><th>Campaign</th><th class="wgi-col-id">WG id</th><th class="wgi-action">Action</th></tr></thead><tbody>${rows.map(tr).join("") || '<tr><td colspan="9">No characters.</td></tr>'}</tbody></table></div>`;
 }
