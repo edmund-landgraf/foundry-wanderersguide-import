@@ -202,6 +202,11 @@ export function familiarPlan(exp) {
   };
 }
 
+/** True when the familiar actor has no abilities yet and the export did not name any. */
+export function familiarNeedsAbilityBrowser(familiarSpec, actionCount = 0) {
+  return !!familiarSpec && !familiarSpec.abilities?.length && !actionCount;
+}
+
 /** Match entries against a compendium index: slug first, then an unambiguous name (or name+level). */
 /** Sluggified semantic stems: "Bomber Research Field" -> ["bomber"]. */
 export function semanticStems(name, suffixes = SEMANTIC_ROLE_SUFFIXES) {
