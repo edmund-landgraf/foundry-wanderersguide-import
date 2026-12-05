@@ -9,7 +9,7 @@
     "systems": [{ "id": "pf2e", "type": "system", "compatibility": { "minimum": "8.7.2", "verified": "8.7.2" } }]
   },
   "esmodules": ["scripts/main.js"],
-  "styles": ["styles/wgi-dialog.css"],
+  "styles": ["styles/import-table-portrait.css", "styles/wgi-dialog.css"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
   "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
   "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/foundry-wanderersguide-import.json",
