@@ -5,7 +5,7 @@ Imports Pathfinder 2e player characters from Wanderer's Guide (WGUI) into the cu
 | | |
 |---|---|
 | Module id | `foundry-wanderersguide-import` |
-| Version | 0.1.8 |
+| Version | 0.1.9 |
 | Foundry | minimum 12, verified 14 (build 371) |
 | System | `pf2e`, minimum 8.7.2, verified 8.7.2 |
 | Tests | `npm test` (Node built-in test runner, 94 tests passing as of 2026-11-01) |
@@ -230,6 +230,7 @@ Not measured: the production copies of both databases, and non-`public` schemas 
 
 ## Changelog
 
+- **0.1.9**: familiar actor guidance and shared import-table portraits; hosted HTTPS relay dialing; Exemplar ikon-choice gap documented. The 14.371 live audit remains tracked in #153.
 - **0.1.8**: match catalog and compatibility pins move to PF2e 8.7.2 and Foundry 14.371.
 - **0.1.7**: keep existing item ids when Foundry would reject a colliding `keepId` create, and retarget links. Extensionless campaign art is saved locally or skipped. A failed import restore is reported, including when the backup also fails. Image checks accept `avif` and `apng` and reject non-image `data:` URLs.
 - **Current main**: match catalog is generated from `wgi_rules` (migration 033) into a git-ignored `data/match-catalog.json` and loaded at runtime; hard-coded WG alias table removed; class-scoped renames and batched plans (migration 009); update manifests published for AMBA Bridge, PF2 import, Green VTT and the green sheet theme.
