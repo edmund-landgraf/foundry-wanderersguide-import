@@ -13,7 +13,7 @@ Status: open. Tested 2026-10-27 on local WGUI (localhost) and the local Foundry 
   - Class: skills Arcana, Nature, Medicine, Stealth, plus Int skills Religion, Society, Survival. Free boosts Int, Con, Dex, Wis.
   - Patron: **Spinner of Threads** (patron skill Deception). Hex cantrip Nudge Fate. Familiar spell Phase Familiar.
   - Spells (set_spells, source WITCH, PREPARED-LIST): familiar knows 10 cantrips (Daze, Detect Magic, Figment, Guidance, Light, Message, Prestidigitation, Read Aura, Shield, Telekinetic Projectile) and 5 rank-1 spells (Charm, Command, Fear, Phantom Pain, Sleep). Prepared: Daze, Detect Magic, Prestidigitation, Shield, Telekinetic Projectile; Command, Sleep.
-  - **Familiar abilities: WG never asks for them.**
+  - **Familiar abilities: WG never asks for them.** PF2e's Familiar (Witch) feature requires a patron-specific ability plus one player-selected familiar ability; the importer must not invent either choice.
 - 0 open choices at the end.
 
 ## WG result
