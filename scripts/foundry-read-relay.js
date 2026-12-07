@@ -2,8 +2,41 @@
 // This does not modify the existing Wanderer's Guide -> Foundry importer.
 
 export const DEFAULT_RELAY_URL = "http://127.0.0.1:8787";
+export const HOSTED_RELAY_URL = "https://wgui.wandersguide.site";
+
+/** Hosted Foundry cannot reach a loopback relay. A saved localhost default follows the page to the HTTPS relay. */
+export function relayUrlForWorld(pageOrigin, saved) {
+  const value = String(saved ?? "").trim();
+  let hosted = false;
+  try {
+    const url = new URL(pageOrigin);
+    hosted = url.protocol === "https:" && !["localhost", "127.0.0.1"].includes(url.hostname);
+  } catch { /* a missing page origin keeps the loopback default */ }
+  if (!value) return hosted ? HOSTED_RELAY_URL : DEFAULT_RELAY_URL;
+  if (hosted && value === DEFAULT_RELAY_URL) return HOSTED_RELAY_URL;
+  return value;
+}
+export const FOUNDRY_CONNECTION_CODE_LENGTH = 16;
+
+/** Shared secret for the read relay. Sixteen decimal digits; not a password. */
+export function generateFoundryConnectionCode(length = FOUNDRY_CONNECTION_CODE_LENGTH) {
+  const want = Math.min(Math.max(length, FOUNDRY_CONNECTION_CODE_LENGTH), 128);
+  let out = "";
+  while (out.length < want) {
+    if (globalThis.crypto?.getRandomValues) {
+      const bytes = new Uint8Array(want - out.length);
+      globalThis.crypto.getRandomValues(bytes);
+      for (const byte of bytes) out += String(byte % 10);
+    } else {
+      out += String(Math.floor(Math.random() * 10));
+    }
+  }
+  return out.slice(0, want);
+}
+
 const ACTOR_ID = /^[A-Za-z0-9]{1,32}$/;
-const WORLD_ID = /^[A-Za-z0-9]{1,32}$/; // Current WGUI relay contract.
+// Keep in sync with WandersGuideUI/server/foundry-relay-core.mjs.
+const WORLD_ID = /^[A-Za-z0-9](?:[A-Za-z0-9_-]{0,62}[A-Za-z0-9])?$/;
 const REQUEST_ID = /^[0-9a-f]{16}$/;
 const OMIT_KEYS = new Set([
   "biography", "notes", "gmnotes", "privatenotes", "secretnotes",
@@ -30,8 +63,8 @@ export function validateReadConfig({ code, worldId, origin, relayUrl }) {
   if (secret.length < 16 || secret.length > 128) {
     throw new Error("Set a connection code of 16 to 128 characters in Wanderer's Guide Import settings.");
   }
-  if (!WORLD_ID.test(String(worldId ?? ""))) {
-    throw new Error("This world ID is not supported by the current WGUI relay (letters and digits only).");
+  if (typeof worldId !== "string" || !WORLD_ID.test(worldId)) {
+    throw new Error("World ID must be 1–64 characters: letters or digits at both ends, with letters, digits, hyphens or underscores inside.");
   }
   let address;
   try { address = new URL(origin); }

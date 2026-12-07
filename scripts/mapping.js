@@ -157,6 +157,7 @@ export function buildPlan(exp) {
   // characters and is kept here so the importer can initialize the resource.
   const focusBonus = Number(ct.raw_data_dump?.variables?.FOCUS_POINT_BONUS?.value ?? 0);
   const focusMax = (ct.focus_spells ?? []).length ? Math.min(3, 1 + Math.max(0, focusBonus)) : 0;
+  const familiar = familiarPlan(exp);
 
   return {
     wgId: ch.id,
@@ -172,7 +173,38 @@ export function buildPlan(exp) {
     ...(focusMax ? { focusMax } : {}),
     entries,
     ...(skipped.length ? { skipped } : {}), ...(structural.length ? { structural } : {}), ...(grantedExtras.length ? { grantedExtras } : {}),
+    ...(familiar ? { familiar } : {}),
   };
+}
+
+const FAMILIAR_SLUGS = new Set(["familiar", "leshy-familiar"]);
+
+/**
+ * A PF2e familiar actor for a witch Familiar feature, a Leshy Familiar feat, or a future
+ * character.companions row. Abilities are only those the export actually lists.
+ */
+export function familiarPlan(exp) {
+  const ch = exp?.character ?? {};
+  const ff = exp?.content?.feats_features ?? {};
+  const features = ["classFeatures", "classFeats", "ancestryFeats", "otherFeats", "generalAndSkillFeats"]
+    .flatMap((key) => ff[key] ?? []);
+  const hit = features.find((f) => FAMILIAR_SLUGS.has(sluggify(f?.name)));
+  const companions = Array.isArray(ch.companions) ? ch.companions : [];
+  const row = companions.find((c) => c && /familiar/i.test([c.type, c.kind, c.companion_type, c.name].filter(Boolean).join(" ")));
+  if (!hit && !row) return null;
+  const abilities = (Array.isArray(row?.abilities) ? row.abilities : [])
+    .map((a) => (typeof a === "string" ? a : a?.name))
+    .filter(Boolean);
+  return {
+    name: row?.name || `${ch.name ?? "Unnamed"}'s Familiar`,
+    source: hit?.name ?? "character.companions",
+    abilities,
+  };
+}
+
+/** True when the familiar actor has no abilities yet and the export did not name any. */
+export function familiarNeedsAbilityBrowser(familiarSpec, actionCount = 0) {
+  return !!familiarSpec && !familiarSpec.abilities?.length && !actionCount;
 }
 
 /** Match entries against a compendium index: slug first, then an unambiguous name (or name+level). */
@@ -349,10 +381,44 @@ export function missReport(matched) {
 }
 
 export const FALLBACK_IMG = "icons/svg/mystery-man.svg";
+/** Extensions Foundry accepts at the end of an image path (v12–v14 ImageHelper). */
+export const FOUNDRY_IMAGE_EXTENSIONS = ["jpg", "jpeg", "png", "svg", "webp", "gif", "bmp", "tiff", "avif", "apng"];
+
+/**
+ * Foundry 14 checks the URL path, not the query string. A Google thumbnail such as
+ * `/images?q=...&s=10` has no extension and is rejected even though a browser can load it.
+ */
+export function imageUrlHasFoundryExtension(url) {
+  try {
+    const path = new URL(url, "http://local.invalid").pathname;
+    const dot = path.lastIndexOf(".");
+    if (dot < 0 || dot < path.lastIndexOf("/")) return false;
+    return FOUNDRY_IMAGE_EXTENSIONS.includes(path.slice(dot + 1).toLowerCase());
+  } catch {
+    return false;
+  }
+}
+
+/** data: URLs only when the media type is an image Foundry will store. Other data: values are rejected. */
+export function isFoundryDataImage(url) {
+  const mime = String(url ?? "").match(/^data:(image\/[a-z0-9.+-]+)[;,]/i)?.[1]?.toLowerCase();
+  if (!mime) return false;
+  const ext = mime === "image/jpeg" || mime === "image/jpg" ? "jpg"
+    : mime === "image/svg+xml" ? "svg"
+    : mime.startsWith("image/") ? mime.slice(6) : "";
+  return FOUNDRY_IMAGE_EXTENSIONS.includes(ext);
+}
+
+/** Remote path has a known image extension, or the value is a data:image of a known type. */
+export function imageUrlFoundryAccepts(url) {
+  return imageUrlHasFoundryExtension(url) || isFoundryDataImage(url);
+}
+
 /**
  * WG portrait URL -> something Foundry can load directly. Absolute http(s)/data URLs pass through
  * (WG public storage serves Access-Control-Allow-Origin: *, so tokens/WebGL can use it without
  * downloading). Relative storage paths resolve against the functions host (Supabase/Kong origin).
+ * Extensionless http(s) URLs still resolve here; the importer saves those into Data/ before use.
  */
 export function resolveImageUrl(raw, functionsUrl) {
   const v = String(raw ?? "").trim();

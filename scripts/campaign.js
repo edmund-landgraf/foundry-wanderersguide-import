@@ -3,7 +3,8 @@
 // flag (wgCampaignId + host) and updated in place; nothing else in the world is modified, except that
 // imported PCs with no folder can be filed into the campaign's actor folder.
 import { MODULE_ID } from "./constants.js";
-import { resolveImageUrl } from "./mapping.js";
+import { localizePortrait } from "./importer.js";
+import { imageUrlFoundryAccepts, resolveImageUrl } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const mine = (doc, campaignId, host) => doc.getFlag?.(MODULE_ID, "wgCampaignId") === campaignId && doc.getFlag?.(MODULE_ID, "host") === host;
@@ -12,6 +13,22 @@ const flags = (campaignId, host) => ({ [MODULE_ID]: { wgCampaignId: campaignId, 
 /** Resolved art URL for a campaign summary from api.js, or null. */
 export function campaignArtUrl(campaign, host) {
   return campaign?.imageUrl ? resolveImageUrl(campaign.imageUrl, host) : null;
+}
+
+/**
+ * URL Foundry can store as a scene background or journal image.
+ * Extensionless URLs are copied with the portrait downloader. A failed download is skipped.
+ */
+export async function resolveCampaignArt(campaign, host, localize = localizePortrait) {
+  const src = campaignArtUrl(campaign, host);
+  if (!src) return { src: null, notice: null };
+  if (imageUrlFoundryAccepts(src)) return { src, notice: null };
+  const local = await localize(`campaign-${campaign.id}`, src);
+  if (local) return { src: local, notice: null };
+  return {
+    src: null,
+    notice: "Campaign art has no image extension Foundry accepts and could not be saved into Data/wg-avatars, so the scene and journal were skipped. A Google thumbnail often fails the browser cross-site check and falls back the same way.",
+  };
 }
 
 function imageSize(src) {
@@ -108,9 +125,11 @@ async function fileActors(campaign, host, actors) {
 
 /** Apply the chosen options { journal, scene, folder } and whisper a summary. actors = the PCs just imported. */
 export async function applyCampaignArt(campaign, host, opts, actors = []) {
-  const src = campaignArtUrl(campaign, host);
   const lines = [];
-  if ((opts.journal || opts.scene) && !src) lines.push("This campaign has no art in Wanderer's Guide (campaign settings, image URL).");
+  const art = (opts.journal || opts.scene) ? await resolveCampaignArt(campaign, host) : { src: null, notice: null };
+  const src = art.src;
+  if ((opts.journal || opts.scene) && !src && !art.notice) lines.push("This campaign has no art in Wanderer's Guide (campaign settings, image URL).");
+  if (art.notice) lines.push(art.notice);
   try {
     if (opts.journal && src) { const r = await upsertJournal(campaign, src, host); lines.push(`Journal "${esc(r.doc.name)}": ${r.action}.`); }
     if (opts.scene && src) { const r = await upsertScene(campaign, src, host); lines.push(`Scene "${esc(r.doc.name)}" (not activated): ${r.action}.`); }

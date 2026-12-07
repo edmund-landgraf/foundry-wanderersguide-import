@@ -14,7 +14,8 @@
  *   node db/tools/sync-pf2e-catalog.mjs <foundryvtt_pf2e> --apply
  *
  * Default is a dry run. --apply writes the catalog and bestiary headers.
- * Postgres is the my-postgres container, database wgi_rules, user appuser.
+ * Postgres is the my-postgres container, database wgi_rules.
+ * User is appuser, or WGI_PG_USER (postgres on the VPS).
  */
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
@@ -56,7 +57,7 @@ if (!root) {
 
 const container = process.env.WGI_PG_CONTAINER || "my-postgres";
 const db = "wgi_rules";
-const user = "appuser";
+const user = process.env.WGI_PG_USER || "appuser";
 const ruleset = "pf2e-remaster";
 
 function psql(sql) {

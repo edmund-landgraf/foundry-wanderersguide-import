@@ -1,9 +1,48 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { managedTree, coverageHtml } from "../scripts/importer.js";
+import { managedTree, coverageHtml, retargetTakenIds } from "../scripts/importer.js";
 
 const M = "foundry-wanderersguide-import";
 const item = (id, extra = {}) => ({ id, flags: extra.flags ?? {}, system: extra.system ?? {} });
+
+test("retargetTakenIds mints a new id when keepId would collide and retargets links", () => {
+  let n = 0;
+  const randomID = () => `id${String(n++).padStart(14, "0")}`;
+  const docs = [
+    { _id: "bag", name: "Backpack", system: {}, flags: { pf2e: { itemGrants: { rope: { id: "rope" } } } } },
+    { _id: "free", name: "New", system: {} },
+    { _id: "rope", name: "Rope", system: { containerId: "bag" }, flags: { pf2e: { grantedBy: { id: "bag" } } } },
+    { name: "Shield", system: { location: { value: "entry" } }, flags: { pf2e: { rulesSelections: { choice: "entry" } } } },
+    { _id: "entry", name: "Arcane", type: "spellcastingEntry", system: { rules: [{ key: "ChoiceSet", selection: "entry" }] } },
+  ];
+  const map = retargetTakenIds(docs, ["bag", "entry"], randomID);
+  assert.equal(randomID().length, 16);
+  assert.equal(docs[0]._id, "id00000000000000");
+  assert.equal(docs[1]._id, "free");
+  assert.equal(docs[2]._id, "rope");
+  assert.equal(docs[2].system.containerId, "id00000000000000");
+  assert.equal(docs[2].flags.pf2e.grantedBy.id, "id00000000000000");
+  assert.equal(docs[0].flags.pf2e.itemGrants.rope.id, "rope");
+  assert.equal(docs[4]._id, "id00000000000001");
+  assert.equal(docs[3].system.location.value, "id00000000000001");
+  assert.equal(docs[3].flags.pf2e.rulesSelections.choice, "id00000000000001");
+  assert.equal(docs[4].system.rules[0].selection, "id00000000000001");
+  assert.deepEqual([...map.entries()], [["bag", "id00000000000000"], ["entry", "id00000000000001"]]);
+});
+
+test("retargetTakenIds changes only the later copy when one batch repeats an id", () => {
+  const docs = [
+    { _id: "same", name: "First", flags: { pf2e: { itemGrants: { child: { id: "same" } } } } },
+    { _id: "same", name: "Second", system: { containerId: "same" }, flags: { pf2e: { grantedBy: { id: "same" } } } },
+  ];
+  const map = retargetTakenIds(docs, [], () => "0123456789abcdef");
+  assert.equal(docs[0]._id, "same");
+  assert.equal(docs[0].flags.pf2e.itemGrants.child.id, "same");
+  assert.equal(docs[1]._id, "0123456789abcdef");
+  assert.equal(docs[1].system.containerId, "same");
+  assert.equal(docs[1].flags.pf2e.grantedBy.id, "same");
+  assert.equal(map.size, 0);
+});
 
 test("managedTree: module items plus everything granted from them, nothing else", () => {
   const items = [
@@ -158,6 +197,23 @@ test("import sets the prototype token name with the actor name", () => {
   const fields = forcedFields({ name: "Kota", imageUrl: null, level: 2, languages: [], attributes: {}, coins: {}, heroPoints: 0 }, "https://example.test", null, false);
   assert.equal(fields.name, "Kota");
   assert.equal(fields["prototypeToken.name"], "Kota");
+});
+
+test("extensionless portrait is stored locally instead of the remote URL", async () => {
+  const { FALLBACK_IMG } = await import("../scripts/mapping.js");
+  const { extensionFromImageBytes } = await import("../scripts/importer.js");
+  const google = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF83PKwdhBSFmn8y2vGQJ6YLluVW41Cv5jzlLSD-jdkg&s=10";
+  const bare = forcedFields({ name: "Kota", imageUrl: google, level: 1, languages: [], attributes: {}, coins: {}, heroPoints: 0 }, "https://example.test", null, false);
+  assert.equal(bare.img, FALLBACK_IMG);
+  assert.equal(bare["prototypeToken.texture.src"], FALLBACK_IMG);
+  const cached = forcedFields({ name: "Kota", imageUrl: google, localImage: "wg-avatars/81.jpg", level: 1, languages: [], attributes: {}, coins: {}, heroPoints: 0 }, "https://example.test", null, false);
+  assert.equal(cached.img, "wg-avatars/81.jpg");
+  assert.equal(cached["prototypeToken.texture.src"], "wg-avatars/81.jpg");
+  const direct = forcedFields({ name: "Kota", imageUrl: "https://h/portraits/a.png", level: 1, languages: [], attributes: {}, coins: {}, heroPoints: 0 }, "https://example.test", null, false);
+  assert.equal(direct.img, "https://h/portraits/a.png");
+  assert.equal(extensionFromImageBytes(new Uint8Array([0xff, 0xd8, 0xff]), ""), "jpg");
+  assert.equal(extensionFromImageBytes(new Uint8Array([0x89, 0x50, 0x4e, 0x47]), "application/octet-stream"), "png");
+  assert.equal(extensionFromImageBytes(new Uint8Array([1, 2, 3]), "image/webp"), "webp");
 });
 
 test("Exemplar inventory is scheduled before class grants", () => {

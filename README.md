@@ -5,9 +5,9 @@ Imports Pathfinder 2e player characters from Wanderer's Guide (WGUI) into the cu
 | | |
 |---|---|
 | Module id | `foundry-wanderersguide-import` |
-| Version | 0.1.5 |
-| Foundry | minimum 12, verified 14 (build 370) |
-| System | `pf2e`, minimum 8.7.1, verified 8.7.1 |
+| Version | 0.1.9 |
+| Foundry | minimum 12, verified 14 (build 371) |
+| System | `pf2e`, minimum 8.7.2, verified 8.7.2 |
 | Tests | `npm test` (Node built-in test runner, 94 tests passing as of 2026-11-01) |
 
 ## Install
@@ -40,8 +40,8 @@ This is a separate direction from the existing **WGUI → Foundry** character im
 ### Local setup
 
 1. In the **WandersGuideUI** repository run `npm run foundry-relay`. The relay listens at `http://127.0.0.1:8787`; it is not an endpoint inside the Foundry application.
-2. Open your PF2e world in Foundry as a **GM**, with this module enabled. Under **Configure Settings → Wanderer's Guide Import**, set **Foundry → WGUI connection code** to a random 16–128 character secret; do **not** use the Wanderer's Guide API Key, which is for the opposite direction. The new code and relay URL are **client-scope** settings, local to that GM's browser. Default relay URL: `http://127.0.0.1:8787`. Saving settings (or reloading the world) starts the read connector. Leaving the code blank disables it.
-3. In WGUI, use **Import from Foundry**, enter the exact Foundry browser **origin**, e.g. `http://localhost:30000`, and the same connection code. Select one character, review, and import in WGUI.
+2. Open your PF2e world in Foundry as a **GM**, with this module enabled. Under **Configure Settings → Wanderer's Guide Import**, click **Generate random number** for **Foundry → WGUI connection code** (16 decimal digits); do **not** use the Wanderer's Guide API Key, which is for the opposite direction. The code and relay URL are **client-scope** settings in that browser. Default relay URL: `http://127.0.0.1:8787`. Saving settings (or reloading the world) starts the read connector. Leaving the code blank disables it.
+3. In WGUI, use **Import from Foundry**, pick the same world **origin** as the Foundry address bar (`http://localhost:30000` or `http://127.0.0.1:30000`, not both), and paste the same connection code. Connect lists player characters in that world; select one or a party folder, review, and import.
 
 Only an open GM client dials the relay. It connects outward, waits for requests, and responds with summaries of `character` actors or one selected actor's source. It never starts an HTTP listener or reads an NPC. It strips biography, notes, descriptions, arbitrary module flags and other marked private fields before sending the actor source; `flags.pf2e.rulesSelections` is retained. The shared secret is never included in URL query parameters or logged. A configured remote relay must use HTTPS; non-loopback HTTP relay URLs are rejected.
 
@@ -74,7 +74,7 @@ The old Auth URL / client id settings are hidden and unused; the server scopes e
 
 ## Use
 
-Actors sidebar → **Import from Wanderer's Guide** → tick characters → **Import selected**.
+Actors sidebar → **Import from Wanderer's Guide** → tick characters → **Import selected**. The character list shows a portrait thumbnail when Wanderer's Guide supplies one.
 
 - Imports are planned and shown for review before anything is written; Cancel changes nothing.
 - Re-importing the same WG character updates the same actor (flags `wgId` + host) and keeps current HP, temporary HP, prepared spells and spell-slot usage where the spellcasting entry still exists.
@@ -85,7 +85,7 @@ Actors sidebar → **Import from Wanderer's Guide** → tick characters → **Im
 
 **Implemented (experimental):** character list, one-at-a-time JSON v4 export with 429 backoff, actor create/update by flags, compendium matching (slug, match-catalog aliases, then an unambiguous name or name+level) for ancestry, heritage, background, class, feats, spells and equipment; ChoiceSet hints; dependency-ordered GrantItem/ChoiceSet evaluation; runtime-grant reconciliation; rune/material parsing; spellcasting entries; WG custom items in a "Wanderer's Guide Homebrew" folder; optional dry-run diff and parity reporting; campaign selection and optional campaign art; level, languages, attributes and HP reconciliation.
 
-**Match catalog:** alias matching comes from a generated `data/match-catalog.json` (git-ignored, built from the rules database; see [db/README.md](db/README.md#match-catalog-export)). The file is stamped with the PF2e version in `module.json` (`verified`, currently 8.7.1) and loads only when the world runs that exact version. Minimum 6.0.0 still imports: without a matching catalog, imports run on exact names only and alias-dependent misses are reported as unresolved ("match catalog not loaded").
+**Match catalog:** alias matching comes from a generated `data/match-catalog.json` (git-ignored, built from the rules database; see [db/README.md](db/README.md#match-catalog-export)). The file is stamped with the PF2e version in `module.json` (`verified`, currently 8.7.2) and loads only when the world runs that exact version. Minimum 6.0.0 still imports: without a matching catalog, imports run on exact names only and alias-dependent misses are reported as unresolved ("match catalog not loaded").
 
 **Known limitations:** no Foundry-world integration test suite; parity covers a subset of the PF2e sheet; skills, saves, AC, perception, currency and several derived/proficiency fields are not yet forced from WG; campaign visibility can exceed exportability when WG has not granted the API client access to a PC. Class status: [docs/CLASS_COVERAGE.md](docs/CLASS_COVERAGE.md).
 
@@ -230,6 +230,9 @@ Not measured: the production copies of both databases, and non-`public` schemas 
 
 ## Changelog
 
+- **0.1.9**: familiar actor guidance and shared import-table portraits; hosted HTTPS relay dialing; Exemplar ikon-choice gap documented. The 14.371 live audit remains tracked in #153.
+- **0.1.8**: match catalog and compatibility pins move to PF2e 8.7.2 and Foundry 14.371.
+- **0.1.7**: keep existing item ids when Foundry would reject a colliding `keepId` create, and retarget links. Extensionless campaign art is saved locally or skipped. A failed import restore is reported, including when the backup also fails. Image checks accept `avif` and `apng` and reject non-image `data:` URLs.
 - **Current main**: match catalog is generated from `wgi_rules` (migration 033) into a git-ignored `data/match-catalog.json` and loaded at runtime; hard-coded WG alias table removed; class-scoped renames and batched plans (migration 009); update manifests published for AMBA Bridge, PF2 import, Green VTT and the green sheet theme.
 - **0.1.0**: first release; API-key-only auth via `wgui-ext` functions, WG server picker (Production / Custom), planned and reversible imports, coverage ledger and parity report.
 
