@@ -32,7 +32,17 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $utf8 = New-Object System.Text.UTF8Encoding $false
 $hostRoot = Split-Path -Parent $PSScriptRoot
-$excludeDirs = @('.git', 'node_modules', 'test', 'tests', '.github', '.vscode', 'coverage')
+$excludeDirs = @('.git', 'node_modules', 'test', 'tests', '.github', '.vscode', 'coverage', 'fixtures', 'fixture', '__fixtures__', '__tests__', '__mocks__', 'testdata', 'test-data')
+
+# Keep the runtime allowlist and candidate CI aligned. Custom -Include values
+# cannot override this restriction.
+function Test-ExcludedReleasePath([string] $RelativePath) {
+  $parts = @($RelativePath -split '/')
+  for ($i = 0; $i -lt $parts.Count - 1; $i++) {
+    if ($excludeDirs -contains $parts[$i] -or $parts[$i].StartsWith('.')) { return $true }
+  }
+  return ($RelativePath -match '\.zip$' -or $parts[-1] -match '\.(test|spec|fixture)\.[^/]+$')
+}
 
 $SourceDir = (Resolve-Path $SourceDir).Path
 $mjPath = Join-Path $SourceDir 'module.json'
@@ -68,8 +78,7 @@ if ($LASTEXITCODE -eq 0 -and $gitTop) {
   $files = Get-ChildItem $SourceDir -Recurse -File | ForEach-Object { $_.FullName.Substring($SourceDir.Length + 1) -replace '\\', '/' }
 }
 $files = $files | Where-Object {
-  $parts = $_ -split '/'
-  -not ($parts[0..($parts.Count - 2)] | Where-Object { $excludeDirs -contains $_ }) -and $_ -notmatch '\.zip$'
+  -not (Test-ExcludedReleasePath $_)
 } | Where-Object {
   $f = $_
   $Include | Where-Object { if ($_.EndsWith('/')) { $f.StartsWith($_) } else { $f -like $_ } }
@@ -126,6 +135,8 @@ try {
   $r = New-Object IO.StreamReader($root.Open()); $zmj = $r.ReadToEnd() | ConvertFrom-Json; $r.Dispose()
   if ($zmj.id -ne $ModuleId -or $zmj.version -ne $mj.version) { throw 'module.json inside the zip does not match the source.' }
   $names = $z.Entries | ForEach-Object FullName
+  $forbidden = @($names | Where-Object { Test-ExcludedReleasePath $_ })
+  if ($forbidden.Count) { throw "Test/fixture files in release archive: $($forbidden -join ', ')" }
   $needed = @($zmj.esmodules) + @($zmj.scripts) + @($zmj.styles) + @($zmj.languages | ForEach-Object path) | Where-Object { $_ }
   $missing = $needed | Where-Object { $names -notcontains $_ }
   if ($missing) { throw "Files referenced by module.json are missing from the zip: $($missing -join ', ')" }
