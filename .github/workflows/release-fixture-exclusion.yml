@@ -1,0 +1,20 @@
+name: Release fixture exclusion
+on:
+  pull_request:
+    paths:
+      - 'tools/release-module.ps1'
+      - 'tools/test-release-fixture-exclusion.ps1'
+      - '.github/workflows/release-fixture-exclusion.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Verify real packager with synthetic regression fixtures
+        shell: pwsh
+        run: ./tools/test-release-fixture-exclusion.ps1
