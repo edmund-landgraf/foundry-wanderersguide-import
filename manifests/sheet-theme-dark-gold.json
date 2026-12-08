@@ -1,0 +1,30 @@
+{
+  "id": "sheet-theme-dark-gold",
+  "title": "Sheet Theme: Dark Gold",
+  "description": "Recolors the PF2e character sheet from crimson to deep gold and amber while keeping text readable.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Edmund Landgraf"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system"
+      }
+    ]
+  },
+  "styles": [
+    "dark-gold.css"
+  ],
+  "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
+  "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/sheet-theme-dark-gold.json",
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/sheet-theme-dark-gold-v1.0.0/module.zip"
+}
+
