@@ -1,0 +1,25 @@
+{
+  "id": "purple-fvtt",
+  "title": "Purple FVTT",
+  "description": "Replaces Foundry's default red look with a purple lavender-fields watercolor background and a purple d20 pause icon. Optional dark-purple PF2e sheet theme.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Edmund Landgraf"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/purple-fvtt.js"
+  ],
+  "styles": [
+    "styles/purple-fvtt.css"
+  ],
+  "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
+  "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/purple-fvtt.json",
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/purple-fvtt-v0.1.0/module.zip"
+}
+
