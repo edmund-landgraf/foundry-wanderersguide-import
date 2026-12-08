@@ -1,0 +1,25 @@
+{
+  "id": "orange-fvtt",
+  "title": "Orange FVTT",
+  "description": "Replaces Foundry's default red look with a deep orange watercolor desert sunset background and a orange d20 pause icon. Optional dark-orange PF2e sheet theme.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Edmund Landgraf"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/orange-fvtt.js"
+  ],
+  "styles": [
+    "styles/orange-fvtt.css"
+  ],
+  "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
+  "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/orange-fvtt.json",
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/orange-fvtt-v0.1.0/module.zip"
+}
+
