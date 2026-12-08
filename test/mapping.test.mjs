@@ -32,13 +32,24 @@ test("catalog type map replaces the built-in document types", () => {
 });
 
 test("equipment matches a PF2e ammo document unless the catalog type map drops ammo", () => {
-  const index = [{ type: "ammo", slug: "arrows", name: "Arrows", uuid: "Compendium.pf2e.equipment-srd.arrows" }];
+  const index = [
+    { type: "ammo", slug: "arrows", name: "Arrows", uuid: "Compendium.pf2e.equipment-srd.arrows" },
+    { type: "ammo", slug: "sling-bullets", name: "Sling Bullets", uuid: "Compendium.pf2e.equipment-srd.sling-bullets" },
+  ];
   const entry = { kind: "equipment", packType: "equipment", name: "Arrows", slug: "arrows" };
   const [hit] = matchEntries([entry], index);
   assert.equal(hit.via, "slug");
   assert.equal(hit.match.type, "ammo");
   const [narrow] = matchEntries([entry], index, { catalog: { aliases: [], rules: [{ rule_kind: "type-map", payload: { equipment: ["weapon"] }, status: "active", priority: 10 }] } });
   assert.equal(narrow.match, null);
+  const catalog = JSON.parse(readFileSync(new URL("../data/match-catalog.json", import.meta.url)));
+  const [bullets] = matchEntries(
+    [{ kind: "equipment", packType: "equipment", name: "Sling Bullets", slug: "sling-bullets" }],
+    index,
+    { catalog },
+  );
+  assert.equal(bullets.via, "slug");
+  assert.equal(bullets.match.slug, "sling-bullets");
 });
 
 test("catalog lookup names keep usage parentheticals and generic materials", () => {
