@@ -1,0 +1,30 @@
+{
+  "id": "sheet-theme-dark-orange",
+  "title": "Sheet Theme: Dark Orange",
+  "description": "Recolors the PF2e character sheet from crimson to deep orange.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Edmund Landgraf"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system"
+      }
+    ]
+  },
+  "styles": [
+    "dark-orange.css"
+  ],
+  "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
+  "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/sheet-theme-dark-orange.json",
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/sheet-theme-dark-orange-v1.0.0/module.zip"
+}
+
