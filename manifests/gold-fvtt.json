@@ -1,0 +1,25 @@
+{
+  "id": "gold-fvtt",
+  "title": "Gold FVTT",
+  "description": "Replaces Foundry's default red look with a warm golden wheat watercolor background and a gold d20 pause icon. Optional dark-gold PF2e sheet theme.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Edmund Landgraf"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/gold-fvtt.js"
+  ],
+  "styles": [
+    "styles/gold-fvtt.css"
+  ],
+  "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
+  "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/gold-fvtt.json",
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/gold-fvtt-v0.1.0/module.zip"
+}
+
