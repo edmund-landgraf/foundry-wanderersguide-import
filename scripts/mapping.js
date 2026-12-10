@@ -202,6 +202,22 @@ export function familiarPlan(exp) {
   };
 }
 
+/** Action items on a familiar actor (PF2e familiar abilities are type action). */
+export function familiarAbilityCount(familiar) {
+  return [...(familiar?.items ?? [])].filter((item) => item.type === "action").length;
+}
+
+/** Minimum abilities the player must add when WG exported none (witch Familiar: patron + one pick). */
+export function familiarAbilityMinimum(familiarSpec) {
+  if (!familiarSpec || familiarSpec.abilities?.length) return 0;
+  return sluggify(familiarSpec.source) === "familiar" ? 2 : 1;
+}
+
+export function familiarAbilitiesSatisfied(familiarSpec, familiar) {
+  const need = familiarAbilityMinimum(familiarSpec);
+  return need === 0 || familiarAbilityCount(familiar) >= need;
+}
+
 /** True when the familiar actor has no abilities yet and the export did not name any. */
 export function familiarNeedsAbilityBrowser(familiarSpec, actionCount = 0) {
   return !!familiarSpec && !familiarSpec.abilities?.length && !actionCount;

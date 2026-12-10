@@ -39,9 +39,9 @@ function throughBothScrubs(flags) {
 test("both scrubs leave the allowlisted link and drop secrets", () => {
   const actor = throughBothScrubs({
     other: { token: "secret-token" },
-    "foundry-wanderersguide-import": { wgId: 15, host: HOST, importDigest: "digest", wgLeftovers: { a: 1 } },
+    "foundry-wanderersguide-import": { wgId: 15, host: HOST, importDigest: "digest", wgLeftovers: { a: 1 }, wgSelections: { "ancestry_op": "7" } },
   });
-  assert.deepEqual(actor.flags[LINK_FLAG], { wgId: 15, host: HOST });
+  assert.deepEqual(actor.flags[LINK_FLAG], { wgId: 15, host: HOST, wgSelections: { "ancestry_op": "7" } });
   assert.equal(JSON.stringify(actor).includes("secret"), false);
   assert.equal(JSON.stringify(actor).includes("digest"), false);
   assert.equal(actor.items[0].system.flags?.[LINK_FLAG], undefined);

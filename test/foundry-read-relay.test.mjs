@@ -38,7 +38,7 @@ function fixture({ isGM = true } = {}) {
       flags: {
         someModule: { password: "secret" },
         pf2e: { rulesSelections: { skill: "stealth" }, gmNotes: "never export" },
-        "foundry-wanderersguide-import": { wgId: 42, host: "https://amba.wandersguide.site/functions/v1/", importDigest: "secret digest", wgLeftovers: { note: "secret leftover" } },
+        "foundry-wanderersguide-import": { wgId: 42, host: "https://amba.wandersguide.site/functions/v1/", importDigest: "secret digest", wgLeftovers: { note: "secret leftover" }, wgSelections: { "class-feature-1_op": "88" } },
       },
       items: [{
         _id: "ITEM123", name: "Nimble Dodge", type: "feat",
@@ -50,7 +50,7 @@ function fixture({ isGM = true } = {}) {
         flags: {
           myModule: { privateNotes: "private" },
           pf2e: { rulesSelections: { choice: "yes" } },
-          "foundry-wanderersguide-import": { wgItemId: 7, wgInvId: 3, importDigest: "item digest" },
+          "foundry-wanderersguide-import": { wgItemId: 7, wgInvId: 3, wgContentId: 88, kind: "feat", importDigest: "item digest" },
         },
       }],
     }),
@@ -109,11 +109,11 @@ test("actor source strips biographies, private notes, descriptions and arbitrary
   assert.equal(data.system.attributes.hp.value, 22);
   assert.deepEqual(data.flags, {
     pf2e: { rulesSelections: { skill: "stealth" } },
-    [LINK_FLAG]: { wgId: 42, host: "https://amba.wandersguide.site/functions/v1/" },
+    [LINK_FLAG]: { wgId: 42, host: "https://amba.wandersguide.site/functions/v1/", wgSelections: { "class-feature-1_op": "88" } },
   });
   assert.deepEqual(data.items[0].flags, {
     pf2e: { rulesSelections: { choice: "yes" } },
-    [LINK_FLAG]: { wgItemId: 7, wgInvId: 3 },
+    [LINK_FLAG]: { wgItemId: 7, wgInvId: 3, wgContentId: 88, kind: "feat" },
   });
   assert.equal(data.items[0].system.flags?.[LINK_FLAG], undefined);
   const json = JSON.stringify(data);

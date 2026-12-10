@@ -6,7 +6,7 @@ import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
-import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser } from "./mapping.js";
+import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -754,6 +754,36 @@ export function watchPrompts(ctx, notes) {
   const timer = setInterval(tick, 200);
   return () => clearInterval(timer);
 }
+
+function openChoicePrompts() {
+  return [...(foundry.applications?.instances?.values?.() ?? [])].filter(
+    (app) => app.rendered && Array.isArray(app.choices) && app.choices.length > 0,
+  );
+}
+
+/** Block until every PF2e ChoiceSet dialog raised during apply has been answered or dismissed. */
+export async function waitForOpenChoicePrompts({ pollMs = 200, timeoutMs = 60 * 60 * 1000 } = {}) {
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    if (!openChoicePrompts().length) return;
+    await new Promise((r) => setTimeout(r, pollMs));
+  }
+  const titles = openChoicePrompts().map((a) => a.title ?? a.item?.name ?? "choice").join(", ");
+  throw new Error(`Timed out waiting for PF2e choice prompts: ${titles}`);
+}
+
+/** Block until the linked familiar has the minimum abilities WG did not export. */
+export async function waitForFamiliarAbilities(familiarId, familiarSpec, { pollMs = 400, timeoutMs = 60 * 60 * 1000 } = {}) {
+  const need = familiarAbilityMinimum(familiarSpec);
+  if (!familiarId || need === 0) return null;
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    const doc = game.actors?.get?.(familiarId) ?? null;
+    if (doc && familiarAbilitiesSatisfied(familiarSpec, doc)) return doc;
+    await new Promise((r) => setTimeout(r, pollMs));
+  }
+  throw new Error(`Timed out waiting for familiar abilities (${familiarAbilityCount(game.actors?.get?.(familiarId))}/${need})`);
+}
 // ---- Summaries for dry-run diff and parity -------------------------------------------------
 export function summarizeActor(actor) {
   if (!actor) return null;
@@ -1201,6 +1231,16 @@ export async function planImport(exp, { host, matchCatalog = null }) {
   const actor = findActor(plan, host) ?? null;
   const ctx = choiceContext(exp, plan, index, actor, { semanticSuffixes: catalog.semanticSuffixes, catalog });
   for (const s of plan.structural ?? []) ctx.unresolved.push({ owner: `${s.kind}: ${s.name}`, flag: null, status: s.status, reason: s.reason });
+  if (plan.familiar && familiarAbilityMinimum(plan.familiar) > 0) {
+    const need = familiarAbilityMinimum(plan.familiar);
+    ctx.unresolved.push({
+      owner: `familiar: ${plan.familiar.name}`,
+      flag: null,
+      reason: need > 1
+        ? `Wanderer's Guide did not export familiar abilities; add the patron ability and one player-selected familiar ability (${need} total) before the import finishes`
+        : "Wanderer's Guide did not export familiar abilities; add them in the familiar-ability browser before the import finishes",
+    });
+  }
   const notes = [];
   const problems = [];
   // Spellcasting entries get their ids now so spells can point at them.
@@ -1480,6 +1520,11 @@ async function applyImport(p, { onStep, parity, failAfter }) {
     else await actor.update({ [`flags.${MODULE_ID}.-=wgLeftovers`]: null });
     if (typeof actor.setFlag === "function") await actor.setFlag(MODULE_ID, "wgLeftovers", leftovers);
     else await actor.update({ [`flags.${MODULE_ID}.wgLeftovers`]: leftovers });
+    const selections = exp?.character?.operation_data?.selections;
+    if (selections && typeof selections === "object" && !Array.isArray(selections)) {
+      if (typeof actor.setFlag === "function") await actor.setFlag(MODULE_ID, "wgSelections", selections);
+      else await actor.update({ [`flags.${MODULE_ID}.wgSelections`]: selections });
+    }
     // Replacements exist: now remove the previous module-managed items.
     const stale = [...old].filter((id) => actor.items.has(id));
     if (stale.length) await actor.deleteEmbeddedDocuments("Item", stale);
@@ -1527,6 +1572,8 @@ async function applyImport(p, { onStep, parity, failAfter }) {
     // PF2e pool (for example a level-1 Champion at 1/1).
     const focusPatch = focusResourcePatch(plan, runtime, existing);
     if (focusPatch) await actor.update(focusPatch, { render: false });
+    step("choices");
+    await waitForOpenChoicePrompts();
   } catch (err) {
     stopPrompts();
     closeChoicePrompts();
@@ -1632,7 +1679,14 @@ export async function importCharacter(exp, { host, matchCatalog = null, onStep =
   }
   const { actor, parity: parityResult } = await applyImport(p, { onStep: step, parity, failAfter });
   const { plan, matched, misses, notes } = p;
-  const familiar = await upsertFamiliar(plan, actor, host, notes);
+  let familiar = await upsertFamiliar(plan, actor, host, notes);
+  if (familiar && plan.familiar && familiarAbilityMinimum(plan.familiar) > 0) {
+    step("familiar abilities");
+    ui.notifications?.info?.(`Wanderer's Guide import: add familiar abilities for ${plan.familiar.name}; import finishes when the familiar is complete.`);
+    familiar = await waitForFamiliarAbilities(familiar.id, plan.familiar);
+    p.ctx.unresolved = p.ctx.unresolved.filter((u) => !String(u.owner ?? "").startsWith("familiar:"));
+    notes.push(`Familiar "${plan.familiar.name}" has ${familiarAbilityCount(familiar)} familiar ${familiarAbilityCount(familiar) === 1 ? "ability" : "abilities"}.`);
+  }
   // Runtime grants can resolve an entry that was a miss in the preview.
   const covered = new Set(matched.filter((e) => e.coveredBy).map((e) => `${e.kind}: ${e.name}`));
   for (let i = misses.length - 1; i >= 0; i--) if (covered.has(misses[i])) misses.splice(i, 1);
@@ -1677,7 +1731,8 @@ export async function upsertFamiliar(plan, actor, host, notes = []) {
     });
   const placed = [...(familiar.items ?? [])].filter((item) => item.type === "action").length;
   if (familiarNeedsAbilityBrowser(plan.familiar, placed)) {
-    notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Wanderer's Guide did not export familiar abilities. The familiar sheet and the familiar-ability browser are open so you can add them.`);
+    const need = familiarAbilityMinimum(plan.familiar);
+    notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Wanderer's Guide did not export familiar abilities. The familiar sheet and the familiar-ability browser are open; add ${need} before the import finishes.`);
     try {
       await familiar.sheet?.render?.(true);
       await game.pf2e?.compendiumBrowser?.openActionTab?.({ categories: ["familiar"] });
@@ -1728,7 +1783,7 @@ export function buildImportDigest(p, { parity = null, duplicates = [] } = {}) {
   if (leftovers.length) check.push(`${leftovers.length} source values were stored on the actor and not applied as rules.`);
 
   for (const e of entries) if (e.kind === "formula" && !e.match) todo.push(`Add the formula ${e.name} on the crafting tab.`);
-  const asks = (p.ctx?.unresolved ?? []).filter((u) => /will ask|no options|left unresolved|no explicit/i.test(u.reason ?? ""));
+  const asks = (p.ctx?.unresolved ?? []).filter((u) => /will ask|no options|left unresolved|no explicit|before the import finishes/i.test(u.reason ?? ""));
   if (asks.length) todo.push(`Finish ${asks.length} choice${asks.length === 1 ? "" : "s"} that Wanderer's Guide did not answer.`);
 
   const seen = new Set();

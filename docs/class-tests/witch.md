@@ -34,5 +34,5 @@ Screenshots (`D:\tmp\wgui-newpc\`, copies in `/workspace/wgui-newpc/`): `91-shee
 
 | # | Problem | Expected | Actual | Layer | State |
 |---|---|---|---|---|---|
-| W1 | Familiar abilities | WG asks for familiar/master abilities | no choice offered; nothing exported | WGUI | open ([WandersGuideUI #15](https://github.com/edmund-landgraf/WandersGuideUI/issues/15)) |
+| W1 | Familiar abilities | WG asks for familiar/master abilities | WG still offers nothing; importer links a familiar actor, opens the ability browser, and **blocks until** the patron + player familiar abilities are added (2 for witch Familiar) | WGUI export gap; importer handled ([#120](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/120)) / [WGUI #15](https://github.com/edmund-landgraf/WandersGuideUI/issues/15) |
 | W2 | Nested answers | familiar spell and Wellspring tradition consumed | listed as unresolved; results still correct | importer | open ([#8](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/8)) |

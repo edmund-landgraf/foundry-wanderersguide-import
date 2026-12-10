@@ -78,8 +78,9 @@ export function validateReadConfig({ code, worldId, origin, relayUrl }) {
 }
 
 export const LINK_FLAG = "foundry-wanderersguide-import";
-const ACTOR_LINK_KEYS = ["wgId", "host"];
-const ITEM_LINK_KEYS = ["wgItemId", "wgInvId"];
+/** Character-state keys the WG→Foundry importer wrote. Digest HTML stays off the wire. */
+const ACTOR_LINK_KEYS = ["wgId", "host", "wgSelections"];
+const ITEM_LINK_KEYS = ["wgItemId", "wgInvId", "wgContentId", "kind", "wgVariable"];
 
 /** Origin comparison for the Wanderer's Guide functions host. Not a world id. */
 export function sameFunctionsHost(left, right) {
