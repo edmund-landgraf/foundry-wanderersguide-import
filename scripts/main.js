@@ -60,13 +60,15 @@ function startFoundryReadRelay() {
 }
 
 Hooks.once("init", () => {
+  // World + restricted so Foundry v14 Game Settings lists this module (client-only
+  // settings do not get a category there).
   game.settings.register(MODULE_ID, "readRelayCode", {
     name: "WGI.Settings.ReadRelayCode.Name", hint: "WGI.Settings.ReadRelayCode.Hint",
-    scope: "client", config: true, type: String, default: "",
+    scope: "world", config: true, restricted: true, type: String, default: "",
   });
   game.settings.register(MODULE_ID, "readRelayUrl", {
     name: "WGI.Settings.ReadRelayUrl.Name", hint: "WGI.Settings.ReadRelayUrl.Hint",
-    scope: "client", config: true, type: String, default: DEFAULT_RELAY_URL,
+    scope: "world", config: true, restricted: true, type: String, default: DEFAULT_RELAY_URL,
   });
   game.settings.register(MODULE_ID, "apiKey", {
     name: "WGI.Settings.ApiKey.Name", hint: "WGI.Settings.ApiKey.Hint",

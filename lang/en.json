@@ -12,7 +12,7 @@
   "WGI.Settings.FunctionsUrl.Name": "Custom server URL",
   "WGI.Settings.FunctionsUrl.Hint": "Only used when WG server is Custom. Base URL of the Wanderer's Guide edge functions. Local dev: http://127.0.0.1:8000/functions/v1",
   "WGI.Settings.ReadRelayCode.Name": "Foundry → WGUI connection code",
-  "WGI.Settings.ReadRelayCode.Hint": "GM only. Generate random number, then paste the same code into Wanderer's Guide Import from Foundry. Stored in this browser only.",
+  "WGI.Settings.ReadRelayCode.Hint": "GM only. Generate random number, then paste the same code into Wanderer's Guide Import from Foundry.",
   "WGI.Settings.ReadRelayUrl.Name": "Foundry → WGUI relay URL",
   "WGI.Settings.ReadRelayUrl.Hint": "Local relay: http://127.0.0.1:8787. A hosted world uses https://wgui.wandersguide.site unless you set another HTTPS relay.",
   "WGI.Settings.ReadRelayGenerate": "Generate random number"
