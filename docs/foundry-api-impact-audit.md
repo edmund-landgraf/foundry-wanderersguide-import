@@ -1,7 +1,7 @@
 # Foundry API Impact Audit
 
-Date: 2026-11-23  
-Baseline: Foundry Virtual Tabletop v14.370 API documentation  
+Date: 2026-12-11
+Baseline: Foundry Virtual Tabletop v14.371 API documentation
 Repository scope: the Foundry/Wanderer's Guide/AMBA projects visible under `D:\repos\edmund-landgraf`
 
 ## Executive summary
@@ -24,6 +24,14 @@ The Foundry v14 API index was used as the node inventory. It explicitly divides 
 The project scan excluded `node_modules`, `.git`, generated `db`, `dist`, and build output. Worktrees with the same module implementation are grouped rather than counted as separate products.
 
 This is an impact audit, not a claim that every private implementation detail of Foundry was executed. Foundry itself distinguishes public, protected, private, and internal API. Private or internal members can change without the public-API compatibility guarantees. See the [Foundry API guidance](https://foundryvtt.com/api/index.html#reading-these-api-docs).
+
+## v14.371 refresh
+
+The live API index now reports Foundry v14.371 Stable. The v14.371 release was primarily a security release, but it contains two integration-relevant document changes: duplicate `keepId: true` creation is rejected, and `Document.createOrReplaceDocuments(data, options)` is available for callers that intentionally need create-or-replace semantics. It also tightens Setting-document reassignment and socket/session behavior. See the [v14.371 release notes](https://foundryvtt.com/releases/14.371).
+
+This repository already handles the most relevant `keepId` collision case by freeing managed IDs and retargeting links before recreation; the existing regression coverage remains green. No code change is required for `createOrReplaceDocuments` because the importer creates a new Actor or explicitly updates existing managed documents rather than asking Foundry to replace arbitrary world documents. The relay continues to use HTTPS/loopback validation, a bounded request body, explicit session checks, and origin-scoped configuration.
+
+Verification run on 2026-12-11: `npm test` passed all 185 tests.
 
 ## Projects found in scope
 

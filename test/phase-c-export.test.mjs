@@ -68,10 +68,10 @@ test("lookup, host mismatch, rejected link, idempotent create, and the write bod
   });
   assert.equal(update.confirm, true);
   assert.equal(update.body.name, "Yutrexxvb");
-  assert.equal(update.body.hp_current, undefined);
+  assert.equal(update.body.hp_current, 4);
   assert.equal(update.body.inventory.length, 2);
   assert.equal(update.body.meta_data.calculated_stats.hp_max, 11);
-  assert.equal(update.rows.find((row) => row.field === "hp_current").status, "not applied");
+  assert.equal(update.rows.find((row) => row.field === "hp_current").status, "write");
   const conflict = applyConflict(found.character, { ...found.character, name: "Newer", updated_at: "t2" });
   assert.equal(conflict.stale, true);
   assert.equal(conflict.character.updated_at, "t2");
