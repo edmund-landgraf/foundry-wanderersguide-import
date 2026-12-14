@@ -244,17 +244,26 @@ export function jsonUtf8ByteLength(value) {
 }
 
 /** One browser owner for the relay. A second GM tab waits instead of replacing the session. */
-export function createRelayLease({ storage, key, ownerId, ttlMs = 15000, now = () => Date.now() }) {
+export function createRelayLease({ storage, key, ownerId, ttlMs = 45000, now = () => Date.now() }) {
   const read = () => {
     try { return JSON.parse(storage.getItem(key) || "null"); }
     catch { return null; }
+  };
+  const write = () => {
+    storage.setItem(key, JSON.stringify({ ownerId, expiresAt: now() + ttlMs }));
+    return read()?.ownerId === ownerId;
   };
   return {
     tryAcquire() {
       const cur = read();
       if (cur && cur.ownerId !== ownerId && Number(cur.expiresAt) > now()) return false;
-      storage.setItem(key, JSON.stringify({ ownerId, expiresAt: now() + ttlMs }));
-      return read()?.ownerId === ownerId;
+      return write();
+    },
+    /** Extend our lease. Never takes a lease another tab still holds. */
+    renew() {
+      const cur = read();
+      if (!cur || cur.ownerId !== ownerId) return false;
+      return write();
     },
     release() {
       if (read()?.ownerId === ownerId) storage.removeItem(key);
@@ -273,13 +282,30 @@ export async function runFoundryReadRelay({
   const state = (value) => {
     if (lastState !== value) { lastState = value; onState(value); }
   };
+  let renewTimer = null;
+  const stopRenew = () => { clearInterval(renewTimer); renewTimer = null; };
+  const startRenew = () => {
+    stopRenew();
+    if (!lease?.renew) return;
+    renewTimer = setInterval(() => { lease.renew(); }, 10000);
+  };
   if (lease) {
     if (!lease.tryAcquire()) state("waiting");
     while (!signal?.aborted && !lease.tryAcquire()) await delay(leaseWaitMs, signal);
     if (signal?.aborted) return;
+    startRenew();
   }
+  try {
   while (!signal?.aborted && gameRef.user?.isGM) {
     try {
+      if (lease && !lease.renew()) {
+        session = null;
+        stopRenew();
+        state("waiting");
+        while (!signal?.aborted && !lease.tryAcquire()) await delay(leaseWaitMs, signal);
+        if (signal?.aborted) break;
+        startRenew();
+      }
       if (!session) {
         const result = await post(fetchImpl, settings.relayUrl, "/foundry-relay/v1/connect", {
           code: settings.code, worldId: settings.worldId, origin: settings.origin,
@@ -315,15 +341,23 @@ export async function runFoundryReadRelay({
         reply.status = 502;
       }
       await post(fetchImpl, settings.relayUrl, "/foundry-relay/v1/respond", reply, session, signal);
-      if (lease && !lease.tryAcquire()) { session = null; state("waiting"); await delay(leaseWaitMs, signal); }
+      if (lease && !lease.renew()) { session = null; stopRenew(); state("waiting"); await delay(leaseWaitMs, signal); }
     } catch (error) {
       if (signal?.aborted || error?.name === "AbortError") break;
       // Do not log errors/requests: a failed fetch may contain a secret URL
       // or a bearer session token in an environment-specific error string.
       session = null;
+      if (lease && !lease.renew()) {
+        stopRenew();
+        state("waiting");
+        continue;
+      }
       state("disconnected");
       await delay(backoffMs, signal);
     }
   }
-  lease?.release();
+  } finally {
+    stopRenew();
+    lease?.release();
+  }
 }

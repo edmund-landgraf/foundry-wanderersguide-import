@@ -259,6 +259,38 @@ test("a tab blocked on the lease reports waiting, not disconnected", async () =>
   holder.release();
 });
 
+test("a tab that lost the lease does not reconnect and replace the session", async () => {
+  const store = new Map();
+  const storage = { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v), removeItem: (k) => store.delete(k) };
+  let clock = 1_000;
+  const now = () => clock;
+  const leader = createRelayLease({ storage, key: "relay-lost", ownerId: "tab-a", ttlMs: 1_000, now });
+  const other = createRelayLease({ storage, key: "relay-lost", ownerId: "tab-b", ttlMs: 60_000, now });
+  const paths = [];
+  const controller = new AbortController();
+  const states = [];
+  const pending = runFoundryReadRelay({
+    gameRef: fixture(), config, signal: controller.signal, lease: leader, backoffMs: 0, leaseWaitMs: 30,
+    onState: (state) => states.push(state),
+    fetchImpl: async (url) => {
+      const path = new URL(url).pathname;
+      paths.push(path);
+      if (path.endsWith("/connect")) {
+        return { ok: true, json: async () => ({ session: "opaque-session-0123456789", worldId: "price-of-prophecy-test" }) };
+      }
+      clock = 10_000;
+      assert.equal(other.tryAcquire(), true);
+      return { ok: false, status: 401, json: async () => ({ message: "Connection code rejected." }) };
+    },
+  });
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  controller.abort();
+  await pending;
+  assert.deepEqual(paths, ["/foundry-relay/v1/connect", "/foundry-relay/v1/wait"]);
+  assert.equal(states.at(-1), "waiting");
+  assert.equal(other.renew(), true);
+});
+
 test("non-GM clients do not contact the relay", async () => {
   let called = false;
   await runFoundryReadRelay({
