@@ -142,8 +142,10 @@ function onHeaderButtons(app, buttons) {
   });
 }
 
-// V13+ name, and the V12 name for the same Application V1 buttons. Not Application V2.
-for (const hook of ["getApplicationV1HeaderButtons", "getApplicationHeaderButtons"]) {
+// Application V1 calls get${ClassName}HeaderButtons up the chain and stops at ActorSheet
+// (baseApplication). getApplicationHeaderButtons and getApplicationV1HeaderButtons never run
+// for the PF2e character sheet, so the import dialog had no header control.
+for (const hook of ["getActorSheetHeaderButtons", "getApplicationHeaderButtons", "getApplicationV1HeaderButtons"]) {
   Hooks.on(hook, onHeaderButtons);
 }
 
