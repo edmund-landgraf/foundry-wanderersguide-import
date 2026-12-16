@@ -192,9 +192,13 @@ export function familiarPlan(exp) {
   const companions = Array.isArray(ch.companions) ? ch.companions : [];
   const row = companions.find((c) => c && /familiar/i.test([c.type, c.kind, c.companion_type, c.name].filter(Boolean).join(" ")));
   if (!hit && !row) return null;
-  const abilities = (Array.isArray(row?.abilities) ? row.abilities : [])
+  const listed = (Array.isArray(row?.abilities) ? row.abilities : [])
     .map((a) => (typeof a === "string" ? a : a?.name))
     .filter(Boolean);
+  const prepared = (Array.isArray(ch.meta_data?.familiar_abilities) ? ch.meta_data.familiar_abilities : [])
+    .map((a) => (typeof a === "string" ? a.trim() : ""))
+    .filter(Boolean);
+  const abilities = [...new Set([...listed, ...prepared])];
   return {
     name: row?.name || `${ch.name ?? "Unnamed"}'s Familiar`,
     source: hit?.name ?? "character.companions",
@@ -216,6 +220,16 @@ export function familiarAbilityMinimum(familiarSpec) {
 export function familiarAbilitiesSatisfied(familiarSpec, familiar) {
   const need = familiarAbilityMinimum(familiarSpec);
   return need === 0 || familiarAbilityCount(familiar) >= need;
+}
+
+/** One familiar-abilities compendium row for this name, or null when the name is missing or shared. */
+export function uniqueFamiliarAbility(rows, name) {
+  const slug = sluggify(name);
+  const label = String(name ?? "").trim().toLowerCase();
+  const hits = (rows ?? []).filter((row) => sluggify(row?.name) === slug || String(row?.name ?? "").trim().toLowerCase() === label);
+  const inPack = hits.filter((row) => String(row?.uuid ?? "").includes("familiar-abilities"));
+  const pool = inPack.length ? inPack : hits;
+  return pool.length === 1 ? pool[0] : null;
 }
 
 /** True when the familiar actor has no abilities yet and the export did not name any. */

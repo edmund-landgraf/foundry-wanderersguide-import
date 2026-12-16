@@ -481,11 +481,18 @@ test("a witch Familiar or Leshy Familiar plans one linked familiar actor and no 
   const named = familiarPlan({ character: { name: "Hesper", companions: [{ name: "Nightbloom", type: "familiar", abilities: ["Flier"] }] }, content: {} });
   assert.equal(named.name, "Nightbloom");
   assert.deepEqual(named.abilities, ["Flier"]);
+  const prepared = familiarPlan({ character: { name: "Hesper", companions: null, meta_data: { familiar_abilities: ["Flier", "Lifelink"] } }, content: { feats_features: { classFeatures: [{ name: "Familiar" }] } } });
+  assert.deepEqual(prepared.abilities, ["Flier", "Lifelink"]);
   assert.equal(familiarPlan({ character: { name: "Fighter", companions: null }, content: { feats_features: { classFeats: [{ name: "Toughness" }] } } }), null);
   const { familiarNeedsAbilityBrowser } = await import("../scripts/mapping.js");
   assert.equal(familiarNeedsAbilityBrowser(witch, 0), true);
   assert.equal(familiarNeedsAbilityBrowser(witch, 2), false);
   assert.equal(familiarNeedsAbilityBrowser(named, 0), false);
+  assert.equal(familiarNeedsAbilityBrowser(prepared, 0), false);
+  const { uniqueFamiliarAbility } = await import("../scripts/mapping.js");
+  const flier = { name: "Flier", uuid: "Compendium.pf2e.familiar-abilities.Item.flier" };
+  assert.equal(uniqueFamiliarAbility([flier, { name: "Flier", uuid: "Compendium.pf2e.feats-srd.Item.flier" }], "Flier").uuid, flier.uuid);
+  assert.equal(uniqueFamiliarAbility([{ name: "Flier", uuid: "a" }, { name: "Flier", uuid: "b" }], "Flier"), null);
 });
 
 test("portrait: Google thumbnail paths have no Foundry image extension", async () => {

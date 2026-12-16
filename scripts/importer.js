@@ -6,7 +6,7 @@ import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
-import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied } from "./mapping.js";
+import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied, uniqueFamiliarAbility } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -1740,9 +1740,27 @@ export async function upsertFamiliar(plan, actor, host, notes = []) {
       console.warn(`${MODULE_ID} | could not open the familiar ability browser`, err);
     }
   } else if (plan.familiar.abilities?.length && !placed) {
-    notes.push(`Familiar "${plan.familiar.name}" is linked to ${actor.name}. Exported abilities were not added: ${plan.familiar.abilities.join(", ")}.`);
+    await placeFamiliarAbilities(familiar, plan.familiar.abilities, notes, plan.familiar.name, actor.name);
   }
   return familiar;
+}
+
+async function placeFamiliarAbilities(familiar, names, notes, familiarName, masterName) {
+  const pack = game.packs?.find?.((entry) => entry.metadata?.id === "familiar-abilities" || entry.collection === "pf2e.familiar-abilities");
+  const index = pack ? (pack.indexed ? pack.index : await pack.getIndex()) : [];
+  const created = [];
+  const missed = [];
+  for (const name of names) {
+    const hit = uniqueFamiliarAbility(index, name);
+    const doc = hit ? await fromUuid(hit.uuid).catch(() => null) : null;
+    if (!doc) { missed.push(name); continue; }
+    const data = doc.toObject();
+    delete data._id;
+    created.push(data);
+  }
+  if (created.length) await familiar.createEmbeddedDocuments("Item", created, { render: false });
+  if (created.length) notes.push(`Familiar "${familiarName}" is linked to ${masterName}. Added ${created.map((row) => row.name).join(", ")}.`);
+  if (missed.length) notes.push(`Familiar "${familiarName}" is linked to ${masterName}. No single familiar-abilities compendium match for ${missed.join(", ")}.`);
 }
 
 const DIGEST_START = "<!-- wgi-import-digest -->";
