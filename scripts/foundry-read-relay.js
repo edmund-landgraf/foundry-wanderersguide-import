@@ -161,8 +161,55 @@ function actorNumber(value) {
   return typeof value === "number" && Number.isFinite(value) ? value : undefined;
 }
 
-/** Identity only for catalog monsters and hazards. Player actors keep the importer snapshot. */
-export function foundryCombatPushBody(gameRef, combat) {
+function itemNumber(value) {
+  const raw = value && typeof value === "object" && "value" in value ? value.value : value;
+  return actorNumber(raw);
+}
+
+/** Fight state only: hit points, conditions, hero points, focus, and spell slots left. */
+export function foundryCombatState(actor) {
+  if (!actor) return null;
+  const hp = actor.system?.attributes?.hp ?? {};
+  const conditions = [];
+  const spellSlots = [];
+  for (const item of actor.items?.contents ?? []) {
+    if (item.type === "condition") {
+      const name = String(item.name ?? "").trim();
+      if (!name) continue;
+      const value = itemNumber(item.system?.value);
+      conditions.push({ name, ...(value !== undefined ? { value } : {}) });
+      continue;
+    }
+    if (item.type !== "spellcastingEntry") continue;
+    const source = String(item.name ?? "").trim() || "Spells";
+    const slots = item.system?.slots;
+    if (!slots || typeof slots !== "object") continue;
+    for (const [key, slot] of Object.entries(slots)) {
+      const rank = Number(String(key).replace(/\D/g, ""));
+      const max = itemNumber(slot?.max);
+      if (!rank || max === undefined) continue;
+      const value = itemNumber(slot?.value);
+      spellSlots.push({ source, rank, max, value: value ?? max });
+    }
+  }
+  const heroPoints = itemNumber(actor.system?.resources?.heroPoints);
+  const focus = itemNumber(actor.system?.resources?.focus);
+  const current = actorNumber(hp.value);
+  const temp = actorNumber(hp.temp);
+  const max = actorNumber(hp.max);
+  return {
+    ...(current !== undefined ? { hp: current } : {}),
+    ...(temp !== undefined ? { hpTemp: temp } : {}),
+    ...(max !== undefined ? { hpMax: max } : {}),
+    ...(heroPoints !== undefined ? { heroPoints } : {}),
+    ...(focus !== undefined ? { focus } : {}),
+    conditions,
+    spellSlots,
+  };
+}
+
+/** Identity only for catalog monsters and hazards. A known player sends fight state, not the sheet. */
+export function foundryCombatPushBody(gameRef, combat, knownActorIds = null) {
   if (!gameRef?.user?.isGM || !combat) return null;
   const combatId = String(combat.id ?? "");
   if (!ACTOR_ID.test(combatId)) return null;
@@ -176,15 +223,18 @@ export function foundryCombatPushBody(gameRef, combat) {
     const hpMax = actorNumber(actor.system?.attributes?.hp?.max);
     if (actor.type === "character") {
       if (!ACTOR_ID.test(String(actor.id ?? ""))) continue;
-      const source = readFoundryCharacter(gameRef, actor.id);
-      if (!source) continue;
+      const known = knownActorIds instanceof Set && knownActorIds.has(actor.id);
+      const source = known ? null : readFoundryCharacter(gameRef, actor.id);
+      const combatState = foundryCombatState(actor);
+      if (!source && !combatState) continue;
       combatants.push({
         kind: "character",
         actorId: actor.id,
         name: String(actor.name ?? ""),
         ...(initiative !== undefined ? { initiative } : {}),
         ...(hp !== undefined ? { hp } : {}),
-        actor: source,
+        ...(combatState ? { combat: combatState } : {}),
+        ...(source ? { actor: source } : {}),
       });
       continue;
     }

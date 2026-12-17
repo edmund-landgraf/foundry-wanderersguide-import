@@ -149,8 +149,25 @@ for (const hook of ["getActorSheetHeaderButtons", "getApplicationHeaderButtons",
   Hooks.on(hook, onHeaderButtons);
 }
 
+function pushedActorIds() {
+  try {
+    const raw = globalThis.localStorage?.getItem(`${MODULE_ID}.pushedActors.${game.world?.id}`);
+    const ids = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(ids) ? ids.filter((id) => typeof id === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function rememberPushedActors(ids) {
+  if (!globalThis.localStorage || !game.world?.id || !Array.isArray(ids)) return;
+  const next = pushedActorIds();
+  for (const id of ids) if (typeof id === "string") next.add(id);
+  globalThis.localStorage.setItem(`${MODULE_ID}.pushedActors.${game.world.id}`, JSON.stringify([...next]));
+}
+
 async function onPushCombat(combat) {
-  const body = foundryCombatPushBody(game, combat);
+  const body = foundryCombatPushBody(game, combat, pushedActorIds());
   if (!body) {
     ui.notifications?.warn("Push to Wanderer's Guide needs an open combat.");
     return;
@@ -166,6 +183,7 @@ async function onPushCombat(combat) {
       session,
       body,
     });
+    rememberPushedActors(result.linkedActorIds);
     ui.notifications?.info(result.message || `Pushed "${body.name}" to Wanderer's Guide.`);
   } catch (error) {
     ui.notifications?.warn(error?.message || "Wanderer's Guide did not answer.");

@@ -6,6 +6,7 @@ import {
   sameFunctionsHost, reduceRelayStatus, initialRelayStatus, LINK_FLAG,
   generateFoundryConnectionCode, relayUrlForWorld, HOSTED_RELAY_URL, DEFAULT_RELAY_URL,
   foundryCombatPushBody,
+  foundryCombatState,
 } from "../scripts/foundry-read-relay.js";
 
 const CODE = "random-test-code-0123456789";
@@ -324,6 +325,42 @@ test("a combat push sends the player actor and only a monster name", () => {
   assert.equal(body.combatants[1].slug, "goblin-warrior");
   assert.equal(body.combatants[1].items, undefined);
   assert.equal(body.combatants[1].disposition, -1);
+});
+
+test("a known player push sends fight state and leaves the sheet off the wire", () => {
+  const pc = {
+    id: "ACTOR123", type: "character", name: "Kota",
+    system: {
+      attributes: { hp: { value: 8, temp: 2, max: 30 } },
+      resources: { heroPoints: { value: 1 }, focus: { value: 0 } },
+      details: { level: { value: 3 } },
+      abilities: { dex: { mod: 1 } },
+    },
+    items: { contents: [
+      { type: "condition", name: "Frightened", system: { value: { value: 1 } } },
+      { type: "spellcastingEntry", name: "Arcane", system: { slots: { slot1: { max: 2, value: 1 } } } },
+      { type: "background", name: "Scholar" },
+    ] },
+    toObject() { return { name: "Kota", system: { details: { level: { value: 3 } } } }; },
+  };
+  const gameRef = {
+    user: { isGM: true },
+    world: { id: "price-of-prophecy-test" },
+    actors: { get: () => pc },
+  };
+  const body = foundryCombatPushBody(gameRef, {
+    id: "combat1",
+    combatants: { contents: [{ actor: pc, initiative: 12 }] },
+  }, new Set(["ACTOR123"]));
+  assert.equal(body.combatants[0].actor, undefined);
+  assert.equal(body.combatants[0].combat.hp, 8);
+  assert.equal(body.combatants[0].combat.hpTemp, 2);
+  assert.equal(body.combatants[0].combat.heroPoints, 1);
+  assert.equal(body.combatants[0].combat.conditions[0].name, "Frightened");
+  assert.equal(body.combatants[0].combat.spellSlots[0].value, 1);
+  assert.equal(foundryCombatState(pc).focus, 0);
+  assert.equal(JSON.stringify(body).includes("Scholar"), false);
+  assert.equal(JSON.stringify(body).includes("dex"), false);
 });
 
 test("a combat push marks hazards and ignores a non-GM or a nameless monster", () => {
