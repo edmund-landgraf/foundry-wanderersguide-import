@@ -5,6 +5,7 @@ import {
   readFoundryCharacter, runFoundryReadRelay, jsonUtf8ByteLength, createRelayLease,
   sameFunctionsHost, reduceRelayStatus, initialRelayStatus, LINK_FLAG,
   generateFoundryConnectionCode, relayUrlForWorld, HOSTED_RELAY_URL, DEFAULT_RELAY_URL,
+  foundryCombatPushBody,
 } from "../scripts/foundry-read-relay.js";
 
 const CODE = "random-test-code-0123456789";
@@ -48,6 +49,7 @@ function fixture({ isGM = true } = {}) {
           flags: { "foundry-wanderersguide-import": { wgItemId: 9 } },
         },
         flags: {
+          core: { sourceId: "Compendium.pf2e.feats-srd.Item.nimble" },
           myModule: { privateNotes: "private" },
           pf2e: { rulesSelections: { choice: "yes" } },
           "foundry-wanderersguide-import": { wgItemId: 7, wgInvId: 3, wgContentId: 88, kind: "feat", importDigest: "item digest" },
@@ -116,6 +118,7 @@ test("actor source strips biographies, private notes, descriptions and arbitrary
     [LINK_FLAG]: { wgItemId: 7, wgInvId: 3, wgContentId: 88, kind: "feat" },
   });
   assert.equal(data.items[0].system.flags?.[LINK_FLAG], undefined);
+  assert.equal(data.items[0].foundrySource, "compendium");
   const json = JSON.stringify(data);
   for (const forbidden of ["GM-only secret", "private text", "private item description", "someModule", "myModule", "gmNotes", "secret digest", "secret leftover", "item digest"]) {
     assert.equal(json.includes(forbidden), false, "should not export " + forbidden);
@@ -289,6 +292,62 @@ test("a tab that lost the lease does not reconnect and replace the session", asy
   assert.deepEqual(paths, ["/foundry-relay/v1/connect", "/foundry-relay/v1/wait"]);
   assert.equal(states.at(-1), "waiting");
   assert.equal(other.renew(), true);
+});
+
+test("a combat push sends the player actor and only a monster name", () => {
+  const pc = {
+    id: "ACTOR123", type: "character", name: "Kota",
+    system: { attributes: { hp: { value: 20, max: 30 } }, details: { level: { value: 3 } } },
+    toObject() { return { name: "Kota", items: [{ name: "Heal", type: "spell" }], system: { skills: { stealth: { rank: 1 } } } }; },
+  };
+  const goblin = {
+    id: "GOBLIN1", type: "npc", name: "Goblin Warrior",
+    system: { slug: "goblin-warrior", attributes: { hp: { value: 6, max: 6 } }, items: [{ name: "Dogslicer" }] },
+  };
+  const gameRef = {
+    user: { isGM: true },
+    world: { id: "price-of-prophecy-test" },
+    actors: { get: (id) => (id === "ACTOR123" ? pc : null) },
+  };
+  const body = foundryCombatPushBody(gameRef, {
+    id: "combat1",
+    name: "Ambush",
+    combatants: { contents: [
+      { actor: pc, initiative: 14, token: { disposition: 1 } },
+      { actor: goblin, initiative: 8, token: { disposition: -1 } },
+    ] },
+  });
+  assert.equal(body.combatants[0].kind, "character");
+  assert.equal(body.combatants[0].actor.items[0].name, "Heal");
+  assert.equal(body.combatants[1].kind, "creature");
+  assert.equal(body.combatants[1].name, "Goblin Warrior");
+  assert.equal(body.combatants[1].slug, "goblin-warrior");
+  assert.equal(body.combatants[1].items, undefined);
+  assert.equal(body.combatants[1].disposition, -1);
+});
+
+test("a combat push marks hazards and ignores a non-GM or a nameless monster", () => {
+  const pit = { id: "PIT1", type: "hazard", name: "Hidden Pit", system: { details: { disable: "secret lever" } } };
+  const blank = { id: "BLANK1", type: "npc", name: "   ", system: {} };
+  const gameRef = {
+    user: { isGM: true },
+    world: { id: "price-of-prophecy-test" },
+    actors: { get: () => null },
+  };
+  const body = foundryCombatPushBody(gameRef, {
+    id: "combat9",
+    name: "",
+    scene: { name: "Cellar" },
+    combatants: { contents: [
+      { actor: pit, token: { disposition: -1 } },
+      { actor: blank },
+    ] },
+  });
+  assert.equal(body.name, "Cellar");
+  assert.equal(body.combatants.length, 1);
+  assert.equal(body.combatants[0].kind, "hazard");
+  assert.equal(body.combatants[0].system, undefined);
+  assert.equal(foundryCombatPushBody({ user: { isGM: false }, world: { id: "price-of-prophecy-test" } }, { id: "combat9" }), null);
 });
 
 test("non-GM clients do not contact the relay", async () => {

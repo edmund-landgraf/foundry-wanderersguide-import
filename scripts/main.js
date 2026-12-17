@@ -1,6 +1,6 @@
 import { MODULE_ID, DEFAULT_FUNCTIONS_URL } from "./constants.js";
 import { addSheetHeaderButtons, exportHandoffMessage, importLinkedCharacter, openImportDialog } from "./dialog.js";
-import { DEFAULT_RELAY_URL, createRelayLease, generateFoundryConnectionCode, getFoundryReadRelayStatus, relayUrlForWorld, runFoundryReadRelay, setFoundryReadRelayStatus, validateReadConfig } from "./foundry-read-relay.js";
+import { DEFAULT_RELAY_URL, createRelayLease, foundryCombatPushBody, generateFoundryConnectionCode, getFoundryReadRelayStatus, getFoundryRelaySession, pushFoundryCombat, relayUrlForWorld, runFoundryReadRelay, setFoundryReadRelayStatus, validateReadConfig } from "./foundry-read-relay.js";
 import { assertSecureFunctionsUrl } from "./api.js";
 
 let foundryReadController = null;
@@ -148,6 +148,43 @@ function onHeaderButtons(app, buttons) {
 for (const hook of ["getActorSheetHeaderButtons", "getApplicationHeaderButtons", "getApplicationV1HeaderButtons"]) {
   Hooks.on(hook, onHeaderButtons);
 }
+
+async function onPushCombat(combat) {
+  const body = foundryCombatPushBody(game, combat);
+  if (!body) {
+    ui.notifications?.warn("Push to Wanderer's Guide needs an open combat.");
+    return;
+  }
+  const session = getFoundryRelaySession();
+  if (!session) {
+    ui.notifications?.warn("Wanderer's Guide did not answer. Connect this world with the same connection code first.");
+    return;
+  }
+  try {
+    const result = await pushFoundryCombat({
+      relayUrl: relayUrlForWorld(globalThis.location?.origin, game.settings.get(MODULE_ID, "readRelayUrl")),
+      session,
+      body,
+    });
+    ui.notifications?.info(result.message || `Pushed "${body.name}" to Wanderer's Guide.`);
+  } catch (error) {
+    ui.notifications?.warn(error?.message || "Wanderer's Guide did not answer.");
+  }
+}
+
+Hooks.on("renderCombatTracker", (app, html) => {
+  if (!game.user?.isGM) return;
+  const root = html?.[0] ?? html;
+  if (!root?.querySelector || root.querySelector(".wgi-push-encounter")) return;
+  const combat = app?.viewed ?? game.combat;
+  if (!combat) return;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "wgi-push-encounter";
+  btn.textContent = game.i18n.localize("WGI.PushEncounter");
+  btn.addEventListener("click", () => { void onPushCombat(combat); });
+  (root.querySelector(".combat-controls") ?? root.querySelector("nav") ?? root).append(btn);
+});
 
 Hooks.on("renderActorDirectory", (_app, html) => {
   const root = html[0] ?? html;

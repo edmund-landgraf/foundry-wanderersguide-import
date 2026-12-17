@@ -157,6 +157,78 @@ export function listFoundryCharacters(gameRef) {
     });
 }
 
+function actorNumber(value) {
+  return typeof value === "number" && Number.isFinite(value) ? value : undefined;
+}
+
+/** Identity only for catalog monsters and hazards. Player actors keep the importer snapshot. */
+export function foundryCombatPushBody(gameRef, combat) {
+  if (!gameRef?.user?.isGM || !combat) return null;
+  const combatId = String(combat.id ?? "");
+  if (!ACTOR_ID.test(combatId)) return null;
+  const worldId = String(gameRef.world?.id ?? "");
+  const combatants = [];
+  for (const row of combat.combatants?.contents ?? combat.turns ?? []) {
+    const actor = row.actor ?? row.token?.actor;
+    if (!actor) continue;
+    const initiative = actorNumber(row.initiative);
+    const hp = actorNumber(actor.system?.attributes?.hp?.value);
+    const hpMax = actorNumber(actor.system?.attributes?.hp?.max);
+    if (actor.type === "character") {
+      if (!ACTOR_ID.test(String(actor.id ?? ""))) continue;
+      const source = readFoundryCharacter(gameRef, actor.id);
+      if (!source) continue;
+      combatants.push({
+        kind: "character",
+        actorId: actor.id,
+        name: String(actor.name ?? ""),
+        ...(initiative !== undefined ? { initiative } : {}),
+        ...(hp !== undefined ? { hp } : {}),
+        actor: source,
+      });
+      continue;
+    }
+    const name = String(actor.name ?? "").trim();
+    if (!name) continue;
+    const slug = actor.system?.slug ?? actor.system?.details?.slug;
+    const level = actorNumber(actor.system?.details?.level?.value);
+    const disposition = actorNumber(row.token?.disposition ?? actor.prototypeToken?.disposition);
+    combatants.push({
+      kind: actor.type === "hazard" ? "hazard" : "creature",
+      name,
+      ...(typeof slug === "string" && slug ? { slug } : {}),
+      ...(level !== undefined ? { level } : {}),
+      ...(disposition !== undefined ? { disposition } : {}),
+      ...(initiative !== undefined ? { initiative } : {}),
+      ...(hp !== undefined ? { hp } : {}),
+      ...(hpMax !== undefined ? { hpMax } : {}),
+    });
+  }
+  return {
+    worldId,
+    combatId,
+    name: String(combat.name || combat.scene?.name || "Encounter"),
+    combatants,
+  };
+}
+
+export async function pushFoundryCombat({ fetchImpl = fetch, relayUrl, session, body, signal }) {
+  if (!session) throw Object.assign(new Error("Wanderer's Guide did not answer."), { status: 502 });
+  const response = await fetchImpl(`${String(relayUrl).replace(/\/$/, "")}/foundry-relay/v1/push`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "X-WGI-Relay-Session": session },
+    body: JSON.stringify(body),
+    signal,
+    cache: "no-store",
+  });
+  let json = null;
+  try { json = await response.json(); } catch { json = null; }
+  if (!response.ok || !json?.ok) {
+    throw Object.assign(new Error(json?.message || "Wanderer's Guide did not answer."), { status: response.status });
+  }
+  return json;
+}
+
 export function readFoundryCharacter(gameRef, actorId) {
   if (!gameRef?.user?.isGM || !ACTOR_ID.test(String(actorId ?? ""))) return null;
   const actor = gameRef.actors?.get?.(actorId);
@@ -171,7 +243,10 @@ export function readFoundryCharacter(gameRef, actorId) {
   cleaned.flags = withLinkage(source.flags, ACTOR_LINK_KEYS);
   if (Array.isArray(cleaned.items) && Array.isArray(source.items)) {
     cleaned.items.forEach((item, index) => {
-      if (item && typeof item === "object") item.flags = withLinkage(source.items[index]?.flags, ITEM_LINK_KEYS);
+      if (!item || typeof item !== "object") return;
+      item.flags = withLinkage(source.items[index]?.flags, ITEM_LINK_KEYS);
+      const sourceId = source.items[index]?.flags?.core?.sourceId;
+      item.foundrySource = typeof sourceId === "string" && sourceId.startsWith("Compendium.") ? "compendium" : "world";
     });
   }
   return cleaned;
@@ -182,6 +257,16 @@ export function initialRelayStatus() {
 }
 
 let relayStatus = initialRelayStatus();
+let relaySession = null;
+
+export function getFoundryRelaySession() {
+  return relaySession;
+}
+
+export function setFoundryRelaySession(session) {
+  relaySession = typeof session === "string" && session.length >= 16 ? session : null;
+  return relaySession;
+}
 
 export function getFoundryReadRelayStatus() {
   return { ...relayStatus };
@@ -313,12 +398,13 @@ export async function runFoundryReadRelay({
         if (typeof result.session !== "string" || result.session.length < 16 ||
             result.worldId !== settings.worldId) throw new Error("Invalid WGUI relay session.");
         session = result.session;
+        setFoundryRelaySession(session);
         if (!lease || lease.tryAcquire()) state("connected");
       }
       const job = await post(fetchImpl, settings.relayUrl, "/foundry-relay/v1/wait", {}, session, signal);
       if (signal?.aborted) break;
       if (job.type === "idle") continue;
-      if (job.type === "bye") { session = null; continue; }
+      if (job.type === "bye") { session = null; setFoundryRelaySession(null); continue; }
       if ((job.type !== "list" && job.type !== "actor") ||
           typeof job.requestId !== "string" || !REQUEST_ID.test(job.requestId)) {
         throw new Error("Invalid WGUI relay job.");
@@ -341,12 +427,13 @@ export async function runFoundryReadRelay({
         reply.status = 502;
       }
       await post(fetchImpl, settings.relayUrl, "/foundry-relay/v1/respond", reply, session, signal);
-      if (lease && !lease.renew()) { session = null; stopRenew(); state("waiting"); await delay(leaseWaitMs, signal); }
+      if (lease && !lease.renew()) { session = null; setFoundryRelaySession(null); stopRenew(); state("waiting"); await delay(leaseWaitMs, signal); }
     } catch (error) {
       if (signal?.aborted || error?.name === "AbortError") break;
       // Do not log errors/requests: a failed fetch may contain a secret URL
       // or a bearer session token in an environment-specific error string.
       session = null;
+      setFoundryRelaySession(null);
       if (lease && !lease.renew()) {
         stopRenew();
         state("waiting");
