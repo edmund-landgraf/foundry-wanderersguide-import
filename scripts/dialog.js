@@ -161,7 +161,7 @@ export function importFailureMessage(error) {
 }
 
 /** Application V1 header buttons. Import, then Export, immediately before Close. */
-export function addSheetHeaderButtons(app, buttons, { user, importLabel = "Import from Wanderer's Guide", exportLabel = "Export to Wanderer's Guide", onImport = () => {}, onExport = () => {} } = {}) {
+export function addSheetHeaderButtons(app, buttons, { user, importLabel = "Import WG", exportLabel = "Export WG", onImport = () => {}, onExport = () => {} } = {}) {
   if (!Array.isArray(buttons)) return false;
   const actor = app?.actor ?? app?.document;
   if (!sheetImportTarget(actor, user)) return false;
