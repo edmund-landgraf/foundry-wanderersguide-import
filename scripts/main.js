@@ -201,7 +201,13 @@ Hooks.on("renderCombatTracker", (app, html) => {
   btn.className = "wgi-push-encounter";
   btn.textContent = game.i18n.localize("WGI.PushEncounter");
   btn.addEventListener("click", () => { void onPushCombat(combat); });
-  (root.querySelector(".combat-controls") ?? root.querySelector("nav") ?? root).append(btn);
+  const controls = root.querySelector(".combat-controls") ?? root.querySelector("nav");
+  const header = controls?.closest?.("header");
+  const slot = document.createElement("div");
+  slot.className = "wgi-push-encounter-row";
+  slot.append(btn);
+  if (header) header.insertAdjacentElement("afterend", slot);
+  else root.append(slot);
 });
 
 Hooks.on("renderActorDirectory", (_app, html) => {
