@@ -36,14 +36,16 @@
   white-space: nowrap;
 }
 
-/* Own row under the encounter controls so Begin/End Encounter keep the control bar. */
-.wgi-push-encounter-row {
+/* Compact row under Begin/End Encounter. flex:none keeps the combatant list as the growing pane. */
+.combat-sidebar .wgi-push-encounter-row,
+#combat .wgi-push-encounter-row,
+#combat-popout .wgi-push-encounter-row {
   display: block;
   box-sizing: border-box;
-  width: 100%;
-  flex: 1 0 100%;
-  margin: 0.25rem 0 0;
-  padding: 0 0.25rem;
+  flex: none;
+  width: auto;
+  margin: 0;
+  padding: 0 var(--element-spacing, 8px);
 }
 
 .wgi-push-encounter-row .wgi-push-encounter {
