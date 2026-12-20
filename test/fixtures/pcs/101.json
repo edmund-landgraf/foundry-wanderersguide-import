@@ -1,0 +1,3262 @@
+{
+ "version": 4,
+ "character": {
+  "id": 101,
+  "name": "Corwin Ashguard",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": [
+    {
+     "id": "f92dd00b-949e-4a73-83fa-09ec7cf85c25",
+     "item": {
+      "id": 7090,
+      "name": "Longsword",
+      "bulk": "1",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.",
+      "group": "WEAPON",
+      "hands": "1",
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "",
+      "meta_data": {
+       "hp": 20,
+       "bulk": {},
+       "group": "sword",
+       "range": null,
+       "runes": {
+        "potency": 0,
+        "property": [],
+        "striking": 0
+       },
+       "damage": {
+        "die": "d8",
+        "dice": 1,
+        "extra": "",
+        "damageType": "slashing"
+       },
+       "hp_max": 20,
+       "reload": "",
+       "source": {
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=386",
+        "book": "Player Core",
+        "page": "278"
+       },
+       "charges": {},
+       "foundry": {
+        "bonus": 0,
+        "items": [],
+        "rules": [],
+        "bonus_damage": 0,
+        "container_id": null,
+        "splash_damage": 0
+       },
+       "category": "martial",
+       "hardness": 5,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "base_item": "longsword",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "broken_threshold": 10
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 4855047718232654,
+      "price": {
+       "gp": 1
+      },
+      "traits": [
+       1854
+      ],
+      "availability": null,
+      "search_tsv": "'3':21B '4':23B 'blade':14B 'edg':7B,11B 'feet':24B 'heavi':16B 'length':26B 'longsword':1A,2B 'one':6B 'one-edg':5B 're':19B 'sword':12B 'two':10B 'two-edg':9B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    },
+    {
+     "id": "0bae83cb-b5de-49bd-83a0-8f938e7fa6b0",
+     "item": {
+      "id": 7855,
+      "name": "Steel Shield",
+      "bulk": "1",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "Like [wooden shields](link_item_7961), steel shields come in a variety of shapes and sizes. Though more expensive than wooden shields, they are much more durable.",
+      "group": "SHIELD",
+      "hands": null,
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "",
+      "meta_data": {
+       "hp": 20,
+       "bulk": {},
+       "group": "",
+       "runes": {},
+       "damage": {
+        "die": "",
+        "dice": 1,
+        "extra": "",
+        "damageType": ""
+       },
+       "hp_max": 20,
+       "source": {
+        "url": "https://2e.aonprd.com/Shields.aspx?ID=19",
+        "book": "Player Core",
+        "page": "274"
+       },
+       "charges": {},
+       "foundry": {
+        "items": [],
+        "rules": [],
+        "container_id": null
+       },
+       "ac_bonus": 2,
+       "category": "",
+       "hardness": 5,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "base_item": "steel-shield",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "speed_penalty": 0,
+       "broken_threshold": 10
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 8496888359860700,
+      "price": {
+       "gp": 2
+      },
+      "traits": [],
+      "availability": null,
+      "search_tsv": "'7961':8B 'come':11B 'durabl':29B 'expens':21B 'item':7B 'like':3B 'link':6B 'much':27B 'shape':16B 'shield':2A,5B,10B,24B 'size':18B 'steel':1A,9B 'though':19B 'varieti':14B 'wooden':4B,23B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    }
+   ]
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 8,
+    "name": "Human",
+    "rarity": "COMMON",
+    "description": "> _Humans are diverse and adaptable people with wide potential and deep ambitions._\n\nAs unpredictable and varied as any of Golarion’s peoples, humans have exceptional drive and the capacity to endure and expand. Though many civilizations thrived before humanity rose to prominence, humans have built some of the greatest and the most terrible societies throughout the course of history, and today they are the most populous people in the realms around the Inner Sea.\n\nHumans’ ambition, versatility, and exceptional potential have led to their status as the world’s predominant ancestry. Their empires and nations are vast, sprawling things, and their citizens carve names for themselves with the strength of their sword arms and the power of their spells. Humanity is diverse and tumultuous, running the gamut from nomadic to imperial, sinister to saintly. Many of them venture forth to explore, to map the expanse of the multiverse, to search for long-lost treasure, or to lead mighty armies to conquer their neighbors—for no better reason than because they can.\n\nIf you want a character who can be just about anything, you should play a human.",
+    "trait_id": 1436,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-human-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 3,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 8
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[]"
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "19f57f26-d317-47e8-a6b8-2518475b8fec",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     },
+     {
+      "id": "caaef25f-bf08-4ffb-acde-848fe25de069",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "6f2f6144-289c-4763-b96d-95e2d16d1fb9",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "d363245a-016b-4be7-96e2-5e8c5e1ae061",
+      "type": "select",
+      "data": {
+       "title": "Select a Language",
+       "modeType": "FILTERED",
+       "optionType": "LANGUAGE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "ea13f297-bce0-47cf-9036-f893d308f58e",
+        "type": "LANGUAGE"
+       }
+      }
+     }
+    ],
+    "uuid": 8797965731613621,
+    "deprecated": null,
+    "search_tsv": "'adapt':6B 'ambit':77B 'ambitions._':13B 'ancestri':92B 'anyth':184B 'arm':114B 'armi':161B 'around':72B 'better':168B 'built':46B 'capac':30B 'carv':104B 'charact':178B 'citizen':103B 'civil':37B 'conquer':163B 'cours':58B 'deep':12B 'divers':4B,123B 'drive':27B 'empir':94B 'endur':32B 'except':26B,80B 'expand':34B 'expans':146B 'explor':142B 'forth':140B 'gamut':128B 'golarion':21B 'greatest':50B 'histori':60B 'human':1A,2B,24B,40B,44B,76B,121B,189B 'imperi':132B 'inner':74B 'lead':159B 'led':83B 'long':154B 'long-lost':153B 'lost':155B 'mani':36B,136B 'map':144B 'mighti':160B 'multivers':149B 'name':105B 'nation':96B 'neighbor':165B 'nomad':130B 'peopl':7B,23B,68B 'play':187B 'popul':67B 'potenti':10B,81B 'power':117B 'predomin':91B 'promin':43B 'realm':71B 'reason':169B 'rose':41B 'run':126B 'saint':135B 'sea':75B 'search':151B 'sinist':133B 'societi':55B 'spell':120B 'sprawl':99B 'status':86B 'strength':110B 'sword':113B 'terribl':54B 'thing':100B 'though':35B 'thrive':38B 'throughout':56B 'today':62B 'treasur':156B 'tumultu':125B 'unpredict':15B 'vari':17B 'vast':98B 'ventur':139B 'versatil':78B 'want':176B 'wide':9B 'world':89B",
+    "meta_data": null
+   },
+   "background": {
+    "id": 751,
+    "name": "Martial Disciple",
+    "rarity": "COMMON",
+    "description": "> _You dedicated yourself to intense training and rigorous study to become a great warrior. The school you attended might have been a traditionalist monastery, an elite military academy, or the local branch of a prestigious mercenary organization._\n\nChoose two attribute boosts. One must be to Strength or Dexterity, and one is a free attribute boost.\n\nYou're trained in your choice of the Acrobatics or Athletics skill. You gain a skill feat: [Cat Fall](link_feat_19983) if you chose Acrobatics or [Quick Jump](link_feat_20443) if you chose Athletics. You're also trained in the Warfare Lore skill.",
+    "operations": [
+     {
+      "id": "931ce3b1-dc3b-444a-a244-88a19bb785e9",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "6496ff20-a7f0-4747-9c3b-0e0035e8c30e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "70e7cc15-dcca-4b5a-9a3e-57cf853b0fd4",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "03987ba9-0ae3-4d6e-ae45-6108cdab94b2",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "9dd39116-d3db-4cf1-9a75-0323292aa738",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_DEX",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "4ba33902-1239-4f65-9485-f437008a4a4e",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "c8e55416-934a-447d-b300-931ec35d08d3",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "a49a8ec6-5000-4a50-8edd-0fe091857ced",
+      "type": "select",
+      "data": {
+       "title": "Select Acrobatics or Athletics",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "6d78615d-c3da-4a85-8af7-85cf17d2b47e",
+         "type": "CUSTOM",
+         "title": "Acrobatics",
+         "description": "You're trained in Acrobatics and you gain the [Cat Fall](link_feat_19983) skill feat.",
+         "operations": [
+          {
+           "id": "5d2a94fd-586e-4174-aedb-dbd99ab01810",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ACROBATICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "a75fe58f-da8d-4265-9dea-68a01a24454e",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 19983
+           }
+          }
+         ]
+        },
+        {
+         "id": "db08e06e-e1c6-4c12-9fd0-87a3273284d7",
+         "type": "CUSTOM",
+         "title": "Athletics",
+         "description": "You're trained in Athletics and you gain the [Quick Jump](link_feat_20443) skill feat.",
+         "operations": [
+          {
+           "id": "52794ad8-ca7d-4f64-93d4-cbff558671e3",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ATHLETICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "f4ee8c40-344e-4707-9016-dabc04ec94ea",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 20443
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "c67bff50-4c30-4efc-afbd-2712f709cfae",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_WARFARE",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 8662832055483308,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'19983':79B '20443':89B 'academi':30B 'acrobat':66B,83B 'also':96B 'athlet':68B,93B 'attend':20B 'attribut':42B,56B 'becom':13B 'boost':43B,57B 'branch':34B 'cat':75B 'choic':63B 'choos':40B 'chose':82B,92B 'dedic':4B 'dexter':50B 'discipl':2A 'elit':28B 'fall':76B 'feat':74B,78B,88B 'free':55B 'gain':71B 'great':15B 'intens':7B 'jump':86B 'link':77B,87B 'local':33B 'lore':101B 'martial':1A 'mercenari':38B 'might':21B 'militari':29B 'monasteri':26B 'must':45B 'one':44B,52B 'organization._':39B 'prestigi':37B 'quick':85B 're':59B,95B 'rigor':10B 'school':18B 'skill':69B,73B,102B 'strength':48B 'studi':11B 'traditionalist':25B 'train':8B,60B,97B 'two':41B 'warfar':100B 'warrior':16B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=432",
+      "book": "Player Core",
+      "page": "87"
+     }
+    }
+   },
+   "class": {
+    "id": 149,
+    "name": "Exemplar",
+    "rarity": "RARE",
+    "description": "> _As the war god died, his power rained through the many planes of creation, sparking conflict and instilling divine energy in those previously without it. Whether you were directly touched by this power, claimed it from an ancient being or artifact, or whether it awoke something long dormant in your lineage, a spark of the divine now blazes within your soul, granting you abilities, sacred weapons, and divine signifiers that reach into the realm previously reserved for gods and legends. How you wield these tools and grow your power is for you to decide—you may become a hero or you may turn to selfish ends, but one thing is certain: you intend to carve your epithet in history, immortalized in the memory of gods and mortals alike._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou fight on the vanguard, scattering lesser foes to the winds. You concentrate your divine energy into the right weapon or tool for the moment. When an arrow strikes your skin, it stings no more than a flea; when your spear strikes forward, it can pierce gods.\n\n### **During Social Encounters…**\n\nYou naturally cut a larger-than-life figure. You may use your personal magnetism to inspire others, or you might be a lone and brooding figure who seldom speaks. Either way, your actions and words hang in the air with weight.\n\n### **While Exploring…**\n\nYou feel for the flow of fate, knowing that your path will bring you to your next quest. You may take special interest in certain aspects of nature, society, or the cosmos as your divine spark begins to find itself drawn to certain powers.\n\n### **In Downtime…**\n\nInactivity rarely suits an exemplar, so you seek out additional deeds or quests to spread your name. You might search for creatures to slay, compete in athletic contests, or quest for lost artifacts.\n\n### **You Might…**\n\n*   Chase glory across the land, beyond the sea, and over the horizon.\n    \n*   Take other heroes under your wing, that your legend may live on through them.\n    \n*   Feel the weight of immense expectations and obligation.\n    \n\n### **Others Probably…**\n\n*   Look to you in times of crisis, thinking you can handle any challenge.\n    \n*   Think of you as larger than life, more of the figure of a story than a living adventurer.\n    \n*   Mistake your heroism and capability for pride and aloofness.",
+    "operations": [
+     {
+      "id": "a70dfae0-8c4d-45cf-9b17-2d89a1bcbb54",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "d2ee3ecf-9acb-4dde-a0a4-5b727408f8e6",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "e348ec9c-cd43-46e7-9575-109e3cc191cf",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "14e3cce7-9c3b-4b44-baa9-f874b9c350a1",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "2d792de3-1f94-4b2f-acb0-06e9791236ac",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "5f2f4c16-8a76-41c8-9fc3-d296dea76351",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "cffe3564-3d6a-4eca-aa32-f3efb59e66ab",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "1ce9b83b-8d24-4548-8298-2ae36b2e8810",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "05887cb7-193c-4b35-82d1-fa3255edb99c",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "b649ee76-9c41-424f-8c29-48dd3564a45d",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "44597605-dc76-4b34-b791-6681a38c87f3",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 10
+      }
+     },
+     {
+      "id": "78e231b8-a494-45d2-b5d3-5edcf4b38b52",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_RELIGION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "177da19f-5883-41a8-b390-4d7a0d815616",
+      "type": "select",
+      "data": {
+       "title": "Select a Key Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "050967b8-f2ee-45cc-a1cd-f9cfec205e5e",
+         "type": "CUSTOM",
+         "title": "Strength",
+         "description": "Your key attribute is Strength.",
+         "operations": [
+          {
+           "id": "ca138b90-5971-4ea6-af89-f3161186c7db",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_STR"
+            }
+           }
+          },
+          {
+           "id": "a7486935-9920-4b5c-9fe6-a76b84d67ff4",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_STR",
+            "value": {
+             "value": 1
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "240c35c7-f58c-4250-9227-75363c4c8f4d",
+         "type": "CUSTOM",
+         "title": "Dexterity",
+         "description": "Your key attribute is Dexterity.",
+         "operations": [
+          {
+           "id": "297acd3f-1000-4af7-91d8-b19d6b3f13c8",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_DEX"
+            }
+           }
+          },
+          {
+           "id": "ffaa22c0-8453-4c58-afbb-deb7803db5b1",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_DEX",
+            "value": {
+             "value": 1
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "trait_id": 4079,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-exemplar-full-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 400,
+    "version": "1.0",
+    "uuid": 4585827684422311,
+    "skill_training_base": 3,
+    "deprecated": null,
+    "search_tsv": "'abil':65B 'across':310B 'action':216B 'addit':282B 'adventur':374B 'air':222B 'alike._':129B 'aloof':383B 'ancient':39B 'arrow':160B 'artifact':42B,305B 'aspect':252B 'athlet':299B 'awok':46B 'becom':98B 'begin':263B 'beyond':313B 'blaze':59B 'bring':239B 'brood':208B 'capabl':379B 'carv':116B 'certain':112B,251B,269B 'challeng':356B 'chase':308B 'claim':35B 'combat':131B 'compet':297B 'concentr':145B 'conflict':17B 'contest':300B 'cosmos':258B 'creation':15B 'creatur':294B 'crisi':350B 'cut':185B 'decid':95B 'deed':283B 'die':6B 'direct':30B 'divin':20B,57B,69B,147B,261B 'dormant':49B 'downtim':272B 'drawn':267B 'either':213B 'encount':132B,182B 'end':107B 'energi':21B,148B 'epithet':118B 'exemplar':1A,277B 'expect':339B 'explor':226B 'fate':233B 'feel':228B,334B 'fight':134B 'figur':191B,209B,367B 'find':265B 'flea':170B 'flow':231B 'foe':140B 'forward':175B 'glori':309B 'god':5B,79B,126B,179B 'grant':63B 'grow':88B 'handl':354B 'hang':219B 'hero':100B,322B 'heroism':377B 'histori':120B 'horizon':319B 'immens':338B 'immort':121B 'inact':273B 'inspir':199B 'instil':19B 'intend':114B 'interest':249B 'know':234B 'land':312B 'larger':188B,361B 'larger-than-lif':187B 'legend':81B,328B 'lesser':139B 'life':190B,363B 'lineag':52B 'live':330B,373B 'lone':206B 'long':48B 'look':344B 'lost':304B 'magnet':197B 'mani':12B 'may':97B,103B,193B,246B,329B 'memori':124B 'might':203B,291B,307B 'mistak':375B 'moment':157B 'mortal':128B 'name':289B 'natur':184B,254B 'next':243B 'oblig':341B 'one':109B 'other':200B,342B 'path':237B 'person':196B 'pierc':178B 'plane':13B 'power':8B,34B,90B,270B 'previous':24B,76B 'pride':381B 'probabl':343B 'quest':244B,285B,302B 'rain':9B 'rare':274B 'reach':72B 'realm':75B 'reserv':77B 'right':151B 'sacr':66B 'scatter':138B 'sea':315B 'search':292B 'seek':280B 'seldom':211B 'selfish':106B 'signifi':70B 'skin':163B 'slay':296B 'social':181B 'societi':255B 'someth':47B 'soul':62B 'spark':16B,54B,262B 'speak':212B 'spear':173B 'special':248B 'spread':287B 'sting':165B 'stori':370B 'strike':161B,174B 'suit':275B 'take':247B,320B 'thing':110B 'think':351B,357B 'time':348B 'tool':86B,154B 'touch':31B 'turn':104B 'use':194B 'vanguard':137B 'war':4B 'way':214B 'weapon':67B,152B 'weight':224B,336B 'whether':27B,44B 'wield':84B 'wind':143B 'wing':325B 'within':60B 'without':25B 'word':218B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=65",
+      "book": "War of Immortals",
+      "page": "28"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    400,
+    3
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "ancestry_caaef25f-bf08-4ffb-acde-848fe25de069": "ATTRIBUTE_CON",
+    "ancestry_d363245a-016b-4be7-96e2-5e8c5e1ae061": "307",
+    "background_931ce3b1-dc3b-444a-a244-88a19bb785e9": "70e7cc15-dcca-4b5a-9a3e-57cf853b0fd4",
+    "background_4ba33902-1239-4f65-9485-f437008a4a4e": "ATTRIBUTE_CON",
+    "background_a49a8ec6-5000-4a50-8edd-0fe091857ced": "db08e06e-e1c6-4c12-9fd0-87a3273284d7",
+    "class_177da19f-5883-41a8-b390-4d7a0d815616": "050967b8-f2ee-45cc-a1cd-f9cfec205e5e",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ACROBATICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_INTIMIDATION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_MEDICINE",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20758",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20017",
+    "class-feature-38585_c7e5ac80-08a5-4fe9-a6a7-193570855b8d": "ATTRIBUTE_STR",
+    "class-feature-38585_f9437439-a527-44e9-8af3-e26e04616af8": "ATTRIBUTE_DEX",
+    "class-feature-38585_08a02c57-e91c-4e90-8702-ad6d68d77bb7": "ATTRIBUTE_CON",
+    "class-feature-38585_953ca475-43c0-4549-91bb-00ce7d73aad8": "ATTRIBUTE_CHA",
+    "class-feature-38661_248ee367-bddc-4a60-9f1d-bf4907cdf194": "38667",
+    "class-feature-38661_519a9be9-55cc-4f20-aaaa-abcc4b9a7664": "38676",
+    "class-feature-38661_3844fde7-9006-4410-911a-a282ca0d012d": "38670",
+    "class-feature-38689_27823110-2986-4c44-9577-56e011f271b3": "38782",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29_20758_d0bf439f-8ead-457e-9c64-4109a23d9f97": "20636"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20443,
+     "operations": [
+      {
+       "id": "e42604f9-ab47-46ca-918b-86253222d530",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19727,
+        "text": "**Quick Jump** You can use High Jump as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet)."
+       }
+      },
+      {
+       "id": "14c43e17-4d19-4b5e-94ba-7e6a1a6cc4d8",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19738,
+        "text": "**Quick Jump** You can use Long Jump as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet)."
+       }
+      }
+     ],
+     "name": "Quick Jump",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Athletics"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You can use [High Jump](link_action_19727) and [Long Jump](link_action_19738) as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5196",
+       "book": "Player Core",
+       "page": "260"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8514197667148921,
+     "availability": null,
+     "search_tsv": "'10':50B '19727':10B '19738':16B '19855':37B,49B '2':23B 'action':9B,15B,20B,24B,36B,48B 'fail':41B 'feet':51B 'high':6B 'initi':33B 'instead':21B 'jump':2A,7B,13B 'link':8B,14B,35B,47B 'long':12B 'perform':31B 'quick':1A 'singl':19B 'stride':34B,46B 'use':5B"
+    },
+    {
+     "id": 20534,
+     "operations": null,
+     "name": "Shield Block",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": "While you have your shield raised, you would take physical damage (bludgeoning, piercing, or slashing) from an attack.",
+     "requirements": null,
+     "access": null,
+     "description": "You snap your shield in place to ward off a blow. Your shield prevents you from taking an amount of damage up to the shield's Hardness. You and the shield each take any remaining damage, possibly breaking or destroying the shield.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4880963151232844,
+     "availability": null,
+     "search_tsv": "'amount':21B 'block':2A 'blow':13B 'break':40B 'damag':23B,38B 'destroy':42B 'hard':29B 'place':8B 'possibl':39B 'prevent':16B 'remain':37B 'shield':1A,6B,15B,27B,33B,44B 'snap':4B 'take':19B,35B 'ward':10B"
+    },
+    {
+     "id": 20636,
+     "operations": [
+      {
+       "id": "9158d4ea-525d-4c5c-b52b-2de743e51cff",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+        "value": 1,
+        "text": ""
+       }
+      }
+     ],
+     "name": "Toughness",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your body can withstand more punishment than most before succumbing. Increase your maximum Hit Points by your level. You reduce the DC of recovery checks by 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5227",
+       "book": "Player Core",
+       "page": "263"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "value": "@actor.level",
+         "selector": "hp"
+        },
+        {
+         "key": "ActiveEffectLike",
+         "mode": "subtract",
+         "path": "system.attributes.dying.recoveryDC",
+         "value": 1
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1399083345197955,
+     "availability": null,
+     "search_tsv": "'1':28B 'bodi':3B 'check':26B 'dc':23B 'hit':15B 'increas':12B 'level':19B 'maximum':14B 'point':16B 'punish':7B 'recoveri':25B 'reduc':21B 'succumb':11B 'tough':1A 'withstand':5B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 38584,
+     "operations": [],
+     "name": "Shift Immanence",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You shift your power, filling one of your ikons with your divine spark. That ikon softly glows with radiant light, emits subtle chimes as it moves, or is otherwise obviously empowered in a way that matches your growing divinity, granting the ikon the [divine](link_trait_1475) trait and granting you that ikon’s immanence effects for as long as your divine spark is empowering it. Your spark is indivisible, so it can empower only one ikon at a time. You can also Shift Immanence to return your spark to the depths of your soul, leaving none of your ikons empowered.",
+     "special": "In addition to the above usage, you can also Shift\nImmanence as a free action triggered when you roll initiative.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=3030",
+       "book": "War of Immortals",
+       "page": "25"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1475,
+      4079
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 4707085679189291,
+     "availability": null,
+     "search_tsv": "'1475':49B 'also':85B 'chime':25B 'depth':94B 'divin':14B,41B,46B,64B 'effect':58B 'emit':23B 'empow':33B,67B,76B,103B 'fill':7B 'glow':19B 'grant':42B,52B 'grow':40B 'ikon':11B,17B,44B,55B,79B,102B 'imman':2A,57B,87B 'indivis':72B 'leav':98B 'light':22B 'link':47B 'long':61B 'match':38B 'move':28B 'none':99B 'obvious':32B 'one':8B,78B 'otherwis':31B 'power':6B 'radiant':21B 'return':89B 'shift':1A,4B,86B 'soft':18B 'soul':97B 'spark':15B,65B,70B,91B 'subtl':24B 'time':82B 'trait':48B,50B 'way':36B"
+    },
+    {
+     "id": 38705,
+     "operations": [],
+     "name": "Spark Transcendence",
+     "actions": "ONE-TO-THREE-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once each round",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "While your spark dwells within an ikon, you get that ikon’s immanence effect continually. However, you can also Spark Transcendence in a mighty deed, channeling your divinity through the ikon—though when you Spark Transcendence, the force of the act temporarily casts your divine spark out of the ikon. Each ikon’s [transcendence](link_trait_4089) action appears in its stat block.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      4079,
+      4089
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 988696992669929,
+     "availability": null,
+     "search_tsv": "'4089':59B 'act':43B 'action':60B 'also':21B 'appear':61B 'block':65B 'cast':45B 'channel':28B 'continu':17B 'deed':27B 'divin':30B,47B 'dwell':6B 'effect':16B 'forc':40B 'get':11B 'howev':18B 'ikon':9B,13B,33B,52B,54B 'imman':15B 'link':57B 'mighti':26B 'spark':1A,5B,22B,37B,48B 'stat':64B 'temporarili':44B 'though':34B 'trait':58B 'transcend':2A,23B,38B,56B 'within':7B"
+    },
+    {
+     "id": 38782,
+     "operations": [],
+     "name": "Vow of Mortal Defiance",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "You are not sanctified with the holy or unholy trait."
+     ],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Having seen the wreckage left by the gods and their servitors as they play in their great war of good and evil, you’ve come to the only reasonable conclusion: they all must be cut from their silken thrones. You swear a vow to defeat one creature within 60 feet that has the [holy](link_trait_1630) or [unholy](link_trait_1846) trait. The first time each round that you deal damage to that creature, you deal an additional 1d6 [spirit](link_trait_1556) damage. You can’t use Vow of Mortal Defiance again until you or the target is defeated, flees, or the encounter ends.",
+     "special": "If you take this feat, you can’t become sanctified with the holy or unholy trait. Retraining out of this feat typically requires a major change of philosophy.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=7157",
+       "book": "War of Immortals",
+       "page": "35"
+      }
+     },
+     "traits": [
+      1469,
+      1432,
+      4079,
+      1458,
+      1448
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 1192694727593267,
+     "availability": null,
+     "search_tsv": "'1556':88B '1630':61B '1846':66B '1d6':84B '60':53B 'addit':83B 'come':29B 'conclus':34B 'creatur':51B,79B 'cut':39B 'damag':76B,89B 'deal':75B,81B 'defeat':49B,105B 'defianc':4A,97B 'encount':109B 'end':110B 'evil':26B 'feet':54B 'first':69B 'flee':106B 'god':12B 'good':24B 'great':21B 'holi':58B 'left':9B 'link':59B,64B,86B 'mortal':3A,96B 'must':37B 'one':50B 'play':18B 'reason':33B 'round':72B 'seen':6B 'servitor':15B 'silken':42B 'spirit':85B 'swear':45B 'target':103B 'throne':43B 'time':70B 'trait':60B,65B,67B,87B 'unholi':63B 'use':93B 've':28B 'vow':1A,47B,94B 'war':22B 'within':52B 'wreckag':8B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20017,
+     "operations": [],
+     "name": "Cooperative Nature",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "The short human life span lends perspective and has taught you from a young age to set aside differences and work with others to achieve greatness. You gain a +4 circumstance bonus on checks to [Aid](link_action_19604).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4475",
+       "book": "Player Core",
+       "page": "64"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "value": 4,
+         "selector": "check",
+         "predicate": [
+          "action:aid"
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1436
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7481993546697909,
+     "availability": null,
+     "search_tsv": "'+4':32B '19604':41B 'achiev':27B 'action':40B 'age':17B 'aid':38B 'asid':20B 'bonus':34B 'check':36B 'circumst':33B 'cooper':1A 'differ':21B 'gain':30B 'great':28B 'human':5B 'lend':8B 'life':6B 'link':39B 'natur':2A 'other':25B 'perspect':9B 'set':19B 'short':4B 'span':7B 'taught':12B 'work':23B 'young':16B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 38667,
+     "operations": [],
+     "name": "Gleaming Blade",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** a weapon in the sword or knife group, or a melee [unarmed](link_trait_2398) attack that deals slashing damage\n\n* * *\n\nThis blade glitters with such sharpness it seems to cut the very air in front of it.\n\n**Immanence** [Strikes](link_action_19856) with the _gleaming blade_ deal 2 additional [spirit](link_trait_1556) damage per weapon damage die.\n\n**Transcendence—Flowing Spirit Strike** <abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([spirit](link_trait_1556), [transcendence](link_trait_4089)) Make two [Strikes](link_action_19856) with the _gleaming blade_, each against the same target and using your current multiple attack penalty. If the _gleaming blade_ doesn’t have the [agile](link_trait_1569) trait, the second [Strike](link_action_19856) takes a –2 penalty. If both attacks hit, you combine their damage, which is all dealt as [spirit](link_trait_1556) damage. You add any precision damage only once. Combine the damage from both [Strikes](link_action_19856) and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Ikons.aspx?ID=6",
+       "book": "War of Immortals",
+       "page": "44"
+      }
+     },
+     "traits": [
+      4080
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 7582484976092512,
+     "availability": null,
+     "search_tsv": "'1556':56B,70B,136B '1569':108B '19856':45B,80B,115B,153B '2':51B,66B,118B '2398':18B '4089':74B 'action':44B,79B,114B,152B 'add':139B 'addit':52B 'agil':105B 'air':36B 'appli':155B 'attack':19B,95B,122B,165B,170B 'blade':2A,25B,49B,84B,100B 'calcul':167B 'combin':125B,145B 'count':162B 'current':93B 'cut':33B 'damag':23B,57B,60B,127B,137B,142B,147B 'deal':21B,50B 'dealt':131B 'die':61B 'doesn':101B 'flow':63B 'front':38B 'gleam':1A,48B,83B,99B 'glitter':26B 'group':11B 'hit':123B 'imman':41B 'knife':10B 'link':16B,43B,54B,68B,72B,78B,106B,113B,134B,151B 'make':75B 'mele':14B 'multipl':94B,169B 'penalti':96B,119B,171B 'per':58B 'precis':141B 'resist':156B 'second':111B 'seem':31B 'sharp':29B 'slash':22B 'spirit':53B,64B,67B,133B 'strike':42B,65B,77B,112B,150B 'sword':8B 'take':116B 'target':89B 'trait':17B,55B,69B,73B,107B,109B,135B 'transcend':62B,71B 'two':76B,164B 'unarm':15B 'usag':3B 'use':91B 'weak':158B 'weapon':5B,59B"
+    },
+    {
+     "id": 38670,
+     "operations": [],
+     "name": "Mirrored Aegis",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** any shield\n\n* * *\n\nThis shield is polished so brightly it can reflect even spiritual and ethereal attacks.\n\n**Immanence** ([aura](link_trait_1492)) The _mirrored aegis_ emits an aura in a 15-foot emanation that protects you and all allies in the aura from harm, granting a +1 status bonus to AC. If the _mirrored aegis_ houses your divine spark for 10 uninterrupted minutes, it is restored to full Hit Points.\n\n**Transcendence—Raise the Walls** <abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> ([force](link_trait_1560), [transcendence](link_trait_4089)) You [Raise](link_action_19750) the _mirrored aegis_, which summons ethereal shields that surround you and one ally of your choice within 15 feet in a tortoise shield formation. You and the ally gain a +1 status bonus to AC, Reflex saves, and any save against a [force](link_trait_1560), [spirit](link_trait_1556), [vitality](link_trait_1478), or [void](link_trait_1485) effect for 1 minute.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Ikons.aspx?ID=9",
+       "book": "War of Immortals",
+       "page": "45"
+      }
+     },
+     "traits": [
+      4080
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 7261719897055584,
+     "availability": null,
+     "search_tsv": "'+1':49B,121B '1':77B,152B '10':63B '1478':144B '1485':149B '1492':24B '15':33B,108B '1556':140B '1560':81B,136B '19750':90B '4089':85B 'ac':53B,125B 'action':89B 'aegi':2A,27B,57B,93B 'alli':41B,103B,118B 'attack':19B 'aura':21B,30B,44B 'bonus':51B,123B 'bright':11B 'choic':106B 'divin':60B 'effect':150B 'eman':35B 'emit':28B 'ether':18B,96B 'even':15B 'feet':109B 'foot':34B 'forc':78B,133B 'format':114B 'full':70B 'gain':119B 'grant':47B 'harm':46B 'hit':71B 'hous':58B 'imman':20B 'link':22B,79B,83B,88B,134B,138B,142B,147B 'minut':65B,153B 'mirror':1A,26B,56B,92B 'one':102B 'point':72B 'polish':9B 'protect':37B 'rais':74B,87B 'reflect':14B 'reflex':126B 'restor':68B 'save':127B,130B 'shield':5B,7B,97B,113B 'spark':61B 'spirit':137B 'spiritu':16B 'status':50B,122B 'summon':95B 'surround':99B 'tortois':112B 'trait':23B,80B,84B,135B,139B,143B,148B 'transcend':73B,82B 'uninterrupt':64B 'usag':3B 'vital':141B 'void':146B 'wall':76B 'within':107B"
+    },
+    {
+     "id": 38676,
+     "operations": [],
+     "name": "Skin Hard as Horn",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** imbued in the skin\n\n* * *\n\nTempered in your spirit, your very skin is as a suit of armor, though a single location on your body remains unprotected, a curse and a challenge within your legend. During your daily preparations, you can strike your skin lightly with an object that deals bludgeoning, piercing, or slashing damage to habituate your skin against this type of injury, attuning the ikon to that damage type.\n\n**Immanence** When your skin houses your divine spark, you gain resistance to the attuned damage type equal to half your level. This resistance doesn’t apply against critical hits, which successfully find your unprotected spot.\n\n**Transcendence—Crash Against Me** <abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> ([transcendence](link_trait_4089)) Your skin becomes virtually unbreakable. Until the start of your next turn, you have resistance equal to your level to the chosen damage type. During this time, if a creature attacking you using a weapon dealing the same damage type as your resistance misses you or hits you but deals no damage due to your resistance, the weapon clangs wildly off your skin. This painful reverberation makes the attacking enemy off-guard and gives it a –2 circumstance penalty to attacks with that weapon until the start of the enemy’s next turn.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Ikons.aspx?ID=15",
+       "book": "War of Immortals",
+       "page": "46"
+      }
+     },
+     "traits": [
+      4080
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 8969290148731579,
+     "availability": null,
+     "search_tsv": "'1':115B '2':197B '4089':119B 'appli':101B 'armor':22B 'attack':150B,188B,201B 'attun':69B,89B 'becom':122B 'bludgeon':55B 'bodi':29B 'challeng':36B 'chosen':141B 'circumst':198B 'clang':178B 'crash':112B 'creatur':149B 'critic':103B 'curs':33B 'daili':42B 'damag':59B,74B,90B,142B,158B,171B 'deal':54B,155B,169B 'divin':82B 'doesn':99B 'due':172B 'enemi':189B,210B 'equal':92B,135B 'find':107B 'gain':85B 'give':194B 'guard':192B 'habitu':61B 'half':94B 'hard':2A 'hit':104B,166B 'horn':4A 'hous':80B 'ikon':71B 'imbu':6B 'imman':76B 'injuri':68B 'legend':39B 'level':96B,138B 'light':49B 'link':117B 'locat':26B 'make':186B 'miss':163B 'next':130B,212B 'object':52B 'off-guard':190B 'pain':184B 'penalti':199B 'pierc':56B 'prepar':43B 'remain':30B 'resist':86B,98B,134B,162B,175B 'reverber':185B 'singl':25B 'skin':1A,9B,16B,48B,63B,79B,121B,182B 'slash':58B 'spark':83B 'spirit':13B 'spot':110B 'start':127B,207B 'strike':46B 'success':106B 'suit':20B 'temper':10B 'though':23B 'time':146B 'trait':118B 'transcend':111B,116B 'turn':131B,213B 'type':66B,75B,91B,143B,159B 'unbreak':124B 'unprotect':31B,109B 'usag':5B 'use':152B 'virtual':123B 'weapon':154B,177B,204B 'wild':179B 'within':37B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 38661,
+     "operations": [
+      {
+       "id": "248ee367-bddc-4a60-9f1d-bf4907cdf194",
+       "type": "select",
+       "data": {
+        "title": "Select an Ikon",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "9432407a-b85c-4ff5-a9ec-148478c3be8a",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Exemplar Ikon"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      },
+      {
+       "id": "519a9be9-55cc-4f20-aaaa-abcc4b9a7664",
+       "type": "select",
+       "data": {
+        "title": "Select an Ikon",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "294ec10d-d00f-44f3-89d4-1e4e2e2b367f",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Exemplar Ikon"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      },
+      {
+       "id": "3844fde7-9006-4410-911a-a282ca0d012d",
+       "type": "select",
+       "data": {
+        "title": "Select an Ikon",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "7b9b529a-775c-4a54-b481-248b4e2f0efd",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Exemplar Ikon"
+         ]
+        }
+       }
+      },
+      {
+       "id": "5c3f2c0b-76cd-4cc6-8871-5c99f282a6cc",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 38584
+       }
+      },
+      {
+       "id": "f2c89774-9c30-4818-8b2a-220fdb0876e5",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 38705
+       }
+      }
+     ],
+     "name": "Divine Spark and Ikons",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Within your soul is a tiny spark of divine power that belongs not to a deity, but is something you’ve claimed all your own. You can focus this divine power through special items known as ikons. Ikons are items or bodily features intrinsically linked to you—sacred vessels forged from your divinity that are capable of conducting its power. Select three ikons.\n\nBy placing your divine spark into one of your ikons, you empower that ikon to accomplish deeds beyond what it could in mortal hands. Each ikon has both a passive immanence effect and an active transcendence effect. Both of these effects require your divine spark to be in the item. You can place your spark into an ikon by using the [Shift Immanence](link_feat_38584) action.\n\n### Spark Transcendence\n\nWhile your spark dwells within an ikon, you get that ikon’s immanence effect continually. However, you can also Spark Transcendence in a mighty deed, channeling your divinity through the ikon—though when you Spark Transcendence, the force of the act temporarily casts your divine spark out of the ikon. Each ikon’s transcendence action appears in its stat block.\n\n### Expanding Immanence and Transcendence\n\nEach ikon has one immanence and one transcendence ability when acquired, but you can imbue your ikons with additional abilities through higher-level exemplar class features and feats. These abilities have the [ikon](link_trait_4077) trait.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=65",
+       "book": "War of Immortals",
+       "page": "28"
+      }
+     },
+     "traits": [
+      4079
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 2671986781649759,
+     "availability": null,
+     "search_tsv": "'38584':133B '4077':237B 'abil':209B,220B,231B 'accomplish':83B 'acquir':211B 'act':177B 'action':134B,191B 'activ':102B 'addit':219B 'also':155B 'appear':192B 'belong':16B 'beyond':85B 'block':196B 'bodili':46B 'capabl':60B 'cast':179B 'channel':162B 'claim':26B 'class':226B 'conduct':62B 'continu':151B 'could':88B 'deed':84B,161B 'deiti':20B 'divin':1A,13B,34B,57B,71B,111B,164B,181B 'dwell':140B 'effect':99B,104B,108B,150B 'empow':79B 'exemplar':225B 'expand':197B 'feat':132B,229B 'featur':47B,227B 'focus':32B 'forc':174B 'forg':54B 'get':145B 'hand':91B 'higher':223B 'higher-level':222B 'howev':152B 'ikon':4A,41B,42B,67B,77B,81B,93B,125B,143B,147B,167B,186B,188B,202B,217B,234B 'imbu':215B 'imman':98B,130B,149B,198B,205B 'intrins':48B 'item':38B,44B,117B 'known':39B 'level':224B 'link':49B,131B,235B 'mighti':160B 'mortal':90B 'one':74B,204B,207B 'passiv':97B 'place':69B,120B 'power':14B,35B,64B 'requir':109B 'sacr':52B 'select':65B 'shift':129B 'someth':23B 'soul':7B 'spark':2A,11B,72B,112B,122B,135B,139B,156B,171B,182B 'special':37B 'stat':195B 'temporarili':178B 'though':168B 'three':66B 'tini':10B 'trait':236B,238B 'transcend':103B,136B,157B,172B,190B,200B,208B 'use':127B 've':25B 'vessel':53B 'within':5B,141B"
+    },
+    {
+     "id": 38635,
+     "operations": [
+      {
+       "id": "4ba64431-4832-4633-a5da-46dee7e6b756",
+       "data": {
+        "value": true,
+        "variable": "EXEMPLAR_HUMBLE_STRIKES"
+       },
+       "type": "setValue"
+      }
+     ],
+     "name": "Humble Strikes",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Even the most unassuming weapons can accomplish great deeds. When you are wielding a simple weapon, increase the damage die size of that weapon by one step.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=65",
+       "book": "War of Immortals",
+       "page": "28"
+      }
+     },
+     "traits": [
+      4079
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 8649328838637018,
+     "availability": null,
+     "search_tsv": "'accomplish':9B 'damag':21B 'deed':11B 'die':22B 'even':3B 'great':10B 'humbl':1A 'increas':19B 'one':28B 'simpl':17B 'size':23B 'step':29B 'strike':2A 'unassum':6B 'weapon':7B,18B,26B 'wield':15B"
+    },
+    {
+     "id": 38636,
+     "operations": [
+      {
+       "id": "a54ea918-ca2f-4beb-a2db-a7e448c5d365",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20534
+       }
+      }
+     ],
+     "name": "Shield Block",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain the [Shield Block](link_feat_20534) general feat, a reaction that lets you reduce damage with your shield.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=65",
+       "book": "War of Immortals",
+       "page": "28"
+      }
+     },
+     "traits": [
+      4079
+     ],
+     "content_source_id": 400,
+     "version": null,
+     "uuid": 2654293151686078,
+     "availability": null,
+     "search_tsv": "'20534':10B 'block':2A,7B 'damag':19B 'feat':9B,12B 'gain':4B 'general':11B 'let':16B 'link':8B 'reaction':14B 'reduc':18B 'shield':1A,6B,22B"
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 20758,
+     "operations": [
+      {
+       "id": "d0bf439f-8ead-457e-9c64-4109a23d9f97",
+       "type": "select",
+       "data": {
+        "title": "Select a General Feat",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "218af070-a79e-4732-bf52-38e825edef59",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          "General"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Versatile Human",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Humanity's versatility and ambition have fueled its ascendance to be the most common ancestry in most nations throughout the world. Select a [general](link_trait_1437) feat of your choice for which you meet the prerequisites.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=262",
+       "book": "Player Core",
+       "page": "63"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "versatileHeritage",
+         "prompt": "PF2E.SpecificRule.GeneralTraining.Prompt",
+         "choices": {
+          "filter": [
+           "item:level:1",
+           "item:trait:general"
+          ],
+          "itemType": "feat"
+         },
+         "adjustName": false
+        },
+        {
+         "key": "GrantItem",
+         "uuid": "{item|flags.pf2e.rulesSelections.versatileHeritage}"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1436
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 73032177392387,
+     "availability": null,
+     "search_tsv": "'1437':29B 'ambit':7B 'ancestri':17B 'ascend':11B 'choic':33B 'common':16B 'feat':30B 'fuel':9B 'general':26B 'human':2A,3B 'link':27B 'meet':37B 'nation':20B 'prerequisit':39B 'select':24B 'throughout':21B 'trait':28B 'versatil':1A,5B 'world':23B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1436,
+    "name": "Human",
+    "description": "This indicates content from the human ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=627",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 3,
+    "uuid": 6771889225659605,
+    "search_tsv": "'ancestri':8B 'content':4B 'human':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "EMPYREAN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20776,
+      "operations": [
+       {
+        "id": "1c98e2a2-5228-4d57-bb09-d0c87d3d055a",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "normal vision"
+        }
+       }
+      ],
+      "name": "Normal Vision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "In bright light, such as sunlight, you can observe things clearly. However, creatures and objects in areas of dim light have the concealed condition for you and, in darkness, they're hidden or undetected.  \n  \nYou have the blinded condition while in darkness, though you may be able to see illuminated areas beyond the darkness. If you can see into an illuminated area, it can observe creatures within that illuminated area normally. After being in darkness, sudden exposure to bright light might make you dazzled for a short time, as determined by the GM.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 423202486919968,
+      "availability": null,
+      "search_tsv": "'abl':49B 'area':19B,53B,64B,72B 'beyond':54B 'blind':40B 'bright':4B,81B 'clear':13B 'conceal':25B 'condit':26B,41B 'creatur':15B,68B 'dark':31B,44B,56B,77B 'dazzl':86B 'determin':92B 'dim':21B 'exposur':79B 'gm':95B 'hidden':34B 'howev':14B 'illumin':52B,63B,71B 'light':5B,22B,82B 'make':84B 'may':47B 'might':83B 'normal':1A,73B 'object':17B 'observ':11B,67B 're':33B 'see':51B,60B 'short':89B 'sudden':78B 'sunlight':8B 'thing':12B 'though':45B 'time':90B 'undetect':36B 'vision':2A 'within':69B"
+     },
+     "senseName": "Normal Vision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [
+   {
+    "id": "f92dd00b-949e-4a73-83fa-09ec7cf85c25",
+    "item": {
+     "id": 7090,
+     "name": "Longsword",
+     "bulk": "1",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.",
+     "group": "WEAPON",
+     "hands": "1",
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "",
+     "meta_data": {
+      "hp": 20,
+      "bulk": {},
+      "group": "sword",
+      "range": null,
+      "runes": {
+       "potency": 0,
+       "property": [],
+       "striking": 0
+      },
+      "damage": {
+       "die": "d8",
+       "dice": 1,
+       "extra": "",
+       "damageType": "slashing"
+      },
+      "hp_max": 20,
+      "reload": "",
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=386",
+       "book": "Player Core",
+       "page": "278"
+      },
+      "charges": {},
+      "foundry": {
+       "bonus": 0,
+       "items": [],
+       "rules": [],
+       "bonus_damage": 0,
+       "container_id": null,
+       "splash_damage": 0
+      },
+      "category": "martial",
+      "hardness": 5,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "base_item": "longsword",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "broken_threshold": 10
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 4855047718232654,
+     "price": {
+      "gp": 1
+     },
+     "traits": [
+      1854
+     ],
+     "availability": null,
+     "search_tsv": "'3':21B '4':23B 'blade':14B 'edg':7B,11B 'feet':24B 'heavi':16B 'length':26B 'longsword':1A,2B 'one':6B 'one-edg':5B 're':19B 'sword':12B 'two':10B 'two-edg':9B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   },
+   {
+    "id": "0bae83cb-b5de-49bd-83a0-8f938e7fa6b0",
+    "item": {
+     "id": 7855,
+     "name": "Steel Shield",
+     "bulk": "1",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "Like [wooden shields](link_item_7961), steel shields come in a variety of shapes and sizes. Though more expensive than wooden shields, they are much more durable.",
+     "group": "SHIELD",
+     "hands": null,
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "",
+     "meta_data": {
+      "hp": 20,
+      "bulk": {},
+      "group": "",
+      "runes": {},
+      "damage": {
+       "die": "",
+       "dice": 1,
+       "extra": "",
+       "damageType": ""
+      },
+      "hp_max": 20,
+      "source": {
+       "url": "https://2e.aonprd.com/Shields.aspx?ID=19",
+       "book": "Player Core",
+       "page": "274"
+      },
+      "charges": {},
+      "foundry": {
+       "items": [],
+       "rules": [],
+       "container_id": null
+      },
+      "ac_bonus": 2,
+      "category": "",
+      "hardness": 5,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "base_item": "steel-shield",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "speed_penalty": 0,
+      "broken_threshold": 10
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 8496888359860700,
+     "price": {
+      "gp": 2
+     },
+     "traits": [],
+     "availability": null,
+     "search_tsv": "'7961':8B 'come':11B 'durabl':29B 'expens':21B 'item':7B 'like':3B 'link':6B 'much':27B 'shape':16B 'shield':2A,5B,10B,24B 'size':18B 'steel':1A,9B 'though':19B 'varieti':14B 'wooden':4B,23B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   }
+  ],
+  "total_bulk": "2",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [],
+   "innate": [],
+   "sources": []
+  },
+  "spell_sources": [],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 25,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 22,
+  "ac": 14,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+8",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_WARFARE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "11",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "EXEMPLAR"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "HUMAN"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "MARTIAL DISCIPLE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "VERSATILE HUMAN"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "QUICK JUMP",
+      "TOUGHNESS",
+      "COOPERATIVE NATURE",
+      "GLEAMING BLADE",
+      "SKIN HARD AS HORN",
+      "MIRRORED AEGIS",
+      "SHIFT IMMANENCE",
+      "SPARK TRANSCENDENCE",
+      "VOW OF MORTAL DEFIANCE",
+      "SHIELD BLOCK"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "EMPYREAN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "EXEMPLAR",
+      "HUMANOID",
+      "HUMAN"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "DIVINE SPARK AND IKONS",
+      "EXEMPLAR FEAT",
+      "HUMBLE STRIKES",
+      "SHIELD BLOCK"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "149"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "8"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "751"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20758"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20443",
+      "20636",
+      "20017",
+      "38667",
+      "38676",
+      "38670",
+      "38584",
+      "38705",
+      "38782",
+      "20534"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "307"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "38585",
+      "38661",
+      "38689",
+      "38635",
+      "38636"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "TRAIT_CLASS_EXEMPLAR_IDS": {
+     "name": "TRAIT_CLASS_EXEMPLAR_IDS",
+     "type": "num",
+     "value": 4079
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_HUMAN_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMAN_IDS",
+     "type": "num",
+     "value": 1436
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

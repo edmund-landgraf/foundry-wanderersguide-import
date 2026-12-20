@@ -1,0 +1,5531 @@
+{
+ "version": 4,
+ "character": {
+  "id": 93,
+  "name": "Aldric Vane",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "background": {
+    "id": 725,
+    "name": "Acolyte",
+    "rarity": "COMMON",
+    "description": "> _You spent your early days in a religious monastery or cloister. You may have traveled out into the world to spread the message of your religion or because you cast away the teachings of your faith, but deep down, you'll always carry within you the lessons you learned._\n\nChoose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and the Scribing Lore skill. You gain the [Student of the Canon](link_feat_20599) skill feat.",
+    "operations": [
+     {
+      "id": "3c76bbc6-9cd8-4dbb-a335-453e564921e0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "0d4f9895-6b03-48b2-bc59-6b12f411edf0",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "76283aca-e4a8-44e3-8ba7-6afc49de5dd0",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_INT",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "a6441cf6-fd1a-40c9-acfd-f601caa9243e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "35bb18eb-dde9-47a4-a1ca-56b72fc14305",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_WIS",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "3f50c19a-4f15-4932-810a-b3266a8284b0",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "d9ba4046-be08-42a1-aae9-1ac7a9f011f0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "cf7a32ea-ead9-4bc8-9f41-54db61b54299",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "fbfa208f-5a42-4955-8798-8556d1540fc0",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_RELIGION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0e1f8f6d-e193-4e6d-874a-290bdf6e78d0",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20599
+      }
+     },
+     {
+      "id": "96a35043-ac29-4c58-bfc7-ca9337481fb3",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_SCRIBING",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1175918453307956,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20599':90B 'acolyt':1A 'alway':43B 'attribut':53B,67B 'away':32B 'boost':54B,68B 'canon':87B 'carri':44B 'cast':31B 'choos':51B 'cloister':12B 'day':6B 'deep':39B 'earli':5B 'faith':37B 'feat':89B,92B 'free':66B 'gain':82B 'intellig':59B 'learned._':50B 'lesson':48B 'link':88B 'll':42B 'lore':79B 'may':14B 'messag':24B 'monasteri':10B 'must':56B 'one':55B,63B 're':70B 'religi':9B 'religion':27B,74B 'scribe':78B 'skill':75B,80B,91B 'spent':3B 'spread':22B 'student':84B 'teach':34B 'train':71B 'travel':16B 'two':52B 'wisdom':61B 'within':45B 'world':20B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=406",
+      "book": "Player Core",
+      "page": "84"
+     }
+    }
+   },
+   "class": {
+    "id": 22,
+    "name": "Cleric",
+    "rarity": "COMMON",
+    "description": "> _Deities work their will upon the world in infinite ways, and you serve as one of their most stalwart mortal servants. Blessed with divine magic, you live the ideals of your faith, adorn yourself with the symbols of your church, and train diligently to wield your deity's favored weapon. Your spells might protect and heal your allies, or they might punish foes and enemies of your faith, as your deity wills. Yours is a life of devotion, spreading the teachings of your faith through both word and deed._\n\n* * *\n\n### **During Combat Encounters…**\n\nIf you're a warpriest, you balance between casting spells and attacking with weapons— typically the favored weapon of your deity. If you're a cloistered cleric, you primarily cast spells. Most of your spells can boost, protect, or heal your allies. Depending on your deity, you get extra spells to heal your allies or harm your enemies.\n\n### **During Social Encounters…**\n\nYou might make diplomatic overtures or deliver impressive speeches. Because you're wise, you also pick up on falsehoods others tell.\n\n### **While Exploring…**\n\nYou detect nearby magic and interpret any religious writing you come across. You might also concentrate on a protective spell for your allies in case of attack. After a battle or hazard, you might heal anyone who was hurt.\n\n### **In Downtime…**\n\nYou might perform services at a temple, travel to spread the word of your deity, research scripture, celebrate holy days, or even found a new temple.\n\n### **You Might…**\n\n*   Visit the temples and holy places sacred to your faith, and have an immediate affinity with other worshippers of your deity.\n    \n*   Know the teachings of your religion's holy texts and how they apply to a dilemma.\n    \n*   Cooperate with your allies, provided they don't ask you to go against divine will.\n    \n\n### **Others Probably…**\n\n*   Find your devotion impressive, even if they don't understand it.\n    \n*   Expect you to heal their wounds.\n    \n*   Rely on you to interact with other religious figures.",
+    "operations": [
+     {
+      "id": "9f432764-ef23-41bb-b8f9-32e90a52ca0f",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "25cb8ba8-5fea-4f4c-ad54-90a925ec2076",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "7455fa24-10b5-4b05-8a72-30262cf78aee",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "b8747434-818c-4d5a-bc29-d154dd751673",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "3f8b5113-a180-4793-bc33-26ca959d23d0",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "d0aa5541-a714-4fb4-8c08-0f5834c9fb55",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "d4deb603-e828-4298-bd5b-604dacce475f",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "61a7c026-da6b-4107-9956-eb24cba2ac4e",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 8
+      }
+     },
+     {
+      "id": "9ea18a7a-ff49-4296-9256-9fd2f15f71f3",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_RELIGION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "4557ac5c-0702-4535-859d-33d78f5d1d51",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_WIS"
+       }
+      }
+     },
+     {
+      "id": "02772ea6-82a2-4eee-affa-b2b43aa3bdd4",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "f947ce63-0213-46d9-8949-1a5c7e1b3b7d",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_ATTACK",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "f0da0c28-87e3-4136-8e25-fbee375994c8",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     }
+    ],
+    "trait_id": 1342,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-cleric-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1730630691245874,
+    "skill_training_base": 2,
+    "deprecated": null,
+    "search_tsv": "'across':189B 'adorn':34B 'affin':261B 'alli':59B,135B,147B,200B,287B 'also':169B,192B 'anyon':213B 'appli':280B 'ask':292B 'attack':105B,204B 'balanc':100B 'battl':207B 'bless':23B 'boost':130B 'case':202B 'cast':102B,123B 'celebr':236B 'church':41B 'cleric':1A,120B 'cloister':119B 'combat':92B 'come':188B 'concentr':193B 'cooper':284B 'day':238B 'deed._':90B 'deiti':2B,48B,72B,114B,139B,233B,267B 'deliv':161B 'depend':136B 'detect':179B 'devot':79B,303B 'dilemma':283B 'dilig':44B 'diplomat':158B 'divin':25B,297B 'downtim':218B 'encount':93B,154B 'enemi':66B,151B 'even':240B,305B 'expect':312B 'explor':177B 'extra':142B 'faith':33B,69B,85B,256B 'falsehood':173B 'favor':50B,110B 'figur':326B 'find':301B 'foe':64B 'found':241B 'get':141B 'go':295B 'harm':149B 'hazard':209B 'heal':57B,133B,145B,212B,315B 'holi':237B,251B,275B 'hurt':216B 'ideal':30B 'immedi':260B 'impress':162B,304B 'infinit':10B 'interact':322B 'interpret':183B 'know':268B 'life':77B 'live':28B 'magic':26B,181B 'make':157B 'might':54B,62B,156B,191B,211B,220B,246B 'mortal':21B 'nearbi':180B 'new':243B 'one':16B 'other':174B,299B 'overtur':159B 'perform':221B 'pick':170B 'place':252B 'primarili':122B 'probabl':300B 'protect':55B,131B,196B 'provid':288B 'punish':63B 're':96B,117B,166B 'reli':318B 'religi':185B,325B 'religion':273B 'research':234B 'sacr':253B 'scriptur':235B 'serv':14B 'servant':22B 'servic':222B 'social':153B 'speech':163B 'spell':53B,103B,124B,128B,143B,197B 'spread':80B,228B 'stalwart':20B 'symbol':38B 'teach':82B,270B 'tell':175B 'templ':225B,244B,249B 'text':276B 'train':43B 'travel':226B 'typic':108B 'understand':310B 'upon':6B 'visit':247B 'warpriest':98B 'way':11B 'weapon':51B,107B,111B 'wield':46B 'will':73B 'wise':167B 'word':88B,230B 'work':3B 'world':8B 'worshipp':264B 'wound':317B 'write':186B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+      "book": "Player Core",
+      "page": "108"
+     }
+    }
+   },
+   "ancestry": {
+    "id": 4,
+    "name": "Dwarf",
+    "rarity": "COMMON",
+    "description": "> _Dwarves are a short, stocky people who are often stubborn, fierce, and devoted._\n\nDwarves have a well-earned reputation as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring. While trust from a dwarf is hard-won, once gained it is as strong as iron.\n\nIf you want to play a character who is as hard as nails, a stubborn and unrelenting adventurer, with a mix of rugged toughness and deep wisdom, you should play a dwarf.",
+    "trait_id": 1467,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-dwarf-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 20
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 83
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Gnomish\",\n  \"Goblin\",\n  \"Jotun\",\n  \"Orcish\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "802db98f-dfe6-4dac-b370-650edb781046",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "physical-feature",
+       "abilityBlockId": 20771
+      }
+     },
+     {
+      "id": "1cfee0a2-58bd-41d0-9b56-6b1ec041198a",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 518845481186385,
+    "deprecated": null,
+    "search_tsv": "'adventur':93B 'also':30B 'artisanship':38B 'care':58B 'charact':82B 'clannish':47B 'deep':101B 'deepli':36B 'devoted._':14B 'dwarf':1A,63B,107B 'dwarv':2B,15B 'earn':20B 'famili':53B 'fierc':12B 'friend':51B 'gain':69B 'hard':66B,86B 'hard-won':65B 'iron':75B 'mix':96B 'nail':88B 'often':10B 'peopl':7B,27B 'play':80B,105B 'reput':21B 'rug':98B 'seem':44B 'short':5B 'stern':26B 'stocki':6B 'stoic':24B 'stranger':41B 'strong':73B 'stubborn':11B,90B 'tough':99B 'trust':60B 'unbridl':33B 'unrel':92B 'untrust':45B 'valu':37B 'want':78B 'warm':56B 'well':19B 'well-earn':18B 'wisdom':102B 'won':67B 'zeal':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "book": "Player Core",
+      "page": "42"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "background_3c76bbc6-9cd8-4dbb-a335-453e564921e0": "35bb18eb-dde9-47a4-a1ca-56b72fc14305",
+    "background_d9ba4046-be08-42a1-aae9-1ac7a9f011f0": "ATTRIBUTE_CON",
+    "background_fbfa208f-5a42-4955-8798-8556d1540fc0": "SKILL_SOCIETY",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_DIPLOMACY",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_ATHLETICS",
+    "class-feature-19285_32f84fc9-8e95-44c0-b096-54c392fccc6a": "ATTRIBUTE_WIS",
+    "class-feature-19285_64c7f82c-f4bb-4808-a4f9-67e3a1bfdefb": "ATTRIBUTE_CON",
+    "class-feature-19285_8182a79d-0287-4417-ad1d-d0b18ace14e7": "ATTRIBUTE_DEX",
+    "class-feature-19285_9edb532b-b2df-454e-b870-4773e19abd56": "ATTRIBUTE_STR",
+    "class-feature-21193_0e884142-c469-434f-8038-3f74d33ab43d": "SKILL_MEDICINE",
+    "class-feature-21193_5ea21b30-11d1-4915-a57c-6b67f7404805": "WEAPON_SCIMITAR",
+    "class-feature-21193_a48d8ea5-a02e-4998-9ecf-27ca4e1461e5": "493e90b7-c0df-4cae-a3ea-b77016e47376",
+    "class-feature-21194_e4b27cea-3a1d-47e4-9002-4b57ceca4088": "731b2c39-4f6e-4b42-885d-23b26fc82fc2",
+    "class-feature-21206_a287ba69-4a7b-4084-aa7c-0274d60da3e6": "34053",
+    "class-feature-21206_a287ba69-4a7b-4084-aa7c-0274d60da3e6_34053_9d4c8c46-1cfa-4c41-ba29-df7625bf20b9_dcd9ca64-97c7-4f20-90ec-80ac1d3d7375_620cf16f-48c7-43d9-a5ab-3223d19b65f5": "147d38b8-0b15-424f-afc9-64f2e8ff3cdf",
+    "class-feature-21206_a287ba69-4a7b-4084-aa7c-0274d60da3e6_34053_9d4c8c46-1cfa-4c41-ba29-df7625bf20b9_3428b811-81f9-4fca-a0d0-a7bf2066d29b": "4657",
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20748",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20498"
+   }
+  },
+  "spells": {
+   "slots": [
+    {
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4578
+    },
+    {
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4831
+    },
+    {
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4649
+    },
+    {
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4857
+    },
+    {
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4699
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC",
+     "spell_id": 4415
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC",
+     "spell_id": 4528
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4656,
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT"
+    }
+   ],
+   "focus_point_current": 0,
+   "innate_casts": []
+  },
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20599,
+     "operations": null,
+     "name": "Student of the Canon",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Religion"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You've researched many faiths enough to recognize notions about them that are unlikely to be true. If you roll a critical failure at a Religion check to [Decipher Writing](link_action_19622) of a religious nature or to Recall Knowledge about the tenets of faiths, you get a failure instead. When attempting to [Recall Knowledge](link_action_19753) about the tenets of your own faith, if you roll a failure, you get a success instead, and if you roll a success, you get a critical success instead.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5219",
+       "book": "Player Core",
+       "page": "263"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "Note",
+         "text": "When you roll a critical failure at a Religion check to Decipher Writing of a religious nature or to Recall Knowledge about the tenets of faiths, you get a failure instead.",
+         "title": "{item|name}",
+         "selector": "religion",
+         "predicate": [
+          {
+           "or": [
+            "action:recall-knowledge",
+            "action:decipher-writing"
+           ]
+          }
+         ]
+        },
+        {
+         "key": "Note",
+         "text": "When attempting to Recall Knowledge about the tenets of your own faith, if you roll a failure, you get a success instead, and if you roll a success, you get a critical success instead.",
+         "title": "{item|name}",
+         "selector": "religion",
+         "predicate": [
+          {
+           "or": [
+            "action:recall-knowledge",
+            "your-faith"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5321027593544325,
+     "availability": null,
+     "search_tsv": "'19622':37B '19753':63B 'action':36B,62B 'attempt':57B 'canon':4A 'check':31B 'critic':26B,90B 'deciph':33B 'enough':10B 'failur':27B,54B,75B 'faith':9B,50B,70B 'get':52B,77B,88B 'instead':55B,80B,92B 'knowledg':45B,60B 'link':35B,61B 'mani':8B 'natur':41B 'notion':13B 'recal':44B,59B 'recogn':12B 'religi':40B 'religion':30B 'research':7B 'roll':24B,73B,84B 'student':1A 'success':79B,86B,91B 'tenet':48B,66B 'true':21B 'unlik':18B 've':6B 'write':34B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 20077,
+     "operations": [
+      {
+       "id": "dcd9ca64-97c7-4f20-90ec-80ac1d3d7375",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 21087
+       }
+      },
+      {
+       "id": "3428b811-81f9-4fca-a0d0-a7bf2066d29b",
+       "type": "select",
+       "data": {
+        "title": "Select an Initial Domain Spell",
+        "modeType": "FILTERED",
+        "optionType": "SPELL",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "0e1eecdd-f5d7-49e8-ac20-e8d9fe33f14b",
+         "type": "SPELL",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          "Domain"
+         ],
+         "traditions": [],
+         "spellData": {
+          "type": "FOCUS",
+          "castingSource": "CLERIC",
+          "rank": null
+         }
+        }
+       }
+      }
+     ],
+     "name": "Domain Initiate",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your deity bestows a special spell related to their powers. Select one domain—a subject of particular interest to you within your religion—from your deity's list. You gain an initial domain spell for that domain, a spell unique to the domain and not available to other clerics.\n\nDomain spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the [Refocus](link_action_19754) activity to pray to your deity or do service toward their causes.\n\nFocus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and can't be cast using spell slots. Your focus pool can hold one Focus Point for each focus spell you have, up to 3 points.",
+     "special": "You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4644",
+       "book": "Player Core",
+       "page": "113"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "domainInitiate",
+         "prompt": "PF2E.SpecificRule.Prompt.DeitysDomain",
+         "choices": "system.details.deities.domains"
+        }
+       ]
+      },
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 8500877353716213,
+     "availability": null,
+     "search_tsv": "'1':62B,78B,94B '10':99B '19754':106B '3':164B 'action':105B 'activ':107B 'automat':122B 'avail':48B 'bestow':5B 'cantrip':132B 'cast':66B,144B 'caus':118B 'cleric':51B 'cost':61B 'daili':88B 'deiti':4B,28B,112B 'domain':1A,15B,35B,39B,45B,52B 'focus':58B,63B,68B,75B,79B,84B,95B,119B,133B,149B,154B,158B 'gain':32B 'half':125B 'heighten':123B 'hold':152B 'initi':2A,34B 'interest':20B 'level':127B 'like':131B 'link':104B 'list':30B 'minut':100B 'much':130B 'one':14B,153B 'particular':19B 'point':64B,80B,96B,155B,165B 'pool':76B,85B,150B 'power':12B 'pray':109B 'prepar':89B 'refil':82B 'refocus':103B 'regain':93B 'relat':9B 'religion':25B 'requir':137B 'round':128B 'select':13B 'servic':115B 'slot':139B,147B 'special':7B 'spell':8B,36B,41B,53B,59B,69B,120B,134B,138B,146B,159B 'spend':98B 'start':72B 'subject':17B 'toward':116B 'type':56B 'uniqu':42B 'use':101B,145B 'within':23B"
+    },
+    {
+     "id": 34054,
+     "operations": [
+      {
+       "id": "a09799c7-f248-4f48-b8a2-4e3f75274c66",
+       "type": "giveSpell",
+       "data": {
+        "spellId": 4656,
+        "type": "NORMAL",
+        "castingSource": "CLERIC_DIVINE_FONT",
+        "rank": 1
+       }
+      }
+     ],
+     "name": "Healing Font",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only [heal](link_spell_4656) spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": null,
+     "uuid": 4982497011216293,
+     "availability": null,
+     "search_tsv": "'15th':44B '4':5B '4656':26B '5':41B '5th':32B '6':54B 'addit':6B,37B,50B 'cleric':16B 'day':10B 'font':2A 'gain':4B 'heal':1A,23B 'highest':13B 'increas':39B,52B 'level':33B,45B 'link':24B 'number':35B,48B 'prepar':21B 'rank':14B 'slot':8B,18B,30B,38B,51B 'spell':7B,17B,25B,27B 'total':47B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20498,
+     "operations": [
+      {
+       "id": "083083cd-cbce-47f4-867b-5c69cdba2b5f",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19608,
+        "text": "**Rock Runner** When you use the Acrobatics skill to Balance on narrow surfaces or uneven ground made of stone or earth, you aren't off-guard, and when you roll a success at one of these Acrobatics checks, you get a critical success instead."
+       }
+      }
+     ],
+     "name": "Rock Runner",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your innate connection to stone makes you adept at moving across uneven surfaces. You can ignore difficult terrain caused by stone (such as rubble or gravel) and uneven ground made of stone and earth. In addition, when you use the Acrobatics skill to [Balance](link_action_19608) on narrow surfaces or uneven ground made of stone or earth, you aren't off-guard, and when you roll a success at one of these Acrobatics checks, you get a critical success instead.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4391",
+       "book": "Player Core",
+       "page": "44"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "AdjustDegreeOfSuccess",
+         "type": "save",
+         "selector": "acrobatics",
+         "predicate": [
+          "action:balance",
+          {
+           "or": [
+            "terrain:stone",
+            "terrain:earth"
+           ]
+          }
+         ],
+         "adjustment": {
+          "success": "one-degree-better"
+         }
+        },
+        {
+         "key": "Note",
+         "text": "PF2E.SpecificRule.Dwarf.RockRunner.Note",
+         "title": "{item|name}",
+         "selector": "acrobatics",
+         "predicate": [
+          "action:balance"
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 7332952915184891,
+     "availability": null,
+     "search_tsv": "'19608':49B 'acrobat':43B,77B 'across':13B 'action':48B 'addit':38B 'adept':10B 'aren':62B 'balanc':46B 'caus':21B 'check':78B 'connect':5B 'critic':82B 'difficult':19B 'earth':36B,60B 'get':80B 'gravel':28B 'ground':31B,55B 'guard':66B 'ignor':18B 'innat':4B 'instead':84B 'link':47B 'made':32B,56B 'make':8B 'move':12B 'narrow':51B 'off-guard':64B 'one':74B 'rock':1A 'roll':70B 'rubbl':26B 'runner':2A 'skill':44B 'stone':7B,23B,34B,58B 'success':72B,83B 'surfac':15B,52B 'terrain':20B 'uneven':14B,30B,54B 'use':41B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 34053,
+     "operations": [
+      {
+       "id": "9d4c8c46-1cfa-4c41-ba29-df7625bf20b9",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20077
+       }
+      },
+      {
+       "id": "e4d7efd6-e947-49f6-9d63-b12ae2186d01",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "f8e9739e-be83-4e5c-b1a4-4a7733521d3e",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 3
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "bac27b28-d9dc-4d32-bf16-7f1f142db00c",
+          "type": "adjValue",
+          "data": {
+           "variable": "SAVE_FORT",
+           "value": {
+            "value": "E"
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "8220ffea-c65f-45e4-bc94-c9d445f38864",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "c4e03f71-fef0-401e-83fe-283c6b450937",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 7
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "d5e24cb8-a73f-43c2-b655-9a3a29e69708",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_ATTACK",
+           "value": {
+            "value": "E"
+           }
+          }
+         },
+         {
+          "id": "697c3818-cba0-49fa-9911-50f8f6e2a753",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_DC",
+           "value": {
+            "value": "E"
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "e9dbcd1a-483d-49ce-b17c-3275de4b9576",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "2df76480-4dfd-41a5-83f6-4af5f6c9f46e",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 11
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "8daf1131-96e6-4289-8602-7324ff572ad5",
+          "type": "adjValue",
+          "data": {
+           "variable": "UNARMED_ATTACKS",
+           "value": {
+            "value": "E"
+           }
+          }
+         },
+         {
+          "id": "b8d9be07-3a42-46eb-bff7-7279a39df4d8",
+          "type": "adjValue",
+          "data": {
+           "variable": "SIMPLE_WEAPONS",
+           "value": {
+            "value": "E"
+           }
+          }
+         },
+         {
+          "id": "8a39457f-59c0-4f1e-9cfd-894def13599a",
+          "type": "select",
+          "data": {
+           "title": "Select Deity’s Favored Weapon",
+           "modeType": "FILTERED",
+           "optionType": "ADJ_VALUE",
+           "optionsPredefined": [],
+           "optionsFilters": {
+            "id": "56121fca-e628-42fb-ad5b-53b1c0a7f089",
+            "type": "ADJ_VALUE",
+            "group": "WEAPON",
+            "value": {
+             "value": "E"
+            }
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "4fce24ff-11f4-4c88-ba5c-b0176eab8768",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "e51a103d-cb52-48a5-b2c9-34be944181fe",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 15
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "71fbd35c-e139-4dad-a17e-d16c4794cea6",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_ATTACK",
+           "value": {
+            "value": "M"
+           }
+          }
+         },
+         {
+          "id": "677686b3-bd30-4c21-a79e-3adeccdde7cf",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_DC",
+           "value": {
+            "value": "M"
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "0251ceeb-2c8f-44f9-8ed3-3a40ba6fc4e5",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "2d1292bd-ab01-4bd9-b9ff-d86e6f55caf3",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 19
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "3aafa1f2-9471-499c-8980-e4628c8ebbab",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_ATTACK",
+           "value": {
+            "value": "L"
+           }
+          }
+         },
+         {
+          "id": "5b8afc03-cb35-49e4-a871-93adcf97ff90",
+          "type": "adjValue",
+          "data": {
+           "variable": "SPELL_DC",
+           "value": {
+            "value": "L"
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Cloistered Cleric Doctrine",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You are a cleric of the cloth, focusing on divine magic and your connection to your deity’s domains.\n\n**First Doctrine (1st):** You gain the [Domain Initiate](link_feat_20077) cleric feat.\n\n**Second Doctrine (3rd):** Your proficiency rank for Fortitude saves increases to expert.\n\n**Third Doctrine (7th):** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert.\n\n**Fourth Doctrine (11th):** You gain expert proficiency with your deity’s favored weapon, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity’s favored weapon, you apply the weapon’s critical specialization effect; you can use your spell DC in place of your class DC.\n\n**Fifth Doctrine (15th):** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.\n\n**Final Doctrine (19th):** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to legendary.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": false
+     },
+     "traits": [
+      3869
+     ],
+     "content_source_id": 1,
+     "version": null,
+     "uuid": 4417862232798539,
+     "availability": null,
+     "search_tsv": "'11th':68B '15th':120B '19th':138B '1st':25B '20077':33B '3rd':38B '7th':50B 'appli':99B 'attack':57B,83B,90B,127B,145B 'class':116B 'cleric':2A,7B,34B 'cloister':1A 'cloth':10B 'connect':17B 'critic':86B,103B 'dc':61B,111B,117B,131B,149B 'deiti':20B,75B,94B 'divin':13B 'doctrin':3A,24B,37B,49B,67B,119B,137B 'domain':22B,29B 'effect':105B 'expert':47B,65B,71B 'favor':77B,96B 'feat':32B,35B 'fifth':118B 'final':136B 'first':23B 'focus':11B 'fortitud':43B 'fourth':66B 'gain':27B,70B 'increas':45B,63B,133B,151B 'initi':30B 'legendari':153B 'link':31B 'magic':14B 'master':135B 'modifi':58B,128B,146B 'place':113B 'profici':40B,52B,72B,122B,140B 'rank':41B,53B,123B,141B 'roll':91B 'save':44B 'second':36B 'simpl':79B 'special':104B 'spell':56B,60B,110B,126B,130B,144B,148B 'statist':62B,132B,150B 'succeed':87B 'third':48B 'unarm':82B 'use':92B,108B 'weapon':78B,80B,97B,101B"
+    },
+    {
+     "id": 21087,
+     "operations": [
+      {
+       "id": "620cf16f-48c7-43d9-a5ab-3223d19b65f5",
+       "type": "select",
+       "data": {
+        "title": "Select a Domain",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "8a2adcea-be60-4f09-a4dd-1a9e5e79ba9f",
+          "type": "CUSTOM",
+          "title": "Air",
+          "description": "You can control winds and the weather.\n\n**Initial Spell** [Pushing Gust](link_spell_4789)\n\n**Advanced Spell** [Disperse into Air](link_spell_4574)\n\n**Advanced Apocryphal Spell** [Wind Whispers](link_spell_5521)",
+          "operations": []
+         },
+         {
+          "id": "391ed731-76dc-4693-a697-f482e0475bcf",
+          "type": "CUSTOM",
+          "title": "Ambition",
+          "description": "You strive to keep up with and outpace the competition.\n\n**Initial Spell** [Ignite Ambition](link_spell_4673)\n\n**Advanced Spell** [Competitive Edge](link_spell_4532)\n\n**Initial Apocryphal Spell** [Hollow Heart](link_spell_5497)",
+          "operations": []
+         },
+         {
+          "id": "6b7a8fbf-aaea-47d1-883d-f6fed90bbae8",
+          "type": "CUSTOM",
+          "title": "Cities",
+          "description": "You have powers over urban environments and denizens.\n\n**Initial Spell** [Face in the Crowd](link_spell_4611)\n\n**Advanced Spell** [Pulse of Civilization](link_spell_4786)",
+          "operations": []
+         },
+         {
+          "id": "14e5f93c-1710-457e-81aa-1ce72ad45220",
+          "type": "CUSTOM",
+          "title": "Confidence",
+          "description": "You overcome your fear and project pride.\n\n**Initial Spell** [Veil of Confidence](link_spell_4928)\n\n**Advanced Spell** [Delusional Pride](link_spell_4559)\n\n**Advanced Apocryphal Spell** [Shaken Confidence](link_spell_5518)",
+          "operations": []
+         },
+         {
+          "id": "f1de490d-e278-44b2-adb8-5eb9673e90eb",
+          "type": "CUSTOM",
+          "title": "Creation",
+          "description": "You have divine abilities related to crafting and art.\n\n**Initial Spell** [Creative Splash](link_spell_4546)\n\n**Advanced Spell** [Artistic Flourish](link_spell_4403)",
+          "operations": []
+         },
+         {
+          "id": "f9326db0-20fa-47c1-9f1c-1e3b3d85c392",
+          "type": "CUSTOM",
+          "title": "Darkness",
+          "description": "You operate in the darkness and take away the light.\n\n**Initial Spell** [Cloak of Shadow](link_spell_4526)\n\n**Advanced Spell** [Darkened Sight](link_spell_4551)\n\n**Advanced Apocryphal Spell** [Isolation](link_spell_5515)",
+          "operations": []
+         },
+         {
+          "id": "5dfa80a4-7500-4896-a38c-7293253055c9",
+          "type": "CUSTOM",
+          "title": "Death",
+          "description": "You have the power to end lives and destroy undead.\n\n**Initial Spell** [Death's Call](link_spell_4557)\n\n**Advanced Spell** [Eradicate Undeath](link_spell_4606)\n\n**Advanced Apocryphal Spell** [Euphoric Renewal](link_spell_5513)",
+          "operations": []
+         },
+         {
+          "id": "797f43fb-1870-4870-9c41-6cf041cf8e0e",
+          "type": "CUSTOM",
+          "title": "Destruction",
+          "description": "You are a conduit for divine devastation.\n\n**Initial Spell** [Cry of Destruction](link_spell_4548)\n\n**Advanced Spell** [Destructive Aura](link_spell_4561)",
+          "operations": []
+         },
+         {
+          "id": "e50dd539-5f28-40c5-9792-521dba10b3ed",
+          "type": "CUSTOM",
+          "title": "Dreams",
+          "description": "You have the power to enter and manipulate dreams.\n\n**Initial Spell** [Sweet Dreams](link_spell_4882)\n\n**Advanced Spell** [Dreamer's Call](link_spell_4585)",
+          "operations": []
+         },
+         {
+          "id": "81ea6eeb-7b6e-4021-a170-30435c70495e",
+          "type": "CUSTOM",
+          "title": "Earth",
+          "description": "You control soil and stone.\n\n**Initial Spell** [Hurtling Stone](link_spell_4667)\n\n**Advanced Spell** [Localized Quake](link_spell_4703)",
+          "operations": []
+         },
+         {
+          "id": "a5db702e-e771-4bb3-b6d6-2587074f3f28",
+          "type": "CUSTOM",
+          "title": "Family",
+          "description": "You aid and protect your family and community more effectively.\n\n**Initial Spell** [Soothing Words](link_spell_4845)\n\n**Advanced Spell** [Unity](link_spell_4919)",
+          "operations": []
+         },
+         {
+          "id": "3a64c6da-49d7-4feb-98b5-a55ea50c6a39",
+          "type": "CUSTOM",
+          "title": "Fate",
+          "description": "You see and understand hidden inevitabilities.\n\n**Initial Spell** [Read Fate](link_spell_4795)\n\n**Advanced Spell** [Tempt Fate](link_spell_4897)\n\n**Initial Apocryphal Spell** [String of Fate](link_spell_5498)",
+          "operations": []
+         },
+         {
+          "id": "b21d9c4f-c84c-4fe2-8bda-5c8ebfff5f11",
+          "type": "CUSTOM",
+          "title": "Fire",
+          "description": "You control flame.\n\n**Initial Spell** [Fire Ray](link_spell_4621)\n\n**Advanced Spell** [Flame Barrier](link_spell_4624)\n\n**Initial Apocryphal Spell** [Cinder Gaze](link_spell_5495)",
+          "operations": []
+         },
+         {
+          "id": "15e5fc9b-9a73-4a16-bffa-d6e5875a3717",
+          "type": "CUSTOM",
+          "title": "Freedom",
+          "description": "You liberate yourself and others from shackles and constraints.\n\n**Initial Spell** [Unimpeded Stride](link_spell_4918)\n\n**Advanced Spell** [Word of Freedom](link_spell_4956)",
+          "operations": []
+         },
+         {
+          "id": "147d38b8-0b15-424f-afc9-64f2e8ff3cdf",
+          "type": "CUSTOM",
+          "title": "Healing",
+          "description": "Your healing magic is particularly potent.\n\n**Initial Spell** [Healer's Blessing](link_spell_4657)\n\n**Advanced Spell** [Rebuke Death](link_spell_4797)",
+          "operations": []
+         },
+         {
+          "id": "97debb38-10fa-4c54-b14c-0214d359e782",
+          "type": "CUSTOM",
+          "title": "Indulgence",
+          "description": "You feast mightily and can shake off the effects of overindulging.\n\n**Initial Spell** [Overstuff](link_spell_4749)\n\n**Advanced Spell** [Take its Course](link_spell_4886)\n\n**Initial Apocryphal Spell** [Frenzied Revelry](link_spell_5496)",
+          "operations": []
+         },
+         {
+          "id": "405d6c86-65a4-4061-abdd-a2850c838944",
+          "type": "CUSTOM",
+          "title": "Knowledge",
+          "description": "You receive divine insights.\n\n**Initial Spell** [Scholarly Recollection](link_spell_4818)\n\n**Advanced Spell** [Know the Enemy](link_spell_4694)\n\n**Advanced Apocryphal Spell** [Wordsmith](link_spell_5522)",
+          "operations": []
+         },
+         {
+          "id": "def5af8b-8c0b-4b5b-be3e-1ae525c17440",
+          "type": "CUSTOM",
+          "title": "Luck",
+          "description": "You’re unnaturally lucky and keep out of harm’s way.\n\n**Initial Spell** [Bit of Luck](link_spell_4413)\n\n**Advanced Spell** [Lucky Break](link_spell_4707)",
+          "operations": []
+         },
+         {
+          "id": "b19f75f5-a4f5-49c4-a778-e5d01bac0480",
+          "type": "CUSTOM",
+          "title": "Magic",
+          "description": "You perform the unexpected and inexplicable.\n\n**Initial Spell** [Magic's Vessel](link_spell_4711)\n\n**Advanced Spell** [Mystic Beacon](link_spell_4735)",
+          "operations": []
+         },
+         {
+          "id": "1c546a0f-efb7-4adb-a756-61c1d63c68ac",
+          "type": "CUSTOM",
+          "title": "Might",
+          "description": "Your physical power is bolstered by divine strength.\n\n**Initial Spell** [Athletic Rush](link_spell_4404)\n\n**Advanced Spell** [Enduring Might](link_spell_4596)\n\n**Initial Apocryphal Spell** [Victory Cry](link_spell_5500)",
+          "operations": []
+         },
+         {
+          "id": "a4bf13e8-17be-46e4-af1f-2f4af7d5ea56",
+          "type": "CUSTOM",
+          "title": "Moon",
+          "description": "You command powers associated with the moon.\n\n**Initial Spell** [Moonbeam](link_spell_4732)\n\n**Advanced Spell** [Touch of the Moon](link_spell_4902)",
+          "operations": []
+         },
+         {
+          "id": "6b3b3ade-30d3-4ebe-a6ef-a1b0b1242821",
+          "type": "CUSTOM",
+          "title": "Nature",
+          "description": "You hold power over animals and plants.\n\n**Initial Spell** [Vibrant Thorns](link_spell_4933)\n\n**Advanced Spell** [Nature's Bounty](link_spell_4737)",
+          "operations": []
+         },
+         {
+          "id": "f2f8d79f-cf1d-4c77-b013-9ccfe19cf776",
+          "type": "CUSTOM",
+          "title": "Nightmares",
+          "description": "You fill minds with horror and dread.\n\n**Initial Spell** [Waking Nightmare](link_spell_4940)\n\n**Advanced Spell** [Shared Nightmare](link_spell_4829)",
+          "operations": []
+         },
+         {
+          "id": "f8cdfc7d-4177-4926-9aa3-bb65341e0294",
+          "type": "CUSTOM",
+          "title": "Pain",
+          "description": "You punish those who displease you with the sharp sting of pain.\n\n**Initial Spell** [Savor the Sting](link_spell_4817)\n\n**Advanced Spell** [Retributive Pain](link_spell_4804)",
+          "operations": []
+         },
+         {
+          "id": "c713b9cf-244a-4f14-8e4f-b30664a9489b",
+          "type": "CUSTOM",
+          "title": "Passion",
+          "description": "You evoke passion, whether as love or lust.\n\n**Initial Spell** [Charming Touch](link_spell_4518)\n\n**Advanced Spell** [Captivating Adoration](link_spell_4428)",
+          "operations": []
+         },
+         {
+          "id": "bc8281f7-bff0-41f9-95c2-126f9df50cce",
+          "type": "CUSTOM",
+          "title": "Perfection",
+          "description": "You strive to perfect your mind, body, and spirit.\n\n**Initial Spell** [Perfected Mind](link_spell_4757)\n\n**Advanced Spell** [Perfected Body](link_spell_4756)",
+          "operations": []
+         },
+         {
+          "id": "d63a6fe4-2619-403d-bd2d-48e84c2920c7",
+          "type": "CUSTOM",
+          "title": "Protection",
+          "description": "You ward yourself and others.\n\n**Initial Spell** [Protector's Sacrifice](link_spell_4784)\n\n**Advanced Spell** [Protector's Sphere](link_spell_4785)",
+          "operations": []
+         },
+         {
+          "id": "9302b8de-d59b-42d2-9a2f-0c4304934cd8",
+          "type": "CUSTOM",
+          "title": "Secrecy",
+          "description": "You protect secrets and keep them hidden.\n\n**Initial Spell** [Whispering Quiet](link_spell_4953)\n\n**Advanced Spell** [Safeguard Secret](link_spell_4815)\n\n**Advanced Apocryphal Spell** [Weaponize Secret](link_spell_5520)",
+          "operations": []
+         },
+         {
+          "id": "ea647819-917c-4d3b-891c-691578c94118",
+          "type": "CUSTOM",
+          "title": "Sun",
+          "description": "You harness the power of the sun and other light sources, and punish undead.\n\n**Initial Spell** [Dazzling Flash](link_spell_4555)\n\n**Advanced Spell** [Vital Luminance](link_spell_4975)",
+          "operations": []
+         },
+         {
+          "id": "24531ce7-0c50-4277-a275-853b2f12db24",
+          "type": "CUSTOM",
+          "title": "Travel",
+          "description": "You have power over movement and journeys.\n\n**Initial Spell** [Agile Feet](link_spell_4391)\n\n**Advanced Spell** [Traveler's Transit](link_spell_4907)\n\n**Advanced Apocryphal Spell** [Inevitable Destination](link_spell_5514)",
+          "operations": []
+         },
+         {
+          "id": "566fbb30-5203-4ad3-9edb-66f4f135fdb3",
+          "type": "CUSTOM",
+          "title": "Trickery",
+          "description": "You deceive others and cause mischief.\n\n**Initial Spell** [Sudden Shift](link_spell_4864)\n\n**Advanced Spell** [Trickster's Twin](link_spell_4909)",
+          "operations": []
+         },
+         {
+          "id": "2bf0c3a8-ffa6-47f1-ac65-65c3e1d74590",
+          "type": "CUSTOM",
+          "title": "Truth",
+          "description": "You pierce lies and discover the truth.\n\n**Initial Spell** [Word of Truth](link_spell_4957)\n\n**Advanced Spell** [Glimpse the Truth](link_spell_4643)",
+          "operations": []
+         },
+         {
+          "id": "739200ec-40aa-4029-ac12-6d9588cb652a",
+          "type": "CUSTOM",
+          "title": "Tyranny",
+          "description": "You wield power to rule and control others.\n\n**Initial Spell** [Touch of Obedience](link_spell_4901)\n\n**Advanced Spell** [Commanding Lash](link_spell_4529)",
+          "operations": []
+         },
+         {
+          "id": "3ca6e511-93e7-4d6f-9eee-fcb66d871920",
+          "type": "CUSTOM",
+          "title": "Undeath",
+          "description": "Your magic carries close ties to the undead.\n\n**Initial Spell** [Touch of Undeath](link_spell_4903)\n\n**Advanced Spell** [Malignant Sustenance](link_spell_4713)",
+          "operations": []
+         },
+         {
+          "id": "6fb0b235-7a02-4043-ba11-2b5973e7e759",
+          "type": "CUSTOM",
+          "title": "Water",
+          "description": "You control water and bodies of water.\n\n**Initial Spell** [Tidal Surge](link_spell_4900)\n\n**Advanced Spell** [Downpour](link_spell_4582)\n\n**Advanced Apocryphal Spell** [Purifying Veil](link_spell_5517)",
+          "operations": []
+         },
+         {
+          "id": "4ca92484-3f2b-4143-9b8a-dc9a570eaf8d",
+          "type": "CUSTOM",
+          "title": "Wealth",
+          "description": "You hold power over wealth, trade, and treasure.\n\n**Initial Spell** [Appearance of Wealth](link_spell_4400)\n\n**Advanced Spell** [Precious Metals](link_spell_4777)",
+          "operations": []
+         },
+         {
+          "id": "93eacb5f-f381-4f91-91e3-d611a48ebe8d",
+          "type": "CUSTOM",
+          "title": "Zeal",
+          "description": "Your inner fire increases your combat prowess.\n\n**Initial Spell** [Weapon Surge](link_spell_4952)\n\n**Advanced Spell** [Zeal for Battle](link_spell_4959)",
+          "operations": []
+         },
+         {
+          "id": "f6c0fbd7-a375-471f-af4d-697b6d6dd49a",
+          "type": "CUSTOM",
+          "title": "Abomination",
+          "description": "You seek to instill abhorrence and horror in those around you.\n\n**Initial Spell** [Lift Nature's Caul](link_spell_7379)\n\n**Advanced Spell** [Fearful Feast](link_spell_7380)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "b99207e0-664d-4956-9852-2721f819c7a2",
+          "type": "CUSTOM",
+          "title": "Change",
+          "description": "You can restructure the physical and metaphysical.\n\n**Initial Spell** [Adapt Self](link_spell_7381)\n\n**Advanced Spell** [Adaptive Ablation](link_spell_7382)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "eb295330-9218-4920-82c3-386dabc99f09",
+          "type": "CUSTOM",
+          "title": "Cold",
+          "description": "You control ice, snow, and freezing temperatures\n\n**Initial Spell** [Winter Bolt](link_spell_7383)\n\n**Advanced Spell** [Diamond Dust](link_spell_7384)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "c5d8b62b-a36b-4382-b7fb-8c5f217dda25",
+          "type": "CUSTOM",
+          "title": "Decay",
+          "description": "You have the power to spoil and deteriorate matter.\n\n**Initial Spell** [Withering Grasp](link_spell_7385)\n\n**Advanced Spell** [Fallow Field](link_spell_7386)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "e7be7ba6-85cf-4c15-a0da-0bd3bb7ab451",
+          "type": "CUSTOM",
+          "title": "Disorientation",
+          "description": "You can bewilder and perplex your foes.\n\n**Initial Spell** [Clouded Focus](link_spell_7387)\n\n**Advanced Spell** [Ephemeral Hazards](link_spell_7388)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "e6f6e214-9d27-4e02-aebb-7992a17a48cd",
+          "type": "CUSTOM",
+          "title": "Dragon",
+          "description": "You draw on the power of dragons, linnorms, and other powerful reptilian creatures.\n\n**Initial Spell** [Draconic Barrage](link_spell_7389)\n\n**Advanced Spell** [Roar of the Dragon](link_spell_7390)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "1b64c46b-e837-425a-a86f-e70cd46e9363",
+          "type": "CUSTOM",
+          "title": "Dust",
+          "description": "You have the power to dry and crumble what opposes you.\n\n**Initial Spell** [Parch](link_spell_7391)\n\n**Advanced Spell** [Dust Storm](link_spell_7392)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "0340e221-6f3f-4481-a35f-25dc8d2a7885",
+          "type": "CUSTOM",
+          "title": "Duty",
+          "description": "You defend oaths and carry out your divine missions with great dedication.\n\n**Initial Spell** [Swear Oath](link_spell_7393)\n\n**Advanced Spell** [Dutiful Challenge](link_spell_7394)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "735d7bf3-4734-4e6b-b086-d42ce33e34ca",
+          "type": "CUSTOM",
+          "title": "Glyph",
+          "description": "You wield power over written words and symbols.\n\n**Initial Spell** [Redact](link_spell_7395)\n\n**Advanced Spell** [Ghostly Transcription](link_spell_7396)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "03499652-2aef-45f3-b9c2-9dcf23b44cea",
+          "type": "CUSTOM",
+          "title": "Introspection",
+          "description": "You guide others in examining their lives, emotions, and motivations to ultimately become a truer version of themselves—a difficult and often painful process.\n\n**Initial Spell** [Guided Introspection](link_spell_7397)\n\n**Advanced Spell** [Confront Selves](link_spell_7398)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "4a466c58-5990-4cb7-9863-6fbaf5222605",
+          "type": "CUSTOM",
+          "title": "Lightning",
+          "description": "You control electricity, thunder, and storms.\n\n**Initial Spell** [Charged Javelin](link_spell_7399)\n\n**Advanced Spell** [Bottle the Storm](link_spell_7400)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "cbac807d-4f60-428e-82ba-a7be76fecb8c",
+          "type": "CUSTOM",
+          "title": "Metal",
+          "description": "You manipulate flexible mutable metal.\n\n**Initial Spell** [Serrate](link_spell_7401)\n\n**Advanced Spell** [Repel Metal](link_spell_7402)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "8191cf11-b08d-4396-942d-2806b5fa44df",
+          "type": "CUSTOM",
+          "title": "Naga",
+          "description": "Like many nagas, you believe you understand your place in the Universe, try to help those who don’t, and dissuade those who would serve to fool others into straying from their purpose.\n\n**Initial Spell** [Chastising Retort](link_spell_7403)\n\n**Advanced Spell** [Show the Path](link_spell_7404)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "aba192e4-a0f0-496c-94ae-a2dece5e1777",
+          "type": "CUSTOM",
+          "title": "Nothingness",
+          "description": "You draw power from emptiness.\n\n**Initial Spell** [Empty Inside](link_spell_7407)\n\n**Advanced Spell** [Door to Beyond](link_spell_7408)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "63ee6f23-6d98-4440-89ba-0f3823babf5f",
+          "type": "CUSTOM",
+          "title": "Plague",
+          "description": "You wield disease and pestilence like a weapon.\n\n**Initial Spell** [Divine Plagues](link_spell_7409)\n\n**Advanced Spell** [Foul Miasma](link_spell_7410)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "100b9465-50cf-4c24-99bb-b802508c985d",
+          "type": "CUSTOM",
+          "title": "Repose",
+          "description": "You ease mental burdens.\n\n**Initial Spell** [Share Burden](link_spell_7411)\n\n**Advanced Spell** [Font of Serenity](link_spell_7412)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "1365d942-2c45-4fdc-9dee-d6e18795d295",
+          "type": "CUSTOM",
+          "title": "Sorrow",
+          "description": "You have a powerful and painful connection to melancholy and sadness.\n\n**Initial Spell** [Lament](link_spell_7413)\n\n**Advanced Spell** [Overflowing Sorrow](link_spell_7414)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "087aed6c-f861-4182-87db-1c1575d1822d",
+          "type": "CUSTOM",
+          "title": "Soul",
+          "description": "You wield power over the spiritual.\n\n**Initial Spell** [Eject Soul](link_spell_7415)\n\n**Advanced Spell** [Ectoplasmic Interstice](link_spell_7416)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "00d2712c-e082-407e-b850-e2045d7e6d78",
+          "type": "CUSTOM",
+          "title": "Star",
+          "description": "You command the power of the stars.\n\n**Initial Spell** [Zenith Star](link_spell_7417)\n\n**Advanced Spell** [Asterism](link_spell_7418)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "58715833-4190-43d1-82d4-f1aeabdd2db3",
+          "type": "CUSTOM",
+          "title": "Swarm",
+          "description": "You exert control over masses of creatures.\n\n**Initial Spell** [Swarmsense](link_spell_7419)\n\n**Advanced Spell** [Swarm Form](link_spell_7420)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "04dbe7b1-c1a7-4496-94f9-e03d4de20378",
+          "type": "CUSTOM",
+          "title": "Time",
+          "description": "You reign over the flow of time.\n\n**Initial Spell** [Delay Consequence](link_spell_7421)\n\n**Advanced Spell** [Stasis](link_spell_7422)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "de46d4e3-2ba4-499b-8135-4b52a61b555c",
+          "type": "CUSTOM",
+          "title": "Toil",
+          "description": "You work constantly and refuse to let anything stand in your way\n\n**Initial Spell** [Practice Makes Perfect](link_spell_7423)\n\n**Advanced Spell** [Tireless Worker](link_spell_7424)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "321f7c25-f1bb-4871-8902-15efccf0b684",
+          "type": "CUSTOM",
+          "title": "Vigil",
+          "description": "You watch over those long passed and guard their secrets.\n\n**Initial Spell** [Object Memory](link_spell_7425)\n\n**Advanced Spell** [Remember The Lost](link_spell_7426)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         },
+         {
+          "id": "0b920249-5360-4794-ab4c-bd1e0ff10678",
+          "type": "CUSTOM",
+          "title": "Wood",
+          "description": "You command the indomitable power of wood.\n\n**Initial Spell** [Arms of Nature](link_spell_7427)\n\n**Advanced Spell** [Wood Walk](link_spell_7428)\n\n_Enable Lost Omens: Divine Mysteries to access this domain's spells._",
+          "operations": []
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Domains",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Clerics and some other devotees can gain domain spells from their deities.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true,
+      "can_select_multiple_times": true
+     },
+     "traits": [],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 3492930473778634,
+     "availability": null,
+     "search_tsv": "'cleric':2B 'deiti':13B 'devote':6B 'domain':1A,9B 'gain':8B 'spell':10B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 21195,
+     "operations": [
+      {
+       "id": "b5a32551-54c5-43b7-b4f0-3444101d4869",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "CLERIC:::PREPARED-TRADITION:::DIVINE:::ATTRIBUTE_WIS"
+       }
+      },
+      {
+       "id": "6ea5fd75-ab78-4146-9e08-f34dad1b3fcc",
+       "type": "giveSpellSlot",
+       "data": {
+        "castingSource": "CLERIC",
+        "slots": [
+         {
+          "lvl": 1,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 2,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 3,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 4,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 5,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 6,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 7,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 8,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 9,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 10,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 11,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 12,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 13,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 14,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 15,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 16,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 17,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 19,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 20,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 18,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 1,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 2,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 3,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 4,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 5,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 6,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 8,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 10,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 9,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 8,
+          "amt": null
+         },
+         {
+          "lvl": 14,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 10,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 10,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 8,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 8,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 6,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 6,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 5,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 4,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 3,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 20,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 19,
+          "rank": 9,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 9,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 10,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 8,
+          "rank": 4,
+          "amt": 3
+         }
+        ]
+       }
+      },
+      {
+       "id": "27d6613c-0071-4bfa-9532-50a8cf036705",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      }
+     ],
+     "name": "Cleric Spellcasting",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your deity bestows on you the power to cast divine spells. You are a spellcaster, and you can cast spells of the divine tradition using the [Cast a Spell](link_action_19611) activity. As a cleric, your chants generally invoke your deity and their powerful servants by name or title, while your gestures are followed by sacred symbols or other representations of your deity.\n\nAt 1st level, you can prepare two 1st-rank spells and five cantrips each morning from the common spells on the divine spell list or from other divine spells to which you gain access and learn via [Learn a Spell](link_action_19736). Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare each day is called your spell slots.\n\nAs you increase in level as a cleric, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in the table below.\n\n| Lvl | Can. | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |\n\n|---|---|---|---|---|---|---|---|---|---|---|---|\n\n| 1 | 5 | 2 | — | — | — | — | — | — | — | — | — |\n\n| 2 | 5 | 3 | — | — | — | — | — | — | — | — | — |\n\n| 3 | 5 | 3 | 2 | — | — | — | — | — | — | — | — |\n\n| 4 | 5 | 3 | 3 | — | — | — | — | — | — | — | — |\n\n| 5 | 5 | 3 | 3 | 2 | — | — | — | — | — | — | — |\n\n| 6 | 5 | 3 | 3 | 3 | — | — | — | — | — | — | — |\n\n| 7 | 5 | 3 | 3 | 3 | 2 | — | — | — | — | — | — |\n\n| 8 | 5 | 3 | 3 | 3 | 3 | — | — | — | — | — | — |\n\n| 9 | 5 | 3 | 3 | 3 | 3 | 2 | — | — | — | — | — |\n\n| 10 | 5 | 3 | 3 | 3 | 3 | 3 | — | — | — | — | — |\n\n| 11 | 5 | 3 | 3 | 3 | 3 | 3 | 2 | — | — | — | — |\n\n| 12 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | — | — | — | — |\n\n| 13 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 2 | — | — | — |\n\n| 14 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | — | — | — |\n\n| 15 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 2 | — | — |\n\n| 16 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | — | — |\n\n| 17 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 2 | — |\n\n| 18 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | — |\n\n| 19 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 1\\* |\n\n| 20 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 1\\* |\n\nSome of your spells require you to attempt a spell attack to see how effective they are or for your enemies to roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Wisdom, your spell attack modifier and spell DC use your Wisdom modifier.\n\n#### **Heightening Spells**\n\nWhen you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell’s rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.\n\n#### Cantrips\n\nSome of your spells are cantrips. A cantrip is a special type of spell that doesn’t use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of cleric spell slot you have. For example, as a 1st- level cleric, your cantrips are 1st-rank spells, and as a 5th-level cleric, your cantrips are 3rd-rank spells.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+       "book": "Player Core",
+       "page": "108"
+      }
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 8227455963369608,
+     "availability": null,
+     "search_tsv": "'1':188B,325B,337B '10':231B '10th':187B '11':238B '12':246B '13':254B '14':263B '15':272B '16':282B '17':292B '18':303B '19':314B '19611':34B '19736':110B '1st':68B,75B,178B,502B,509B '1st-rank':74B,508B '2':190B,191B,197B,206B,217B,230B,245B,262B,281B,302B '20':326B '2nd':179B,396B '3':193B,194B,196B,200B,201B,204B,205B,209B,210B,211B,214B,215B,216B,220B,221B,222B,223B,226B,227B,228B,229B,233B,234B,235B,236B,237B,240B,241B,242B,243B,244B,248B,249B,250B,251B,252B,253B,256B,257B,258B,259B,260B,261B,265B,266B,267B,268B,269B,270B,271B,274B,275B,276B,277B,278B,279B,280B,284B,285B,286B,287B,288B,289B,290B,291B,294B,295B,296B,297B,298B,299B,300B,301B,305B,306B,307B,308B,309B,310B,311B,312B,313B,316B,317B,318B,319B,320B,321B,322B,323B,324B,328B,329B,330B,331B,332B,333B,334B,335B,336B '3rd':180B,523B '3rd-rank':522B '4':198B '4th':181B '5':189B,192B,195B,199B,202B,203B,208B,213B,219B,225B,232B,239B,247B,255B,264B,273B,283B,293B,304B,315B,327B '5th':182B,516B '5th-level':515B '6':207B '6th':183B '7':212B '7th':184B '8':218B '8th':185B '9':224B '9th':186B 'access':101B 'action':33B,109B 'activ':35B 'alway':475B 'attack':348B,379B 'attempt':345B,367B 'attribut':374B 'automat':476B 'avail':114B 'bestow':5B 'call':138B 'cantrip':80B,438B,444B,446B,463B,473B,506B,520B 'cast':11B,21B,29B,119B,169B,461B 'certain':436B 'chant':40B 'cleric':1A,38B,149B,493B,504B,518B 'common':85B 'day':136B,158B,471B 'dc':364B,383B 'deiti':4B,44B,66B 'divin':12B,25B,89B,95B 'doesn':454B 'effect':352B 'enemi':358B 'equal':487B 'exampl':499B 'fill':402B 'five':79B 'follow':57B 'gain':100B 'general':41B 'gestur':55B 'get':392B 'half':479B 'heighten':388B,419B,434B,477B 'higher':399B 'highest':163B,490B 'improv':430B 'increas':144B,159B,414B 'invok':42B 'key':373B 'learn':103B,105B 'level':69B,146B,481B,503B,517B 'link':32B,108B 'list':91B 'lower':410B 'lower-rank':409B 'lvl':176B 'mani':426B 'match':422B 'modifi':380B,387B 'morn':82B 'name':50B 'number':129B,151B,467B 'per':470B 'power':9B,47B 'prepar':72B,111B,124B,134B,156B 'rank':76B,164B,397B,411B,418B,437B,491B,510B,524B 'remain':113B 'represent':63B 'requir':342B 'roll':360B 'round':482B 'sacr':59B 'save':369B 'see':350B 'servant':48B 'shown':171B 'sinc':371B 'slot':141B,394B,404B,425B,458B,495B 'special':449B 'specif':429B 'spell':13B,22B,31B,77B,86B,90B,96B,107B,112B,126B,131B,140B,153B,166B,341B,347B,363B,378B,382B,389B,393B,412B,416B,424B,427B,442B,452B,457B,494B,511B,525B 'spellcast':2A,17B 'stronger':406B 'symbol':60B 'tabl':174B 'throw':370B 'time':469B 'titl':52B 'tradit':26B 'two':73B 'type':450B 'typic':365B 'use':27B,384B,456B 'usual':486B 'version':407B 'via':104B 'wisdom':376B,386B"
+    },
+    {
+     "id": 21193,
+     "operations": [
+      {
+       "id": "0e884142-c469-434f-8038-3f74d33ab43d",
+       "type": "select",
+       "data": {
+        "title": "Select Deity's Skill",
+        "modeType": "FILTERED",
+        "optionType": "ADJ_VALUE",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "7d397238-5779-4386-b722-22e3da42b9a0",
+         "type": "ADJ_VALUE",
+         "group": "SKILL",
+         "value": {
+          "value": "T"
+         }
+        }
+       }
+      },
+      {
+       "id": "5ea21b30-11d1-4915-a57c-6b67f7404805",
+       "type": "select",
+       "data": {
+        "title": "Select Deity’s Favored Weapon",
+        "modeType": "FILTERED",
+        "optionType": "ADJ_VALUE",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "913025f2-a8a8-4527-a15b-d098a95b6756",
+         "type": "ADJ_VALUE",
+         "group": "WEAPON",
+         "value": {
+          "value": "T"
+         }
+        }
+       }
+      },
+      {
+       "id": "a48d8ea5-a02e-4998-9ecf-27ca4e1461e5",
+       "type": "select",
+       "data": {
+        "title": "Select Sanctification",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "493e90b7-c0df-4cae-a3ea-b77016e47376",
+          "type": "CUSTOM",
+          "title": "Holy",
+          "description": "You gain the [holy](link_trait_1630) trait.",
+          "operations": [
+           {
+            "id": "ee224306-8401-44c5-b278-1c6e801a9232",
+            "type": "giveTrait",
+            "data": {
+             "traitId": 4213
+            }
+           }
+          ]
+         },
+         {
+          "id": "d3a8b25b-7b85-4dee-b2e2-304ab4d8540e",
+          "type": "CUSTOM",
+          "title": "Unholy",
+          "description": "You gain the [unholy](link_trait_1846) trait.",
+          "operations": [
+           {
+            "id": "85539231-9894-4722-a594-733781f138a7",
+            "type": "giveTrait",
+            "data": {
+             "traitId": 4214
+            }
+           }
+          ]
+         },
+         {
+          "id": "1e09cb54-4c8a-4ae6-8f30-4c5b25b8aefb",
+          "type": "CUSTOM",
+          "title": "Not Sanctified",
+          "description": "You gain neither the [holy](link_trait_1630) nor [unholy](link_trait_1846) trait.",
+          "operations": []
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Deity",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "As a cleric, you are a mortal servitor of a deity you revere above all others. The most common deities in Pathfinder appear on pages 35–39, along with their edicts, areas of concern, and the benefits you get for being a cleric of that deity. Your deity grants you the trained proficiency rank in one skill and with the deity’s favored weapon. If the favored weapon is uncommon, you also get access to that weapon.\n\nYour deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren’t normally on the divine list are still divine spells if you prepare them this way.\n\n#### **Sanctification**\n\nDepending on your deity, their sanctification can make you holy or unholy. This gives you the [holy](link_trait_1630) or [unholy](link_trait_1846) trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an [_atone_](link_spell_4405) ritual.\n\n#### **Anathema**\n\nActs fundamentally opposed to your deity’s ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity’s good graces.\n\nCasting spells with the [unholy](link_trait_1846) trait is almost always anathema to deities who don’t allow unholy sanctification, and casting [holy](link_trait_1630) spells is likewise anathema to those who don’t allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to [create undead](link_spell_4543) would be anathema to Pharasma, the goddess of death. Many actions that are anathema don’t appear in any deity’s formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your [divine font](link_class-feature_21194) and all cleric spellcasting. These abilities can be regained only if you repent by conducting an [_atone_](link_spell_4405) ritual.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+       "book": "Player Core",
+       "page": "108"
+      }
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 8501602591706330,
+     "availability": null,
+     "search_tsv": "'1630':156B,299B '1846':161B,280B '21194':426B '35':27B '39':28B '4405':234B,446B '4543':344B 'abil':184B,395B,432B 'access':75B 'accord':192B 'act':237B,255B,377B,384B 'action':355B 'add':82B 'allow':291B,309B 'almost':283B 'along':29B 'also':73B,81B 'alway':284B 'anathema':236B,246B,261B,285B,303B,317B,347B,358B,379B,387B 'appear':24B,361B 'area':33B 'aren':119B 'aton':231B,443B 'automat':212B 'benefit':38B 'borderlin':369B 'case':370B 'cast':252B,273B,295B,313B,336B 'choic':199B 'class':405B,424B 'class-featur':423B 'cleric':4B,44B,113B,429B 'come':397B 'commit':164B,254B 'common':20B 'complet':229B 'concern':35B 'conduct':441B 'connect':330B,400B 'could':326B 'creat':340B 'death':353B 'deiti':1A,12B,21B,47B,49B,62B,80B,140B,195B,242B,264B,269B,287B,333B,364B,390B,403B 'depend':137B 'determin':375B,411B 'divin':100B,124B,128B,420B 'edict':32B 'enough':383B 'exampl':335B 'faith':249B,325B 'favor':64B,68B 'featur':406B,425B 'font':421B 'formal':366B 'fundament':238B 'gain':209B,215B 'get':40B,74B 'give':150B 'gm':374B,414B 'goal':322B 'goddess':351B 'good':271B 'grace':272B 'grant':50B 'holi':146B,153B,189B,205B,296B,310B 'ideal':244B 'includ':418B 'interfer':327B 'item':258B 'learn':250B 'like':93B,417B 'likewis':302B 'link':154B,159B,232B,278B,297B,342B,422B,444B 'list':87B,102B,125B,367B 'lose':223B,392B,409B 'magic':394B 'make':144B,197B 'mani':354B 'may':179B 'mortal':8B 'must':203B 'normal':121B 'one':57B,167B 'oppos':217B,239B 'other':17B 'page':26B 'pathfind':23B 'perform':382B 'pharasma':349B 'plane':177B 'prepar':90B,106B,132B 'previous':225B 'profici':54B 'rank':55B,110B 'referenc':181B 'regain':435B 'remov':265B 'repent':439B 'rever':14B 'ritual':235B,447B 'sanctif':136B,142B,293B,311B 'servitor':9B 'side':168B 'similar':312B 'skill':58B 'soul':174B 'spell':83B,86B,97B,101B,107B,117B,129B,233B,253B,274B,300B,314B,338B,343B,445B 'spellcast':430B 'still':127B 'struggl':171B 'tenet':320B 'train':53B 'trait':155B,160B,162B,211B,218B,226B,279B,281B,298B 'uncommon':71B 'undead':341B 'unholi':148B,158B,191B,207B,277B,292B 'use':257B 'way':135B,221B 'weapon':65B,69B,78B 'would':345B"
+    },
+    {
+     "id": 21194,
+     "operations": [
+      {
+       "id": "39a7d4b6-d78c-4e6d-a3dc-cd260c69d6be",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "CLERIC_DIVINE_FONT:::PREPARED-LIST:::DIVINE:::ATTRIBUTE_WIS"
+       }
+      },
+      {
+       "id": "e4b27cea-3a1d-47e4-9002-4b57ceca4088",
+       "type": "select",
+       "data": {
+        "title": "Select Divine Font",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "731b2c39-4f6e-4b42-885d-23b26fc82fc2",
+          "type": "CUSTOM",
+          "title": "Healing Font",
+          "description": "You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only [_heal_](link_spell_4656) spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.",
+          "operations": [
+           {
+            "id": "01f7ceb2-2a2c-43ee-97b3-7824f05eaa79",
+            "type": "giveAbilityBlock",
+            "data": {
+             "type": "feat",
+             "abilityBlockId": 34054
+            }
+           }
+          ]
+         },
+         {
+          "id": "a9ee8bed-c215-458e-8a2b-abbfa9bc2c7a",
+          "type": "CUSTOM",
+          "title": "Harmful Font",
+          "description": "You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only [_harm_](link_spell_4653) spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.",
+          "operations": [
+           {
+            "id": "de215472-137a-409d-8395-caeadb3ec51a",
+            "type": "giveAbilityBlock",
+            "data": {
+             "type": "feat",
+             "abilityBlockId": 34055
+            }
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "id": "986d79b5-292d-43f2-92a1-8877ed1e1aa8",
+       "type": "giveSpellSlot",
+       "data": {
+        "castingSource": "CLERIC_DIVINE_FONT",
+        "slots": [
+         {
+          "lvl": 1,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 2,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 3,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 4,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 5,
+          "rank": 3,
+          "amt": 5
+         },
+         {
+          "lvl": 6,
+          "rank": 3,
+          "amt": 5
+         },
+         {
+          "lvl": 7,
+          "rank": 4,
+          "amt": 5
+         },
+         {
+          "lvl": 8,
+          "rank": 4,
+          "amt": 5
+         },
+         {
+          "lvl": 9,
+          "rank": 5,
+          "amt": 5
+         },
+         {
+          "lvl": 10,
+          "rank": 5,
+          "amt": 5
+         },
+         {
+          "lvl": 11,
+          "rank": 6,
+          "amt": 5
+         },
+         {
+          "lvl": 12,
+          "rank": 6,
+          "amt": 5
+         },
+         {
+          "lvl": 13,
+          "rank": 7,
+          "amt": 5
+         },
+         {
+          "lvl": 14,
+          "rank": 7,
+          "amt": 5
+         },
+         {
+          "lvl": 15,
+          "rank": 8,
+          "amt": 6
+         },
+         {
+          "lvl": 16,
+          "rank": 8,
+          "amt": 6
+         },
+         {
+          "lvl": 17,
+          "rank": 9,
+          "amt": 6
+         },
+         {
+          "lvl": 18,
+          "rank": 9,
+          "amt": 6
+         },
+         {
+          "lvl": 19,
+          "rank": 10,
+          "amt": 6
+         },
+         {
+          "lvl": 20,
+          "rank": 10,
+          "amt": 6
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Divine Font",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Through your deity’s blessing, you gain additional spells that channel either the life force called [vitality](link_trait_1478) or its counterforce, the [void](link_trait_1485). When you prepare your spells each day, you can prepare additional [_heal_](link_spell_4656) or [_harm_](link_spell_4653) spells, depending on your deity. The divine font spell your deity provides is listed in the Divine Font entry for your deity on pages 35–39; if both are listed, you can choose between [_heal_](link_spell_4656) or [_harm_](link_spell_4653). Once you choose, you can’t change your choice short of divine intervention.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+       "book": "Player Core",
+       "page": "108"
+      }
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1062104322655385,
+     "availability": null,
+     "search_tsv": "'1478':22B '1485':30B '35':75B '39':76B '4653':50B,93B '4656':45B,88B 'addit':10B,41B 'bless':7B 'call':18B 'chang':100B 'channel':13B 'choic':102B 'choos':83B,96B 'counterforc':25B 'day':37B 'deiti':5B,55B,61B,72B 'depend':52B 'divin':1A,57B,67B,105B 'either':14B 'entri':69B 'font':2A,58B,68B 'forc':17B 'gain':9B 'harm':47B,90B 'heal':42B,85B 'intervent':106B 'life':16B 'link':20B,28B,43B,48B,86B,91B 'list':64B,80B 'page':74B 'prepar':33B,40B 'provid':62B 'short':103B 'spell':11B,35B,44B,49B,51B,59B,87B,92B 'trait':21B,29B 'vital':19B 'void':27B"
+    },
+    {
+     "id": 21206,
+     "operations": [
+      {
+       "id": "a287ba69-4a7b-4084-aa7c-0274d60da3e6",
+       "type": "select",
+       "data": {
+        "title": "Select a Doctrine",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "6acdb4fa-8cf6-4fc8-9654-f281fbc5c185",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Cleric Doctrine"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Doctrine",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Even among followers of the same deity, approaches vary. At 1st level, you select a path and gain the benefits of its first doctrine. At 3rd level and every four levels thereafter, you gain another benefit from your doctrine.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+       "book": "Player Core",
+       "page": "108"
+      }
+     },
+     "traits": [
+      1342
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 3423141720791579,
+     "availability": null,
+     "search_tsv": "'1st':12B '3rd':27B 'among':3B 'anoth':36B 'approach':9B 'benefit':21B,37B 'deiti':8B 'doctrin':1A,25B,40B 'even':2B 'everi':30B 'first':24B 'follow':4B 'four':31B 'gain':19B,35B 'level':13B,28B,32B 'path':17B 'select':15B 'thereaft':33B 'vari':10B"
+    }
+   ],
+   "physicalFeatures": [
+    {
+     "id": 20771,
+     "operations": [
+      {
+       "id": "4a54cb82-df74-402f-bf79-7a361f0b9aaa",
+       "type": "giveItem",
+       "data": {
+        "itemId": 6796
+       }
+      }
+     ],
+     "name": "Clan Dagger",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You get one [clan dagger](link_item_6796) for free, as it was given to you at birth. Selling this clan dagger is a terrible taboo and earns you the disdain of other dwarves.",
+     "special": "",
+     "type": "physical-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=368",
+       "book": "Player Core",
+       "page": "277"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5509761219133077,
+     "availability": null,
+     "search_tsv": "'6796':10B 'birth':20B 'clan':1A,6B,23B 'dagger':2A,7B,24B 'disdain':33B 'dwarv':36B 'earn':30B 'free':12B 'get':4B 'given':16B 'item':9B 'link':8B 'one':5B 'sell':21B 'taboo':28B 'terribl':27B"
+    }
+   ],
+   "heritages": [
+    {
+     "id": 20748,
+     "operations": [
+      {
+       "id": "23700105-28a6-4006-860c-4dbff506f2f1",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_FORT",
+        "value": 2,
+        "type": "circumstance",
+        "text": "against attempts to Reposition, Shove, or Trip you."
+       }
+      },
+      {
+       "id": "46c3b450-e743-4422-b04f-7ab45124f3b6",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_REFLEX",
+        "value": 2,
+        "type": "circumstance",
+        "text": "against attempts to Reposition, Shove, or Trip you."
+       }
+      }
+     ],
+     "name": "Rock Dwarf",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your ancestors lived and worked among the ancient stones of the mountains or the depths of the earth. This makes you solid as a rock when you plant your feet. You gain a +2 circumstance bonus to your Fortitude or Reflex DC against attempts to [Reposition](link_action_19843), [Shove](link_action_19849), or [Trip](link_action_19865) you. This bonus also applies to saving throws against spells or effects that attempt to force you to move or knock you prone.\n\nIn addition, if any effect would force you to move 10 feet or more, you are moved only half the distance.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=237",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "label": "PF2E.SkillVariant.VsShoveOrTrip",
+         "value": 2,
+         "selector": [
+          "fortitude",
+          "reflex"
+         ],
+         "predicate": [
+          {
+           "or": [
+            "action:shove",
+            "action:trip",
+            "action:reposition"
+           ]
+          }
+         ],
+         "hideIfDisabled": true
+        },
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "label": "PF2E.SkillVariant.VsProne",
+         "value": 2,
+         "selector": "saving-throw",
+         "predicate": [
+          "inflicts:prone"
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1988646872874987,
+     "availability": null,
+     "search_tsv": "'+2':36B '10':94B '19843':51B '19849':55B '19865':60B 'action':50B,54B,59B 'addit':85B 'also':64B 'among':8B 'ancestor':4B 'ancient':10B 'appli':65B 'attempt':46B,74B 'bonus':38B,63B 'circumst':37B 'dc':44B 'depth':17B 'distanc':104B 'dwarf':2A 'earth':20B 'effect':72B,88B 'feet':32B,95B 'forc':76B,90B 'fortitud':41B 'gain':34B 'half':102B 'knock':81B 'link':49B,53B,58B 'live':5B 'make':22B 'mountain':14B 'move':79B,93B,100B 'plant':30B 'prone':83B 'reflex':43B 'reposit':48B 'rock':1A,27B 'save':67B 'shove':52B 'solid':24B 'spell':70B 'stone':11B 'throw':68B 'trip':57B 'work':7B 'would':89B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1467,
+    "name": "Dwarf",
+    "description": "This indicates content from the dwarf ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=584",
+      "book": "Player Core",
+      "page": "455"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 7327654871424708,
+    "search_tsv": "'ancestri':8B 'content':4B 'dwarf':1A,7B 'indic':3B"
+   },
+   {
+    "id": 4213,
+    "name": "Holy (creature)",
+    "description": "Creatures with this trait are strongly devoted to holy causes and often have weakness to [unholy](link_trait_1846). If a creature with weakness to holy uses a holy item or effect, it takes damage from its weakness.",
+    "meta_data": {
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "companion_type_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 519991618549708,
+    "search_tsv": "'1846':21B 'caus':12B 'creatur':2A,3B,24B 'damag':37B 'devot':9B 'effect':34B 'holi':1A,11B,28B,31B 'item':32B 'link':19B 'often':14B 'strong':8B 'take':36B 'trait':6B,20B 'unholi':18B 'use':29B 'weak':16B,26B,40B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "DWARVEN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [
+    {
+     "id": "CHARACTER-spell-slot-0",
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4578
+    },
+    {
+     "id": "CHARACTER-spell-slot-1",
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4831
+    },
+    {
+     "id": "CHARACTER-spell-slot-2",
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4649
+    },
+    {
+     "id": "CHARACTER-spell-slot-3",
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4857
+    },
+    {
+     "id": "CHARACTER-spell-slot-4",
+     "rank": 0,
+     "source": "CLERIC",
+     "spell_id": 4699
+    },
+    {
+     "id": "CHARACTER-spell-slot-5",
+     "rank": 1,
+     "source": "CLERIC",
+     "spell_id": 4415
+    },
+    {
+     "id": "CHARACTER-spell-slot-6",
+     "rank": 1,
+     "source": "CLERIC",
+     "spell_id": 4528
+    },
+    {
+     "id": "CHARACTER-spell-slot-7",
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "id": "CHARACTER-spell-slot-8",
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "id": "CHARACTER-spell-slot-9",
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    },
+    {
+     "id": "CHARACTER-spell-slot-10",
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT",
+     "spell_id": 4656
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4656,
+     "rank": 1,
+     "source": "CLERIC_DIVINE_FONT"
+    }
+   ],
+   "focus": [
+    {
+     "spell_id": 4657,
+     "source": "CLERIC"
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "CLERIC",
+     "type": "PREPARED-TRADITION",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    },
+    {
+     "name": "CLERIC_DIVINE_FONT",
+     "type": "PREPARED-LIST",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "CLERIC",
+     "type": "PREPARED-TRADITION",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       7,
+       2,
+       -3
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 17,
+      "parts": {}
+     }
+    }
+   },
+   {
+    "source": {
+     "name": "CLERIC_DIVINE_FONT",
+     "type": "PREPARED-LIST",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       7,
+       2,
+       -3
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 17,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [
+   {
+    "id": "CHARACTER-spell-slot-0",
+    "rank": 0,
+    "source": "CLERIC",
+    "spell_id": 4578,
+    "spell": {
+     "id": 4578,
+     "name": "Divine Lance",
+     "rank": 0,
+     "traditions": [
+      "divine"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433,
+      1897,
+      1556
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You unleash a beam of divine energy. Make a ranged spell attack against the target's AC. On a hit, the target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) spirit damage (double damage on a critical hit).",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1498",
+       "book": "Player Core",
+       "page": "325"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7267797942932440,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':29B '2d4':26B 'ac':19B 'attack':14B 'beam':6B 'ceil':27B 'critic':37B 'd4':30B 'damag':32B,34B 'divin':1A,8B 'doubl':33B 'energi':9B 'hit':22B,38B 'lanc':2A 'level/2':28B 'make':10B 'rang':12B 'spell':13B 'spirit':31B 'take':25B 'target':17B,24B 'unleash':4B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-1",
+    "rank": 0,
+    "source": "CLERIC",
+    "spell_id": 4831,
+    "spell": {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-2",
+    "rank": 0,
+    "source": "CLERIC",
+    "spell_id": 4649,
+    "spell": {
+     "id": 4649,
+     "name": "Guidance",
+     "rank": 0,
+     "traditions": [
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "until the start of your next turn",
+     "description": "You ask for the guidance of supernatural entities, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1549",
+       "book": "Player Core",
+       "page": "334"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8028104725906475,
+     "heightened": {
+      "text": [],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':14B '1':65B 'ask':3B 'attack':19B 'attempt':30B 'bonus':16B,43B,52B 'check':22B,27B 'choos':37B 'durat':33B 'either':56B 'end':34B,55B 'entiti':9B 'grant':10B 'guidanc':1A,6B 'hour':66B 'immun':63B 'one':18B 'percept':21B 'roll':20B,39B,46B 'save':23B 'skill':26B 'spell':54B 'status':15B 'supernatur':8B 'target':12B,29B,36B,49B,59B 'temporarili':62B 'throw':24B 'use':41B,50B 'way':57B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-3",
+    "rank": 0,
+    "source": "CLERIC",
+    "spell_id": 4857,
+    "spell": {
+     "id": 4857,
+     "name": "Stabilize",
+     "rank": 0,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 dying creature",
+     "duration": "",
+     "description": "Life energy shuts death's door. The target loses the dying condition, though it remains unconscious at 0 Hit Points.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1689",
+       "book": "Player Core",
+       "page": "359"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7283546226554287,
+     "heightened": {
+      "text": [],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'0':19B 'condit':13B 'death':5B 'die':12B 'door':7B 'energi':3B 'hit':20B 'life':2B 'lose':10B 'point':21B 'remain':16B 'shut':4B 'stabil':1A 'target':9B 'though':14B 'unconsci':17B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-4",
+    "rank": 0,
+    "source": "CLERIC",
+    "spell_id": 4699,
+    "spell": {
+     "id": 4699,
+     "name": "Light",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1517,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "",
+     "duration": "until your next daily preparations",
+     "description": "You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can [Sustain](link_action_19858) the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.\n\nYou can [Dismiss](link_action_19627) the spell. If you [Cast the Spell](link_action_19611) while you already have four light spells active, you must choose one of the existing spells to end.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1585",
+       "book": "Player Core",
+       "page": "340"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2956398977648258,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "The orb sheds light in a 60-foot radius (and dim light for the next 60 feet)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'19611':106B '19627':96B '19858':66B '20':14B,23B '60':75B 'action':65B,95B,105B 'activ':114B 'alreadi':109B 'attach':45B,79B 'bright':10B 'cast':101B 'caus':51B 'choos':29B,117B 'color':27B 'creat':3B,32B 'creatur':42B,50B,57B,85B 'detach':81B 'dim':18B 'dismiss':93B 'end':124B 'exist':121B 'feet':24B,76B 'float':54B 'foot':15B 'four':111B 'light':1A,7B,11B,19B,34B,47B,72B,112B 'link':64B,94B,104B 'move':60B,70B 'movement':90B 'must':116B 'near':55B 'next':22B 'one':118B 'orb':5B 'part':87B 'radius':16B 'shed':9B 'space':38B 'spell':68B,98B,103B,113B,122B 'sustain':63B 'will':41B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-5",
+    "rank": 1,
+    "source": "CLERIC",
+    "spell_id": 4415,
+    "spell": {
+     "id": 4415,
+     "name": "Bless",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1492,
+      1432,
+      1433,
+      1448
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "15-foot emanation",
+     "targets": "you and allies in the area",
+     "duration": "1 minute",
+     "description": "Blessings from beyond help your companions strike true. You and your allies gain a +1 status bonus to attack rolls while within the emanation. Once per round on subsequent turns, you can [Sustain](link_action_19858) the spell to increase the emanation's radius by 10 feet.\n\n_Bless_ can [counteract](link_action_27519) [_bane_](link_spell_4409).",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1451",
+       "book": "Player Core",
+       "page": "318"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6227200568004068,
+     "heightened": {
+      "text": [],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':16B '10':47B '19858':37B '27519':54B '4409':58B 'action':36B,53B 'alli':13B 'attack':20B 'bane':55B 'beyond':4B 'bless':1A,2B,49B 'bonus':18B 'companion':7B 'counteract':51B 'eman':25B,43B 'feet':48B 'gain':14B 'help':5B 'increas':41B 'link':35B,52B,56B 'per':27B 'radius':45B 'roll':21B 'round':28B 'spell':39B,57B 'status':17B 'strike':8B 'subsequ':30B 'sustain':34B 'true':9B 'turn':31B 'within':23B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-6",
+    "rank": 1,
+    "source": "CLERIC",
+    "spell_id": 4528,
+    "spell": {
+     "id": 4528,
+     "name": "Command",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1469,
+      1432,
+      1458,
+      1433,
+      1448
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "until the end of the target's next turn",
+     "description": "You shout a command that's hard to ignore. You can command the target to approach you, run away (as if it had the fleeing condition), release what it's holding, drop prone, or stand in place. It can't [Delay](link_action_19623) or take any reactions until it has obeyed your command. The effects depend on the target's Will save.\n\n**Success** The creature is unaffected.\n\n**Failure** For the first action on its next turn, the creature must use a single action to do as you command.\n\n**Critical Failure** The target must use all its actions on its next turn to obey your command.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1470",
+       "book": "Player Core",
+       "page": "321"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2082254010340192,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(5th)",
+        "text": "You can target up to 10 creatures."
+       }
+      ],
+      "data": {
+       "levels": {
+        "5": {
+         "target": {
+          "value": "10 creatures"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'19623':45B 'action':44B,74B,85B,99B 'approach':17B 'away':20B 'command':1A,5B,13B,55B,90B,107B 'condit':27B 'creatur':67B,80B 'critic':91B 'delay':42B 'depend':58B 'drop':33B 'effect':57B 'failur':70B,92B 'first':73B 'flee':26B 'hard':8B 'hold':32B 'ignor':10B 'link':43B 'must':81B,95B 'next':77B,102B 'obey':53B,105B 'place':38B 'prone':34B 'reaction':49B 'releas':28B 'run':19B 'save':64B 'shout':3B 'singl':84B 'stand':36B 'success':65B 'take':47B 'target':15B,61B,94B 'turn':78B,103B 'unaffect':69B 'use':82B,96B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-7",
+    "rank": 1,
+    "source": "CLERIC_DIVINE_FONT",
+    "spell_id": 4656,
+    "spell": {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-8",
+    "rank": 1,
+    "source": "CLERIC_DIVINE_FONT",
+    "spell_id": 4656,
+    "spell": {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-9",
+    "rank": 1,
+    "source": "CLERIC_DIVINE_FONT",
+    "spell_id": 4656,
+    "spell": {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-10",
+    "rank": 1,
+    "source": "CLERIC_DIVINE_FONT",
+    "spell_id": 4656,
+    "spell": {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B"
+    }
+   }
+  ],
+  "spells": {
+   "all": [
+    {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B",
+     "casting_source": "CLERIC_DIVINE_FONT"
+    }
+   ],
+   "cantrips": [],
+   "normal": [
+    {
+     "id": 4656,
+     "name": "Heal",
+     "rank": 1,
+     "traditions": [
+      "divine",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1442,
+      1433,
+      1478
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "varies",
+     "area": null,
+     "targets": "1 willing living creature or 1 undead",
+     "duration": "",
+     "description": "You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore 1d8 Hit Points. If the target is [undead](link_trait_2425), you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.\n\n<abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell has a range of touch.\n\n<abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> ([concentrate](link_trait_1432)) The spell has a range of 30 feet. If you're healing a living creature, increase the Hit Points restored by 8.\n\n<abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> ([concentrate](link_trait_1432)) You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1554",
+       "book": "Player Core",
+       "page": "335"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 128853782283105,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d8"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':69B '1432':81B,108B '1d8':24B '2':77B '2425':34B '3':104B '30':88B,115B '8':103B 'action':54B 'amount':38B 'area':65B 'basic':48B 'burst':127B 'cast':58B 'channel':3B 'concentr':78B,105B 'creatur':21B,96B,124B 'damag':11B,41B 'deal':36B 'determin':61B 'dispers':110B 'eman':117B 'energi':5B,112B 'feet':89B 'foot':116B 'fortitud':49B 'get':46B 'heal':1A,7B,93B 'hit':25B,99B 'increas':97B 'link':32B,79B,106B 'live':9B,20B,95B,121B 'number':52B 'paramet':68B 'point':26B,100B 'rang':64B,74B,86B 're':92B 'restor':23B,101B 'save':50B 'spell':60B,71B,83B 'spend':56B 'target':16B,29B,63B,119B 'touch':76B 'trait':33B,80B,107B 'undead':13B,31B,123B 'vital':4B,40B,111B 'will':19B",
+     "casting_source": "CLERIC_DIVINE_FONT"
+    }
+   ],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 4657,
+    "name": "Healer's Blessing",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "ONE-ACTION",
+    "traits": [
+     1342,
+     1432,
+     1856,
+     2520
+    ],
+    "defense": null,
+    "cost": "",
+    "trigger": null,
+    "requirements": null,
+    "range": "30 feet",
+    "area": null,
+    "targets": "1 willing living creature",
+    "duration": "1 minute",
+    "description": "Your words bless a creature with an enhanced connection to vital energy. When the target regains Hit Points from a [healing](link_trait_1442) [vitality](link_trait_1478) spell, it regains 2 additional Hit Points.\n\nThe target regains additional Hit Points from _healer's blessing_ only the first time it regains HP from a given [healing](link_trait_1442) spell, so a spell that heals the creature repeatedly over a duration would restore additional Hit Points only once, when they are first healed.",
+    "meta_data": {
+     "focus": true,
+     "damage": [],
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=1808",
+      "book": "Player Core",
+      "page": "375"
+     },
+     "foundry": {
+      "rules": [],
+      "is_focus": true
+     }
+    },
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 7638455287717717,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(+1)",
+       "text": "The additional healing increases by 2 HP."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'1442':27B,62B '1478':31B '2':35B 'addit':36B,42B,77B 'bless':3A,6B,48B 'connect':12B 'creatur':8B,70B 'durat':74B 'energi':15B 'enhanc':11B 'first':51B,85B 'given':58B 'heal':24B,59B,68B,86B 'healer':1A,46B 'hit':20B,37B,43B,78B 'hp':55B 'link':25B,29B,60B 'point':21B,38B,44B,79B 'regain':19B,34B,41B,54B 'repeat':71B 'restor':76B 'spell':32B,63B,66B 'target':18B,40B 'time':52B 'trait':26B,30B,61B 'vital':14B,28B 'word':5B 'would':75B",
+    "casting_source": "CLERIC"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 20,
+     "value": 20
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 21,
+  "ac": 14,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus against attempts to Reposition, Shove, or Trip you.",
+        "source": "Rock Dwarf"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus against attempts to Reposition, Shove, or Trip you.",
+        "source": "Rock Dwarf"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+9",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_SCRIBING": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_SCIMITAR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "12",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": -1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLERIC"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "DWARF"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "ACOLYTE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ROCK DWARF"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "STUDENT OF THE CANON",
+      "ROCK RUNNER",
+      "HEALING FONT",
+      "CLOISTERED CLERIC DOCTRINE",
+      "DOMAIN INITIATE",
+      "DOMAINS"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "HEAL",
+      "HEALER'S BLESSING"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "DWARVEN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLERIC",
+      "HUMANOID",
+      "DWARF",
+      "HOLY (CREATURE)"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "CLERIC SPELLCASTING",
+      "DEITY",
+      "DIVINE FONT",
+      "DOCTRINE"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLAN DAGGER"
+     ]
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CLAN DAGGER"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "22"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "4"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "725"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20748"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20599",
+      "20498",
+      "34054",
+      "34053",
+      "20077",
+      "21087"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "4656",
+      "4657"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "83"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "19285",
+      "21195",
+      "21193",
+      "21194",
+      "21206"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "20771"
+     ]
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "6796"
+     ]
+    },
+    "TRAIT_CLASS_CLERIC_IDS": {
+     "name": "TRAIT_CLASS_CLERIC_IDS",
+     "type": "num",
+     "value": 1342
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_DWARF_IDS": {
+     "name": "TRAIT_ANCESTRY_DWARF_IDS",
+     "type": "num",
+     "value": 1467
+    },
+    "TRAIT_ANCESTRY_HOLY_CREATURE_IDS": {
+     "name": "TRAIT_ANCESTRY_HOLY_CREATURE_IDS",
+     "type": "num",
+     "value": 4213
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

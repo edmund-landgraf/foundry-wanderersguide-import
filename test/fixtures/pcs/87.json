@@ -1,0 +1,3043 @@
+{
+ "version": 4,
+ "character": {
+  "id": 87,
+  "name": "Seraphine Dawnward",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 4,
+    "name": "Dwarf",
+    "rarity": "COMMON",
+    "description": "> _Dwarves are a short, stocky people who are often stubborn, fierce, and devoted._\n\nDwarves have a well-earned reputation as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring. While trust from a dwarf is hard-won, once gained it is as strong as iron.\n\nIf you want to play a character who is as hard as nails, a stubborn and unrelenting adventurer, with a mix of rugged toughness and deep wisdom, you should play a dwarf.",
+    "trait_id": 1467,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-dwarf-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 20
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 83
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Gnomish\",\n  \"Goblin\",\n  \"Jotun\",\n  \"Orcish\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "802db98f-dfe6-4dac-b370-650edb781046",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "physical-feature",
+       "abilityBlockId": 20771
+      }
+     },
+     {
+      "id": "1cfee0a2-58bd-41d0-9b56-6b1ec041198a",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 518845481186385,
+    "deprecated": null,
+    "search_tsv": "'adventur':93B 'also':30B 'artisanship':38B 'care':58B 'charact':82B 'clannish':47B 'deep':101B 'deepli':36B 'devoted._':14B 'dwarf':1A,63B,107B 'dwarv':2B,15B 'earn':20B 'famili':53B 'fierc':12B 'friend':51B 'gain':69B 'hard':66B,86B 'hard-won':65B 'iron':75B 'mix':96B 'nail':88B 'often':10B 'peopl':7B,27B 'play':80B,105B 'reput':21B 'rug':98B 'seem':44B 'short':5B 'stern':26B 'stocki':6B 'stoic':24B 'stranger':41B 'strong':73B 'stubborn':11B,90B 'tough':99B 'trust':60B 'unbridl':33B 'unrel':92B 'untrust':45B 'valu':37B 'want':78B 'warm':56B 'well':19B 'well-earn':18B 'wisdom':102B 'won':67B 'zeal':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "book": "Player Core",
+      "page": "42"
+     }
+    }
+   },
+   "background": {
+    "id": 725,
+    "name": "Acolyte",
+    "rarity": "COMMON",
+    "description": "> _You spent your early days in a religious monastery or cloister. You may have traveled out into the world to spread the message of your religion or because you cast away the teachings of your faith, but deep down, you'll always carry within you the lessons you learned._\n\nChoose two attribute boosts. One must be to **Intelligence** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Religion skill and the Scribing Lore skill. You gain the [Student of the Canon](link_feat_20599) skill feat.",
+    "operations": [
+     {
+      "id": "3c76bbc6-9cd8-4dbb-a335-453e564921e0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "0d4f9895-6b03-48b2-bc59-6b12f411edf0",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "76283aca-e4a8-44e3-8ba7-6afc49de5dd0",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_INT",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "a6441cf6-fd1a-40c9-acfd-f601caa9243e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "35bb18eb-dde9-47a4-a1ca-56b72fc14305",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_WIS",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "3f50c19a-4f15-4932-810a-b3266a8284b0",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "d9ba4046-be08-42a1-aae9-1ac7a9f011f0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "cf7a32ea-ead9-4bc8-9f41-54db61b54299",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "fbfa208f-5a42-4955-8798-8556d1540fc0",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_RELIGION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0e1f8f6d-e193-4e6d-874a-290bdf6e78d0",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20599
+      }
+     },
+     {
+      "id": "96a35043-ac29-4c58-bfc7-ca9337481fb3",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_SCRIBING",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1175918453307956,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20599':90B 'acolyt':1A 'alway':43B 'attribut':53B,67B 'away':32B 'boost':54B,68B 'canon':87B 'carri':44B 'cast':31B 'choos':51B 'cloister':12B 'day':6B 'deep':39B 'earli':5B 'faith':37B 'feat':89B,92B 'free':66B 'gain':82B 'intellig':59B 'learned._':50B 'lesson':48B 'link':88B 'll':42B 'lore':79B 'may':14B 'messag':24B 'monasteri':10B 'must':56B 'one':55B,63B 're':70B 'religi':9B 'religion':27B,74B 'scribe':78B 'skill':75B,80B,91B 'spent':3B 'spread':22B 'student':84B 'teach':34B 'train':71B 'travel':16B 'two':52B 'wisdom':61B 'within':45B 'world':20B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=406",
+      "book": "Player Core",
+      "page": "84"
+     }
+    }
+   },
+   "class": {
+    "id": 109,
+    "name": "Champion",
+    "rarity": "COMMON",
+    "description": "> _You are an emissary of a deity, a devoted servant who has taken up a weighty mantle, and you devoutly pursue a cause that holds you apart from those around you. You have powerful defenses that you share freely with your allies and innocent bystanders, as well as divine power you use to end the threats your deity opposes._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou confront enemies in hand-to-hand combat while carefully positioning yourself to protect your allies.\n\n### **During Social Encounters…**\n\nYou are a voice of devoted authority, with strong intentions to embody the behaviors your deity encourages.\n\n### **While Exploring…**\n\nYou overcome barriers both physical and spiritual, providing inspiration to your allies through your actions and—when your fellow adventurers ask for it—providing guidance with a sure hand.\n\n### **In Downtime…**\n\nYou spend much of your time in solemn prayer and contemplation, rigorous training, and fulfilling the edicts of your cause, but that doesn't mean there isn't time to take up a craft or hobby.\n\n### **You Might…**\n\n*   Believe the righteousness of your cause will triumph, no matter how grim the odds.\n    \n*   Explain how the teachings of your deity apply to decisions and actions in everyday life.\n    \n*   Be a bit overprotective of your allies.\n    \n\n### **Others Probably…**\n\n*   See you as a symbol of your deity, and carry over their opinions of that deity to you.\n    \n*   Worry you secretly despise them for not living up to your impossible standard, or that you are unwilling to compromise when necessary.\n    \n*   Know that you've sworn divine oaths of service they can trust you to keep.",
+    "operations": [
+     {
+      "id": "7ed73bc5-6a92-497c-8fc9-2a6dc408f40b",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "55d5430c-069d-4dec-9fc9-0d83c827b2da",
+         "type": "CUSTOM",
+         "title": "Strength",
+         "description": "You select Strength as your key attribute.",
+         "operations": [
+          {
+           "id": "d766832b-53f3-4221-8636-d7276d6306a2",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_STR",
+            "value": {
+             "value": 1
+            }
+           }
+          },
+          {
+           "id": "70cfc7ca-98f5-40a4-af36-c365c1b61ab0",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_STR"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "acdad936-c1cd-4979-ab27-afbe33ba3f7e",
+         "type": "CUSTOM",
+         "title": "Dexterity",
+         "description": "You select Dexterity as your key attribute.",
+         "operations": [
+          {
+           "id": "3a98749e-c8f2-4e5d-924e-adcfca8efeec",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_DEX",
+            "value": {
+             "value": 1
+            }
+           }
+          },
+          {
+           "id": "551cad9c-9646-4065-a27c-22db15eb897f",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_DEX"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "9fcbb25d-a178-4f76-a019-e69e1e357c8e",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 10
+      }
+     },
+     {
+      "id": "4f1144ce-dfe6-48bf-bd37-8148d9f0a340",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ed27ae84-8e2d-42ef-9238-e55137347635",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "f930fa1d-c632-46bb-a345-f653bf4c55f5",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ec40f167-e0c8-42c1-b5a2-e3dcf23e7495",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "c641b9e6-26af-4ff5-8621-640eb4519e88",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_RELIGION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "b0b22237-3f22-4150-a27c-dc70eaf4815c",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "63888707-4f04-49f4-b34f-35c67297faa9",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "d757946e-2d0f-4a68-a99b-f8e215b169de",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "f1b63224-0afd-4ac3-8a03-d4abb2a97cb9",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0d204377-b5ae-418b-9294-0d1aabaefb6c",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "868bfb1e-da41-45b4-b2a5-6f375ede58af",
+      "type": "adjValue",
+      "data": {
+       "variable": "HEAVY_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0d7ba35b-0dfe-452d-803c-9189fcbb55bf",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "80b57f55-3061-463c-811e-cd4ff919c0bc",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_ATTACK",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "61733a2a-bdb9-4a21-9921-e547802c05ae",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     }
+    ],
+    "trait_id": 3628,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-champion-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 8659130222619909,
+    "skill_training_base": 2,
+    "deprecated": null,
+    "search_tsv": "'action':117B,197B 'adventur':122B 'alli':43B,80B,114B,207B 'apart':28B 'appli':193B 'around':31B 'ask':123B 'author':90B 'barrier':105B 'behavior':97B 'believ':172B 'bit':203B 'bystand':46B 'care':74B 'carri':219B 'caus':24B,153B,177B 'champion':1A 'combat':62B,72B 'compromis':247B 'confront':65B 'contempl':144B 'craft':167B 'decis':195B 'defens':36B 'deiti':8B,59B,99B,192B,217B,225B 'despis':231B 'devot':10B,89B 'devout':21B 'divin':50B,255B 'doesn':156B 'downtim':133B 'edict':150B 'embodi':95B 'emissari':5B 'encount':63B,83B 'encourag':100B 'end':55B 'enemi':66B 'everyday':199B 'explain':186B 'explor':102B 'fellow':121B 'freeli':40B 'fulfil':148B 'grim':183B 'guidanc':127B 'hand':69B,71B,131B 'hand-to-hand':68B 'hobbi':169B 'hold':26B 'imposs':239B 'innoc':45B 'inspir':111B 'intent':93B 'isn':160B 'keep':264B 'know':250B 'life':200B 'live':235B 'mantl':18B 'matter':181B 'mean':158B 'might':171B 'much':136B 'necessari':249B 'oath':256B 'odd':185B 'opinion':222B 'opposes._':60B 'other':208B 'overcom':104B 'overprotect':204B 'physic':107B 'posit':75B 'power':35B,51B 'prayer':142B 'probabl':209B 'protect':78B 'provid':110B,126B 'pursu':22B 'righteous':174B 'rigor':145B 'secret':230B 'see':210B 'servant':11B 'servic':258B 'share':39B 'social':82B 'solemn':141B 'spend':135B 'spiritu':109B 'standard':240B 'strong':92B 'sure':130B 'sworn':254B 'symbol':214B 'take':164B 'taken':14B 'teach':189B 'threat':57B 'time':139B,162B 'train':146B 'triumph':179B 'trust':261B 'unwil':245B 'use':53B 've':253B 'voic':87B 'weighti':17B 'well':48B 'worri':228B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=58",
+      "book": "Player Core 2",
+      "page": "86"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    256
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "background_3c76bbc6-9cd8-4dbb-a335-453e564921e0": "35bb18eb-dde9-47a4-a1ca-56b72fc14305",
+    "background_d9ba4046-be08-42a1-aae9-1ac7a9f011f0": "ATTRIBUTE_CHA",
+    "background_fbfa208f-5a42-4955-8798-8556d1540fc0": "SKILL_MEDICINE",
+    "class_7ed73bc5-6a92-497c-8fc9-2a6dc408f40b": "55d5430c-069d-4dec-9fc9-0d83c827b2da",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ATHLETICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_DIPLOMACY",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20735",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20090",
+    "class-feature-30965_d900cf62-993b-4f6b-a497-33345c8419f6": "ATTRIBUTE_STR",
+    "class-feature-30965_4a800419-f7d5-43a3-8f4a-b03a8e76eb37": "ATTRIBUTE_CON",
+    "class-feature-30965_ff531ab1-3d9a-43a0-b9c4-d7c29af9e830": "ATTRIBUTE_WIS",
+    "class-feature-30965_18fee4ba-a9a5-4f9c-85f4-fad3f73e0480": "ATTRIBUTE_CHA",
+    "class-feature-31208_eb3f615f-134f-474e-9ece-0da4b68d51af": "32995",
+    "class-feature-31104_72a5fc9c-d029-4cfc-896a-90e1666a4e5b": "31856",
+    "class-feature-31189_25b528f7-1e9d-4f07-8c79-e478cbe1f381": "SKILL_SOCIETY",
+    "class-feature-31189_f3298262-3d86-4eaa-9277-5594bfbaf517": "f5482fca-498e-4c67-a15b-4d89513719aa",
+    "class-feature-31189_56217d83-11da-488e-aab9-5a0dc2dca43f": "WEAPON_WARHAMMER",
+    "class-feature-31209_80942acd-c988-4189-af47-e264e74a8373": "e413ea6c-bf6f-4d51-8b29-860650d1cc5a"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20534,
+     "operations": null,
+     "name": "Shield Block",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": "While you have your shield raised, you would take physical damage (bludgeoning, piercing, or slashing) from an attack.",
+     "requirements": null,
+     "access": null,
+     "description": "You snap your shield in place to ward off a blow. Your shield prevents you from taking an amount of damage up to the shield's Hardness. You and the shield each take any remaining damage, possibly breaking or destroying the shield.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4880963151232844,
+     "availability": null,
+     "search_tsv": "'amount':21B 'block':2A 'blow':13B 'break':40B 'damag':23B,38B 'destroy':42B 'hard':29B 'place':8B 'possibl':39B 'prevent':16B 'remain':37B 'shield':1A,6B,15B,27B,33B,44B 'snap':4B 'take':19B,35B 'ward':10B"
+    },
+    {
+     "id": 20599,
+     "operations": null,
+     "name": "Student of the Canon",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Religion"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You've researched many faiths enough to recognize notions about them that are unlikely to be true. If you roll a critical failure at a Religion check to [Decipher Writing](link_action_19622) of a religious nature or to Recall Knowledge about the tenets of faiths, you get a failure instead. When attempting to [Recall Knowledge](link_action_19753) about the tenets of your own faith, if you roll a failure, you get a success instead, and if you roll a success, you get a critical success instead.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5219",
+       "book": "Player Core",
+       "page": "263"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "Note",
+         "text": "When you roll a critical failure at a Religion check to Decipher Writing of a religious nature or to Recall Knowledge about the tenets of faiths, you get a failure instead.",
+         "title": "{item|name}",
+         "selector": "religion",
+         "predicate": [
+          {
+           "or": [
+            "action:recall-knowledge",
+            "action:decipher-writing"
+           ]
+          }
+         ]
+        },
+        {
+         "key": "Note",
+         "text": "When attempting to Recall Knowledge about the tenets of your own faith, if you roll a failure, you get a success instead, and if you roll a success, you get a critical success instead.",
+         "title": "{item|name}",
+         "selector": "religion",
+         "predicate": [
+          {
+           "or": [
+            "action:recall-knowledge",
+            "your-faith"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5321027593544325,
+     "availability": null,
+     "search_tsv": "'19622':37B '19753':63B 'action':36B,62B 'attempt':57B 'canon':4A 'check':31B 'critic':26B,90B 'deciph':33B 'enough':10B 'failur':27B,54B,75B 'faith':9B,50B,70B 'get':52B,77B,88B 'instead':55B,80B,92B 'knowledg':45B,60B 'link':35B,61B 'mani':8B 'natur':41B 'notion':13B 'recal':44B,59B 'recogn':12B 'religi':40B 'religion':30B 'research':7B 'roll':24B,73B,84B 'student':1A 'success':79B,86B,91B 'tenet':48B,66B 'true':21B 'unlik':18B 've':6B 'write':34B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 31856,
+     "operations": [],
+     "name": "Desperate Prayer",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per day",
+     "cost": "",
+     "trigger": "You begin your turn and have no Focus Points",
+     "requirements": "",
+     "access": "",
+     "description": "You call out to your deity in a plea for their aid. You gain 1 Focus Point, which you can spend only to cast a [devotion spell](link_class-feature_31209). If you don’t spend this Focus Point by the end of this turn, it is lost.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5884",
+       "book": "Player Core 2",
+       "page": "93"
+      }
+     },
+     "traits": [
+      3628
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5917231106511142,
+     "availability": null,
+     "search_tsv": "'1':17B '31209':34B 'aid':14B 'call':4B 'cast':26B 'class':32B 'class-featur':31B 'deiti':8B 'desper':1A 'devot':28B 'end':45B 'featur':33B 'focus':18B,41B 'gain':16B 'link':30B 'lost':51B 'plea':11B 'point':19B,42B 'prayer':2A 'spell':29B 'spend':23B,39B 'turn':48B"
+    },
+    {
+     "id": 31196,
+     "operations": [],
+     "name": "Glimpse of Redemption",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "An enemy damages your ally, and both are in your champion’s aura",
+     "requirements": "",
+     "access": "",
+     "description": "Your enemy hesitates under the weight of sin as visions of redemption play in their mind’s eye. The enemy must choose to repent or refuse, with the following effects. If the enemy is [mindless](link_trait_2411) or otherwise unable to repent, use the refuse result.\n\n*   **Repent** The ally is unharmed by the triggering damage.\n    \n*   **Refuse** The ally gains resistance to all damage against the triggering damage equal to 2 + your level. After the damaging effect is applied, the enemy becomes enfeebled 2 until the end of its next turn.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=2810",
+       "book": "Player Core 2",
+       "page": "93"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      3628,
+      1475
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 2760662220519585,
+     "availability": null,
+     "search_tsv": "'2':74B,87B '2411':41B 'alli':53B,62B 'appli':82B 'becom':85B 'choos':25B 'damag':59B,67B,71B,79B 'effect':33B,80B 'end':90B 'enemi':5B,23B,36B,84B 'enfeebl':86B 'equal':72B 'eye':21B 'follow':32B 'gain':63B 'glimps':1A 'hesit':6B 'level':76B 'link':39B 'mind':19B 'mindless':38B 'must':24B 'next':93B 'otherwis':43B 'play':16B 'redempt':3A,15B 'refus':29B,49B,60B 'repent':27B,46B,51B 'resist':64B 'result':50B 'sin':11B 'trait':40B 'trigger':58B,70B 'turn':94B 'unabl':44B 'unharm':55B 'use':47B 'vision':13B 'weight':9B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20090,
+     "operations": [],
+     "name": "Dwarven Doughtiness",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You are naturally calm and collected in the face of imminent danger. At the end of your turn, reduce your frightened condition by 2 instead of 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4387",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6221576561793150,
+     "availability": null,
+     "search_tsv": "'1':29B '2':26B 'calm':6B 'collect':8B 'condit':24B 'danger':14B 'doughti':2A 'dwarven':1A 'end':17B 'face':11B 'frighten':23B 'immin':13B 'instead':27B 'natur':5B 'reduc':21B 'turn':20B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 32995,
+     "operations": [
+      {
+       "id": "55704836-7c44-41ef-8451-378b862c0fa2",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "3eac150a-d1cc-4339-ae0d-d2830814e7fe",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "cause"
+         },
+         {
+          "id": "0b028519-5cb4-459c-9b4b-33d6fa77347b",
+          "name": "FEAT_NAMES",
+          "data": {
+           "name": "FEAT_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "champion's reaction"
+         }
+        ],
+        "trueOperations": [],
+        "falseOperations": [
+         {
+          "id": "221c75dd-f576-4a80-a744-7894053c7107",
+          "type": "giveAbilityBlock",
+          "data": {
+           "type": "feat",
+           "abilityBlockId": 31196
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "08a45154-c0f1-4f27-95ae-5de55bbd1647",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "3cd693f5-6aae-4df0-9e2c-5e9855df8ef1",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "relentless reaction"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "f87cacb2-d825-41cd-8250-92140f0636d4",
+          "type": "injectText",
+          "data": {
+           "type": "feat",
+           "id": 31196,
+           "text": "**Relentless Reaction** If the enemy refuses, it takes persistent spirit damage equal to your Charisma modifier."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "01e11cd0-b86f-4964-8b2e-5fb3f0d87217",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "d7898045-d4d2-4376-a7a8-5ae007062ca0",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "exalted reaction"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "5bf1f416-e9c1-416b-bee2-3c63f6091fe3",
+          "type": "injectText",
+          "data": {
+           "type": "feat",
+           "id": 31196,
+           "text": "**Exalted Reaction** If the enemy refuses, you can choose to grant the resistance to yourself and all allies in your champion’s aura, including the triggering ally. If you do, the resistance is reduced by 2 for all."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Redemption Cause",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Yearning for all to live in harmony, you make every attempt to redeem those others might slay or dismiss.\n\n**Edicts** try to redeem those who commit wicked deeds, show compassion to others regardless of their authority or station\n\n**Anathema** kill a sapient enemy without first offering a chance at redemption\n\n* * *\n\n**Champion's Reaction** [Glimpse of Redemption](link_feat_31196)\n\n**Relentless Reaction (9th Level)** If the enemy refuses, it takes persistent spirit damage equal to your Charisma modifier.\n\n**Exalted Reaction (11th Level)** If the enemy refuses, you can choose to grant the resistance to yourself and all allies in your champion’s aura, including the triggering ally. If you do, the resistance is reduced by 2 for all.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": false
+     },
+     "traits": [
+      3856
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4997548541472581,
+     "availability": null,
+     "search_tsv": "'11th':82B '2':117B '31196':61B '9th':64B 'alli':99B,108B 'anathema':41B 'attempt':13B 'aura':104B 'author':38B 'caus':2A 'champion':53B,102B 'chanc':50B 'charisma':78B 'choos':90B 'commit':28B 'compass':32B 'damag':74B 'deed':30B 'dismiss':21B 'edict':22B 'enemi':45B,68B,86B 'equal':75B 'everi':12B 'exalt':80B 'feat':60B 'first':47B 'glimps':56B 'grant':92B 'harmoni':9B 'includ':105B 'kill':42B 'level':65B,83B 'link':59B 'live':7B 'make':11B 'might':18B 'modifi':79B 'offer':48B 'other':17B,34B 'persist':72B 'reaction':55B,63B,81B 'redeem':15B,25B 'redempt':1A,52B,58B 'reduc':115B 'refus':69B,87B 'regardless':35B 'relentless':62B 'resist':94B,113B 'sapient':44B 'show':31B 'slay':19B 'spirit':73B 'station':40B 'take':71B 'tri':23B 'trigger':107B 'wick':29B 'without':46B 'yearn':3B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 31208,
+     "operations": [
+      {
+       "id": "eb3f615f-134f-474e-9ece-0da4b68d51af",
+       "type": "select",
+       "data": {
+        "title": "Select a Cause",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "a94d84ea-7432-44da-8427-18967b955b51",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Champion Cause"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Cause",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You devote yourself to a specific cause in your deity’s name. Some causes are limited to certain sanctifications. Your cause adds to your edicts and anathema and grants you a special protective reaction called your champion’s reaction.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=58",
+       "book": "Player Core 2",
+       "page": "86"
+      }
+     },
+     "traits": [
+      3628
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4336642756410609,
+     "availability": null,
+     "search_tsv": "'add':23B 'anathema':28B 'call':36B 'caus':1A,8B,15B,22B 'certain':19B 'champion':38B 'deiti':11B 'devot':3B 'edict':26B 'grant':30B 'limit':17B 'name':13B 'protect':34B 'reaction':35B,40B 'sanctif':20B 'special':33B 'specif':7B"
+    },
+    {
+     "id": 43869,
+     "operations": [],
+     "name": "Champion's Aura",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You’re surrounded by an aura in a 15-foot emanation. It has the [aura](link_trait_1492) and [divine](link_trait_1475) traits. Any follower of your deity within the [aura](link_trait_1492) immediately knows you’re a champion of your deity. This [aura](link_trait_1492) is used as the range for your champion’s reaction and for various other effects. You can suppress or resume the [aura](link_trait_1492) as a single action, which has the [concentrate](link_trait_1432) trait, and it ends if you fall unconscious.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3628,
+      1492,
+      1475
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 7475931570963482,
+     "availability": null,
+     "search_tsv": "'1432':88B '1475':26B '1492':21B,38B,52B,77B '15':12B 'action':81B 'aura':3A,9B,18B,35B,49B,74B 'champion':1A,44B,60B 'concentr':85B 'deiti':32B,47B 'divin':23B 'effect':67B 'eman':14B 'end':92B 'fall':95B 'follow':29B 'foot':13B 'immedi':39B 'know':40B 'link':19B,24B,36B,50B,75B,86B 'rang':57B 're':5B,42B 'reaction':62B 'resum':72B 'singl':80B 'suppress':70B 'surround':6B 'trait':20B,25B,27B,37B,51B,76B,87B,89B 'unconsci':96B 'use':54B 'various':65B 'within':33B"
+    },
+    {
+     "id": 31189,
+     "operations": [
+      {
+       "id": "25b528f7-1e9d-4f07-8c79-e478cbe1f381",
+       "type": "select",
+       "data": {
+        "title": "Select a Divine Skill",
+        "modeType": "FILTERED",
+        "optionType": "ADJ_VALUE",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "9a470f00-f2dd-490c-8bbb-5f19246b0f0c",
+         "type": "ADJ_VALUE",
+         "group": "SKILL",
+         "value": {
+          "value": "T"
+         }
+        }
+       }
+      },
+      {
+       "id": "f3298262-3d86-4eaa-9277-5594bfbaf517",
+       "type": "select",
+       "data": {
+        "title": "Select a Sanctification",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "f5482fca-498e-4c67-a15b-4d89513719aa",
+          "type": "CUSTOM",
+          "title": "Holy",
+          "description": "Your deity allows, or requires, a [holy](link_trait_1630) sanctification. You gain the [holy](link_trait_1630) trait and add that trait to any [Strikes](link_action_19856) you make. You gain the edict, “Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them” and the anathema “Commit murder.” Even if your game includes behavior outside the Pathfinder baseline (_Player Core_ 397), the acts listed there are anathema to you.",
+          "operations": [
+           {
+            "id": "6f7e2c17-2d1f-4764-9bc6-4e0b1568ac0b",
+            "type": "giveTrait",
+            "data": {
+             "traitId": 4213
+            }
+           }
+          ]
+         },
+         {
+          "id": "d7d12f1b-6f19-4461-9fa5-abc8b5aba0ed",
+          "type": "CUSTOM",
+          "title": "Unholy",
+          "description": "Your deity allows, or requires, an [unholy](link_trait_1846) sanctification. You gain the [unholy](link_trait_1846) trait and add that trait to any [Strikes](link_action_19856) you make. You gain the edict, “Do not put another’s needs before your own or those of your deity” and the anathema “Commit an entirely altruistic act, such as giving something away in charity” and “Put anyone’s needs before those of your deity.” None of these prevents you from performing acts others might consider helpful, but these acts must be done with the expectation that they ultimately further your own goals or those of your deity. [Unholy](link_trait_1846) sanctification and causes are uncommon options.",
+          "operations": [
+           {
+            "id": "4c503477-6cf8-4b92-a7bc-bd07615ede47",
+            "type": "giveTrait",
+            "data": {
+             "traitId": 4214
+            }
+           }
+          ]
+         },
+         {
+          "id": "081bd3fe-6c20-4eee-814c-2d2f5dec0fbb",
+          "type": "CUSTOM",
+          "title": "Neither",
+          "description": "Your deity allows, or requires, no sanctification.",
+          "operations": []
+         }
+        ]
+       }
+      },
+      {
+       "id": "56217d83-11da-488e-aab9-5a0dc2dca43f",
+       "type": "select",
+       "data": {
+        "title": "Select a Deific Weapon",
+        "modeType": "FILTERED",
+        "optionType": "ADJ_VALUE",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "6a673438-2c3c-49f5-8279-76aaf869d942",
+         "type": "ADJ_VALUE",
+         "group": "WEAPON",
+         "value": {
+          "value": "T"
+         }
+        }
+       }
+      }
+     ],
+     "name": "Deity",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "As a champion, you are a warrior in the name of a deity you revere above all others. The most common deities in Pathfinder appear on pages 35–39 of _Player Core_, along with their edicts, areas of concern, and the benefits you get for being a devotee of that deity. Choose one deity.\n\n### Skill\n\nYou become trained in the divine skill listed for your deity. As normal, if you’re already trained in that skill, you become trained in a different skill of your choice.\n\n#### Anathema\n\nChampions care deeply about the edicts and anathema they take from their deity, sanctification, and cause. As with any implementation of edicts and anathema in the rules, these are a tool for roleplaying between you, the GM, and the other players at the table—you’re still playing a nuanced character, not strictly following a script.\n\nActs fundamentally opposed to your deity’s ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity’s good graces.\n\nSimilarly, using items, spells, or actions that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, assisting with a ritual that raises undead would be anathema to Pharasma, the goddess of death. Many actions that are anathema don’t appear in any deity’s formal list. For borderline cases, you and your GM determine which acts are anathema.\n\nIf you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your holy or unholy trait, your focus pool, and your blessing of the devoted. These abilities can be regained only if you repent by conducting an [atone](link_spell_4405) ritual. If your deity doesn’t require the specific sanctification you had, your GM might let you retrain your sanctification and cause while still following the same deity.\n\n### Sanctification\n\nDepending on your deity, their sanctification can make you holy or unholy. This commits you to one side of a struggle over souls. Whether you become [holy](link_trait_1630), [unholy](link_trait_1846), or neither will limit your choice of causes, devotion spells, and feats.\n\nIf you “can be” [holy](link_trait_1630) or [unholy](link_trait_1846) according to your deity’s sanctification entry, you make that choice, and if you “must be” [holy](link_trait_1630) or [unholy](link_trait_1846), you gain the trait automatically. If the deity lists “none,” you can choose only options that don’t require the [holy](link_trait_1630) or [unholy](link_trait_1846) trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you [atone](link_spell_4405).\n\n[Unholy](link_trait_1846) sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. [Unholy](link_trait_1846) sanctification and causes are uncommon options.\n\n### Deific Weapon\n\nYou zealously bear your deity’s favored weapon. If it’s an unarmed attack with a d4 damage die or a simple weapon, increase the damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). If the weapon is uncommon, you gain access to it, and if it’s an advanced weapon, you treat it as a martial weapon for the purposes of proficiency.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=58",
+       "book": "Player Core 2",
+       "page": "86"
+      }
+     },
+     "traits": [
+      3628
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5399872698709890,
+     "availability": null,
+     "search_tsv": "'1630':377B,401B,426B,455B '1846':381B,406B,431B,460B,490B,527B '35':29B '39':30B '4405':318B,486B 'abil':265B,304B 'access':585B 'accord':407B 'act':145B,163B,247B,254B 'action':186B,225B 'advanc':593B 'adventur':513B 'along':34B 'alreadi':73B 'anathema':88B,96B,112B,154B,169B,189B,217B,228B,249B,257B 'appear':26B,231B 'appropri':512B 'area':38B 'assist':208B 'aton':315B,483B 'attack':549B 'automat':436B 'bear':538B 'becom':58B,79B,373B 'benefit':43B 'bless':299B 'borderlin':239B 'campaign':515B 'care':90B 'case':240B 'cast':160B 'caus':104B,340B,389B,530B 'champion':4B,89B,494B 'charact':139B,508B 'choic':87B,387B,417B 'choos':53B,444B 'class':275B 'collect':519B 'come':267B 'commit':162B,361B 'common':22B 'concern':40B 'conduct':313B 'connect':202B,270B 'core':33B 'could':198B 'd10':574B,575B 'd12':577B 'd4':552B,566B 'd6':568B,569B 'd8':571B,572B 'damag':553B,561B 'death':223B 'decid':520B 'deepli':91B 'deific':534B 'deiti':1A,14B,23B,52B,55B,67B,101B,150B,172B,177B,205B,234B,260B,273B,322B,346B,351B,410B,439B,540B 'depend':348B 'determin':245B,281B 'devot':302B,390B 'devote':49B 'die':554B,562B 'differ':83B 'disrupt':498B 'divin':62B 'doesn':323B 'edict':37B,94B,110B 'embrac':522B 'enough':253B 'entri':413B 'exampl':207B 'extrem':497B 'faith':157B,197B 'favor':542B 'feat':393B 'featur':276B 'focus':295B 'follow':142B,343B 'formal':236B 'fundament':146B 'gain':433B,469B,584B 'game':502B 'get':45B 'gm':125B,244B,284B,332B 'goal':194B 'goddess':221B 'good':179B 'grace':180B 'group':518B 'holi':290B,357B,374B,398B,423B,452B,465B 'ideal':152B 'implement':108B 'includ':288B 'increas':559B 'interfer':199B 'item':166B,183B 'learn':158B 'let':334B 'like':287B 'limit':385B 'link':316B,375B,379B,399B,404B,424B,429B,453B,458B,484B,488B,525B 'list':64B,237B,440B 'lose':262B,279B,477B 'magic':264B 'make':355B,415B 'mani':224B 'martial':600B 'might':333B 'must':421B 'name':11B 'neither':383B 'none':441B 'normal':69B 'nuanc':138B 'one':54B,364B,564B 'oppos':147B,471B 'option':446B,509B,533B 'other':19B 'page':28B 'pathfind':25B 'perform':252B 'pharasma':219B 'play':136B 'player':32B,129B,507B 'pool':296B 'previous':479B 'profici':606B 'purpos':604B 'rais':213B 're':72B,134B 'regain':307B 'remov':173B 'repent':311B 'requir':325B,450B 'retrain':336B 'rever':16B 'ritual':211B,319B 'roleplay':121B 'rule':115B 'sanctif':102B,328B,338B,347B,353B,412B,491B,528B 'script':144B 'side':365B 'similar':181B 'simpl':557B 'skill':56B,63B,77B,84B 'soul':370B 'specif':327B 'spell':161B,184B,317B,391B,485B 'step':565B 'still':135B,342B 'strict':141B 'struggl':368B 'tabl':132B 'take':98B 'tenet':192B 'tool':119B 'train':59B,74B,80B 'trait':293B,376B,380B,400B,405B,425B,430B,435B,454B,459B,461B,472B,480B,489B,526B 'treat':596B 'typic':501B 'unarm':548B 'uncommon':532B,582B 'undead':214B 'unholi':292B,359B,378B,403B,428B,457B,467B,487B,524B 'use':165B,182B 'warrior':8B 'way':475B 'weapon':535B,543B,558B,580B,594B,601B 'whether':371B 'would':215B 'zealous':537B"
+    },
+    {
+     "id": 31209,
+     "operations": [
+      {
+       "id": "b5c85c3b-9902-46a3-b206-2a7b7eb87186",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "CHAMPION:::-:::DIVINE:::ATTRIBUTE_CHA"
+       }
+      },
+      {
+       "id": "80942acd-c988-4189-af47-e264e74a8373",
+       "type": "select",
+       "data": {
+        "title": "Select a Devotion Spell",
+        "modeType": "PREDEFINED",
+        "optionType": "SPELL",
+        "optionsPredefined": [
+         {
+          "id": "7a0d915b-e884-4207-b0fc-34901fff207e",
+          "type": "SPELL",
+          "operation": {
+           "id": "977eba17-b6a6-47a7-b1b1-5eda3766e0fc",
+           "type": "giveSpell",
+           "data": {
+            "spellId": 6381,
+            "type": "FOCUS",
+            "castingSource": "CHAMPION"
+           }
+          }
+         },
+         {
+          "id": "e413ea6c-bf6f-4d51-8b29-860650d1cc5a",
+          "type": "SPELL",
+          "operation": {
+           "id": "6a460a13-6180-4cf5-a49b-e2d0e25032fc",
+           "type": "giveSpell",
+           "data": {
+            "spellId": 6379,
+            "type": "NORMAL"
+           }
+          }
+         },
+         {
+          "id": "f24ce9e8-acae-44a5-b10e-e88911dee637",
+          "type": "SPELL",
+          "operation": {
+           "id": "1543470e-9a84-4d3c-9f8f-8064f66235b6",
+           "type": "giveSpell",
+           "data": {
+            "spellId": 6380,
+            "type": "NORMAL"
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "fda85cb0-eb8f-4944-a2eb-69708a36e6fa",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      }
+     ],
+     "name": "Devotion Spells",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your deity’s power grants you special divine spells called devotion spells, which are a type of focus spell. Choose either [shields of the spirit](link_spell_6381) or a spell based on your deity’s divine font ([lay on hands](link_spell_6379) if your deity allows [heal](link_spell_4656), [touch of the void](link_spell_6380) if your deity allows [harm](link_spell_4653)).\n\nIt costs 1 Focus Point to cast a focus spell. When you gain your first devotion spell, you also gain a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you regain 1 Focus Point by spending 10 minutes using the [Refocus](link_action_19754) activity to pray to your deity or do service toward their causes.\n\nYour devotion spells are [divine](link_trait_1475) spells. Your spellcasting attribute is Charisma.\n\nFocus spells are automatically heightened to half your level rounded up. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but can never be more than 3 points.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=58",
+       "book": "Player Core 2",
+       "page": "86"
+      }
+     },
+     "traits": [
+      3628
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 3463497906508001,
+     "availability": null,
+     "search_tsv": "'1':72B,94B,109B '10':114B '1475':141B '19754':121B '3':191B '4653':69B '4656':54B '6379':46B '6380':61B '6381':30B 'action':120B 'activ':122B 'allow':50B,65B 'also':88B 'attribut':145B 'automat':151B 'base':34B 'call':12B 'cast':76B 'caus':133B 'certain':159B 'charisma':147B 'choos':22B 'cost':71B 'daili':104B 'deiti':4B,37B,49B,64B,127B 'devot':1A,13B,85B,135B 'divin':10B,39B,138B 'either':23B 'equal':176B 'feat':160B 'first':84B 'focus':20B,73B,78B,91B,95B,100B,110B,148B,164B,168B,171B,181B 'font':40B 'gain':82B,89B 'give':161B 'grant':7B 'half':154B 'hand':43B 'harm':66B 'heal':51B 'heighten':152B 'hold':174B 'lay':41B 'level':156B 'link':28B,44B,52B,59B,67B,119B,139B 'maximum':167B 'minut':115B 'never':187B 'number':179B 'point':74B,96B,111B,169B,192B 'pool':92B,101B,172B 'power':6B 'pray':124B 'prepar':105B 'refil':98B 'refocus':118B 'regain':108B 'round':157B 'servic':130B 'shield':24B 'special':9B 'spell':2A,11B,14B,21B,29B,33B,45B,53B,60B,68B,79B,86B,136B,142B,149B,165B,182B 'spellcast':144B 'spend':113B 'spirit':27B 'touch':55B 'toward':131B 'trait':140B 'type':18B 'use':116B 'void':58B"
+    },
+    {
+     "id": 31188,
+     "operations": [
+      {
+       "id": "09ec8414-a231-4b03-8561-2eb165495795",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20534
+       }
+      }
+     ],
+     "name": "Shield Block",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain the [Shield Block](link_feat_20534) general feat, a reaction that lets you reduce damage with your shield.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=58",
+       "book": "Player Core 2",
+       "page": "86"
+      }
+     },
+     "traits": [
+      3628
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8816728108519866,
+     "availability": null,
+     "search_tsv": "'20534':10B 'block':2A,7B 'damag':19B 'feat':9B,12B 'gain':4B 'general':11B 'let':16B 'link':8B 'reaction':14B 'reduc':18B 'shield':1A,6B,22B"
+    }
+   ],
+   "physicalFeatures": [
+    {
+     "id": 20771,
+     "operations": [
+      {
+       "id": "4a54cb82-df74-402f-bf79-7a361f0b9aaa",
+       "type": "giveItem",
+       "data": {
+        "itemId": 6796
+       }
+      }
+     ],
+     "name": "Clan Dagger",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You get one [clan dagger](link_item_6796) for free, as it was given to you at birth. Selling this clan dagger is a terrible taboo and earns you the disdain of other dwarves.",
+     "special": "",
+     "type": "physical-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=368",
+       "book": "Player Core",
+       "page": "277"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5509761219133077,
+     "availability": null,
+     "search_tsv": "'6796':10B 'birth':20B 'clan':1A,6B,23B 'dagger':2A,7B,24B 'disdain':33B 'dwarv':36B 'earn':30B 'free':12B 'get':4B 'given':16B 'item':9B 'link':8B 'one':5B 'sell':21B 'taboo':28B 'terribl':27B"
+    }
+   ],
+   "heritages": [
+    {
+     "id": 20735,
+     "operations": [
+      {
+       "id": "2f1710dd-1e55-4072-9791-234e78c7fbdc",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, {{level/2}}"
+       }
+      },
+      {
+       "id": "4fba7c1b-d407-4780-a532-1e016a95f9c0",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, 1"
+       }
+      }
+     ],
+     "name": "Forge Dwarf",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You have a remarkable adaptation to hot environments. This grants you fire resistance equal to half your level (minimum 1), and you treat environmental heat effects as if they were one step less extreme (incredible heat becomes extreme, extreme heat becomes severe, and so on).",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=236",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "Resistance",
+         "type": "fire",
+         "value": "max(1,floor(@actor.level/2))"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6102704002216412,
+     "availability": null,
+     "search_tsv": "'1':22B 'adapt':7B 'becom':39B,43B 'dwarf':2A 'effect':28B 'environ':10B 'environment':26B 'equal':16B 'extrem':36B,40B,41B 'fire':14B 'forg':1A 'grant':12B 'half':18B 'heat':27B,38B,42B 'hot':9B 'incred':37B 'less':35B 'level':20B 'minimum':21B 'one':33B 'remark':6B 'resist':15B 'sever':44B 'step':34B 'treat':25B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1467,
+    "name": "Dwarf",
+    "description": "This indicates content from the dwarf ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=584",
+      "book": "Player Core",
+      "page": "455"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 7327654871424708,
+    "search_tsv": "'ancestri':8B 'content':4B 'dwarf':1A,7B 'indic':3B"
+   },
+   {
+    "id": 4213,
+    "name": "Holy (creature)",
+    "description": "Creatures with this trait are strongly devoted to holy causes and often have weakness to [unholy](link_trait_1846). If a creature with weakness to holy uses a holy item or effect, it takes damage from its weakness.",
+    "meta_data": {
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "companion_type_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 519991618549708,
+    "search_tsv": "'1846':21B 'caus':12B 'creatur':2A,3B,24B 'damag':37B 'devot':9B 'effect':34B 'holi':1A,11B,28B,31B 'item':32B 'link':19B 'often':14B 'strong':8B 'take':36B 'trait':6B,20B 'unholi':18B 'use':29B 'weak':16B,26B,40B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "DWARVEN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [
+    {
+     "spell_id": 6379,
+     "source": "CHAMPION"
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "CHAMPION",
+     "type": "-",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_CHA"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "CHAMPION",
+     "type": "-",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_CHA"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       4,
+       -1,
+       -6
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 14,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 6379,
+    "name": "Lay on Hands",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "ONE-ACTION",
+    "traits": [
+     3628,
+     1442,
+     1433,
+     1478
+    ],
+    "defense": "",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing living creature or 1 undead creature",
+    "duration": "",
+    "description": "Your hands become infused with powerful vitality, capable of healing a living creature or damaging an undead creature with a touch.\n\n*   **Willing Living Creature** The target regains 6 Hit Points. If the target is someone other than yourself, it also gains a +2 status bonus to AC for 1 round.\n    \n*   **Undead Creature** The target takes 1d6 vitality damage with a basic Fortitude save; on a failure, the target also takes a –2 status penalty to AC for 1 round.",
+    "meta_data": {
+     "focus": true,
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=2047",
+      "book": "Player Core 2",
+      "page": "255"
+     }
+    },
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 2069433170751294,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(+1)",
+       "text": "The amount of healing increases by 6, and the damage to an undead target increases by 1d6."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'+2':46B '1':52B,81B '1d6':59B '2':75B '6':31B 'ac':50B,79B 'also':43B,72B 'basic':64B 'becom':6B 'bonus':48B 'capabl':11B 'creatur':16B,21B,27B,55B 'damag':18B,61B 'failur':69B 'fortitud':65B 'gain':44B 'hand':3A,5B 'heal':13B 'hit':32B 'infus':7B 'lay':1A 'live':15B,26B 'penalti':77B 'point':33B 'power':9B 'regain':30B 'round':53B,82B 'save':66B 'someon':38B 'status':47B,76B 'take':58B,73B 'target':29B,36B,57B,71B 'touch':24B 'undead':20B,54B 'vital':10B,60B 'will':25B",
+    "casting_source": "CHAMPION"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 20,
+     "value": 20
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 22,
+  "ac": 13,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [
+    "Fire  1",
+    "Fire  1"
+   ],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+8",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_SCRIBING": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_WARHAMMER": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "14",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "CHAMPION"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "DWARF"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "ACOLYTE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "FORGE DWARF"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "STUDENT OF THE CANON",
+      "DWARVEN DOUGHTINESS",
+      "REDEMPTION CAUSE",
+      "DESPERATE PRAYER",
+      "SHIELD BLOCK",
+      "GLIMPSE OF REDEMPTION"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "LAY ON HANDS"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "DWARVEN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "CHAMPION",
+      "HUMANOID",
+      "DWARF",
+      "HOLY (CREATURE)"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "CAUSE",
+      "CHAMPION FEAT",
+      "CHAMPION'S AURA",
+      "DEITY",
+      "DEVOTION SPELLS",
+      "SHIELD BLOCK"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLAN DAGGER"
+     ]
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CLAN DAGGER"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "109"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "4"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "725"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20735"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20599",
+      "20090",
+      "32995",
+      "31856",
+      "20534",
+      "31196"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "6379"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "83"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "30965",
+      "31208",
+      "31104",
+      "43869",
+      "31189",
+      "31209",
+      "31188"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "20771"
+     ]
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "6796"
+     ]
+    },
+    "TRAIT_CLASS_CHAMPION_IDS": {
+     "name": "TRAIT_CLASS_CHAMPION_IDS",
+     "type": "num",
+     "value": 3628
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_DWARF_IDS": {
+     "name": "TRAIT_ANCESTRY_DWARF_IDS",
+     "type": "num",
+     "value": 1467
+    },
+    "TRAIT_ANCESTRY_HOLY_CREATURE_IDS": {
+     "name": "TRAIT_ANCESTRY_HOLY_CREATURE_IDS",
+     "type": "num",
+     "value": 4213
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

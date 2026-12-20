@@ -1,0 +1,3624 @@
+{
+ "version": 4,
+ "character": {
+  "id": 99,
+  "name": "Ashka Cinderfall",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 4,
+    "name": "Dwarf",
+    "rarity": "COMMON",
+    "description": "> _Dwarves are a short, stocky people who are often stubborn, fierce, and devoted._\n\nDwarves have a well-earned reputation as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring. While trust from a dwarf is hard-won, once gained it is as strong as iron.\n\nIf you want to play a character who is as hard as nails, a stubborn and unrelenting adventurer, with a mix of rugged toughness and deep wisdom, you should play a dwarf.",
+    "trait_id": 1467,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-dwarf-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 20
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 83
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Gnomish\",\n  \"Goblin\",\n  \"Jotun\",\n  \"Orcish\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "802db98f-dfe6-4dac-b370-650edb781046",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "physical-feature",
+       "abilityBlockId": 20771
+      }
+     },
+     {
+      "id": "1cfee0a2-58bd-41d0-9b56-6b1ec041198a",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 518845481186385,
+    "deprecated": null,
+    "search_tsv": "'adventur':93B 'also':30B 'artisanship':38B 'care':58B 'charact':82B 'clannish':47B 'deep':101B 'deepli':36B 'devoted._':14B 'dwarf':1A,63B,107B 'dwarv':2B,15B 'earn':20B 'famili':53B 'fierc':12B 'friend':51B 'gain':69B 'hard':66B,86B 'hard-won':65B 'iron':75B 'mix':96B 'nail':88B 'often':10B 'peopl':7B,27B 'play':80B,105B 'reput':21B 'rug':98B 'seem':44B 'short':5B 'stern':26B 'stocki':6B 'stoic':24B 'stranger':41B 'strong':73B 'stubborn':11B,90B 'tough':99B 'trust':60B 'unbridl':33B 'unrel':92B 'untrust':45B 'valu':37B 'want':78B 'warm':56B 'well':19B 'well-earn':18B 'wisdom':102B 'won':67B 'zeal':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "book": "Player Core",
+      "page": "42"
+     }
+    }
+   },
+   "background": {
+    "id": 764,
+    "name": "Warrior",
+    "rarity": "COMMON",
+    "description": "> _In your younger days, you waded into battle as a mercenary, a warrior defending a nomadic people, or a member of a militia or army. You might have wanted to break away from the regimented structure of these forces, or you could have always been as independent a warrior as you are now._\n\nChoose two attribute boosts. One must be to Strength or Constitution, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Warfare Lore skill. You gain the [Intimidating Glare](link_feat_20267) skill feat.",
+    "operations": [
+     {
+      "id": "a3a6f86f-61a9-4e47-adc4-b172f67450d0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "bf3b083d-1cc7-46b9-b356-a762b7f33db8",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "3cf132bd-87e1-4b9d-bd5f-1eb07b95ab88",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "cab79f29-2729-4a9f-9114-dae9adce6d24",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "a7d545d9-2f9b-4e69-b398-f6d535e37df8",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_CON",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "a14a710b-7775-43e9-ab3e-740a90c1a9a0",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "1d4dc5f2-7b61-4117-b46d-c23676545017",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "041817fb-d80a-4aad-a293-7ea66cf0f8ff",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "7b2692a9-9828-43b2-8af1-a1c72a1c598f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_INTIMIDATION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "8702386c-1ea5-41fb-8ccb-3bea4d92e2e1",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20267
+      }
+     },
+     {
+      "id": "75f33ec4-6cdb-4177-a0cd-14def070f308",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_WARFARE",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1231725961258366,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20267':92B 'alway':45B 'armi':26B 'attribut':57B,71B 'away':33B 'battl':9B 'boost':58B,72B 'break':32B 'choos':55B 'constitut':65B 'could':43B 'day':5B 'defend':15B 'feat':91B,94B 'forc':40B 'free':70B 'gain':86B 'glare':89B 'independ':48B 'intimid':78B,88B 'link':90B 'lore':83B 'member':21B 'mercenari':12B 'might':28B 'militia':24B 'must':60B 'nomad':17B 'now._':54B 'one':59B,67B 'peopl':18B 're':74B 'regiment':36B 'skill':79B,84B,93B 'strength':63B 'structur':37B 'train':75B 'two':56B 'wade':7B 'want':30B 'warfar':82B 'warrior':1A,14B,50B 'younger':4B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=445",
+      "book": "Player Core",
+      "page": "88"
+     }
+    }
+   },
+   "class": {
+    "id": 38,
+    "name": "Kineticist",
+    "rarity": "COMMON",
+    "description": "> _The power of the elements flows from within you. Roaring fire, pure water, fleeting air, steadfast earth, twisting wood, slicing metal. A kinetic gate inextricably tied to your body channels power directly from the elemental planes, causing elements to leap to your hand, whirl around your body, and blast foes at your whim. As your connection to the planes grows, you attain true mastery over your chosen elements._\n\n* * *\n\n### **During Combat Encounters…**\n\nElemental magic surges from you throughout the fight. Without any restrictions on how often you can use your abilities, you become a reliable slinger of magic. You can develop powers you can use in a variety of situations… or you can choose just a few favorite attacks you use repeatedly.\n\n### **During Social Encounters…**\n\nThe elements you channel might guide or even influence how you carry yourself in social situations. You might leap to anger like a raging fire stand your ground as solid as a mountain, keep your motives elusive as the wind, go with the flow like water, make cutting remarks sharp as metal, or exhibit the slow patience of the forest.\n\n### **While Exploring…**\n\nYour innate connection to the elements hones your awareness of the natural world. In an environment full of an element you can channel, you're unparalleled, with the ability to repeatedly manipulate the element around you.\n\n### **In Downtime…**\n\nYou could commune with the elements or practice your control over your kineticist powers. Through retraining, you can realign the flow of your kinetic gate to perfect different manifestations of your element.\n\n### **You Might…**\n\n*   Have a conflicted relationship with the kinetic gate that fuels your kineticist magic, possibly because it manifested at a traumatic point in your past.\n    \n*   Struggle with controlling and understanding your elemental powers.\n    \n*   Form a kinship with elemental creatures or feel at home in areas strong with your element.\n    \n\n### **Others Probably…**\n\n*   Find your ability to keep calling on more and more elemental power truly astonishing.\n    \n*   Defer to you in all matters related to your element, from the smallest tasks to the politics of the elemental planes.\n    \n*   Worry you'll consume yourself with elemental magic or lose control of its primal forces.",
+    "operations": [
+     {
+      "id": "e4ca1f30-193d-4d75-a0ef-8fff865adc16",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "aec221c2-5b7a-40db-b23d-0601fddb16b9",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "06256587-e72f-4e9d-907a-c1871d01f316",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "fa62d47d-b0f7-4e4e-b367-03e284788f7d",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "2d61314a-5d55-46e9-91ed-64e8a6efc6c0",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_NATURE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "44d229e6-7ea9-4675-be3e-c0cc5e71685b",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "4ae7989f-0e80-4494-bc87-504eb074629d",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e254945c-a873-4dd3-a3a3-2fdfe8e0b36c",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "b8de2026-9bd8-4d0f-a7b8-3edef5d3f45e",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0fae80d0-a28f-47d1-aeb4-92ef28cb5c98",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_CON"
+       }
+      }
+     },
+     {
+      "id": "4f07f039-448b-4490-b8b6-57605ae1af22",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 8
+      }
+     },
+     {
+      "id": "d0b9b1f5-34d8-44e8-b157-8367f49c3ea4",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     }
+    ],
+    "trait_id": 2533,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-kineticist-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 15,
+    "version": "1.0",
+    "uuid": 2318075099978842,
+    "skill_training_base": 3,
+    "deprecated": null,
+    "search_tsv": "'abil':91B,216B,312B 'air':16B 'anger':146B 'area':303B 'around':46B,222B 'astonish':323B 'attack':119B 'attain':63B 'awar':196B 'becom':93B 'blast':50B 'bodi':30B,48B 'call':315B 'carri':137B 'caus':38B 'channel':31B,129B,210B 'choos':114B 'chosen':68B 'combat':71B 'commune':228B 'conflict':262B 'connect':57B,190B 'consum':348B 'control':235B,286B,355B 'could':227B 'creatur':297B 'cut':173B 'defer':324B 'develop':101B 'differ':253B 'direct':33B 'downtim':225B 'earth':18B 'element':6B,36B,39B,73B,127B,193B,207B,221B,231B,257B,290B,296B,307B,320B,333B,343B,351B 'elements._':69B 'elus':162B 'encount':72B,125B 'environ':203B 'even':133B 'exhibit':179B 'explor':187B 'favorit':118B 'feel':299B 'fight':80B 'find':310B 'fire':12B,150B 'fleet':15B 'flow':7B,169B,246B 'foe':51B 'forc':359B 'forest':185B 'form':292B 'fuel':269B 'full':204B 'gate':25B,250B,267B 'go':166B 'ground':153B 'grow':61B 'guid':131B 'hand':44B 'home':301B 'hone':194B 'inextric':26B 'influenc':134B 'innat':189B 'keep':159B,314B 'kinet':24B,249B,266B 'kineticist':1A,238B,271B 'kinship':294B 'leap':41B,144B 'like':147B,170B 'll':347B 'lose':354B 'magic':74B,98B,272B,352B 'make':172B 'manifest':254B,276B 'manipul':219B 'masteri':65B 'matter':329B 'metal':22B,177B 'might':130B,143B,259B 'motiv':161B 'mountain':158B 'natur':199B 'often':86B 'other':308B 'past':283B 'patienc':182B 'perfect':252B 'plane':37B,60B,344B 'point':280B 'polit':340B 'possibl':273B 'power':3B,32B,102B,239B,291B,321B 'practic':233B 'primal':358B 'probabl':309B 'pure':13B 'rage':149B 're':212B 'realign':244B 'relat':330B 'relationship':263B 'reliabl':95B 'remark':174B 'repeat':122B,218B 'restrict':83B 'retrain':241B 'roar':11B 'sharp':175B 'situat':110B,141B 'slice':21B 'slinger':96B 'slow':181B 'smallest':336B 'social':124B,140B 'solid':155B 'stand':151B 'steadfast':17B 'strong':304B 'struggl':284B 'surg':75B 'task':337B 'throughout':78B 'tie':27B 'traumat':279B 'true':64B 'truli':322B 'twist':19B 'understand':288B 'unparallel':213B 'use':89B,105B,121B 'varieti':108B 'water':14B,171B 'whim':54B 'whirl':45B 'wind':165B 'within':9B 'without':81B 'wood':20B 'world':200B 'worri':345B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
+      "book": "Rage of Elements",
+      "page": "13"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    15
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "background_a3a6f86f-61a9-4e47-adc4-b172f67450d0": "a7d545d9-2f9b-4e69-b398-f6d535e37df8",
+    "background_1d4dc5f2-7b61-4117-b46d-c23676545017": "ATTRIBUTE_STR",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ATHLETICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_INTIMIDATION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_NATURE",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20735",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20090",
+    "class-feature-21717_32f84fc9-8e95-44c0-b096-54c392fccc6a": "ATTRIBUTE_CON",
+    "class-feature-21717_64c7f82c-f4bb-4808-a4f9-67e3a1bfdefb": "ATTRIBUTE_STR",
+    "class-feature-21717_8182a79d-0287-4417-ad1d-d0b18ace14e7": "ATTRIBUTE_DEX",
+    "class-feature-21717_9edb532b-b2df-454e-b870-4773e19abd56": "ATTRIBUTE_WIS",
+    "class-feature-21797_0c9adda9-f73f-4cbf-977f-5f0fa02aa2f9": "f7010cd6-7380-4cea-9ea3-53aa1096b4f2",
+    "background_7b2692a9-9828-43b2-8af1-a1c72a1c598f": "SKILL_SURVIVAL",
+    "class-feature-21797_0c9adda9-f73f-4cbf-977f-5f0fa02aa2f9_f7010cd6-7380-4cea-9ea3-53aa1096b4f2_3c3128e0-3412-4cf6-866c-0d61a5691d03": "3c05f194-bf46-4352-abaa-2f0a6f21b59d",
+    "class-feature-21722_2029b9c0-56fb-457a-8f95-f3ef4c8aa5a8": "21530",
+    "class-feature-21797_0c9adda9-f73f-4cbf-977f-5f0fa02aa2f9_f7010cd6-7380-4cea-9ea3-53aa1096b4f2_3c3128e0-3412-4cf6-866c-0d61a5691d03_3c05f194-bf46-4352-abaa-2f0a6f21b59d_002bde5d-00a0-4496-91aa-d2e6ca13c992": "21430",
+    "class-feature-21797_0c9adda9-f73f-4cbf-977f-5f0fa02aa2f9_f7010cd6-7380-4cea-9ea3-53aa1096b4f2_3c3128e0-3412-4cf6-866c-0d61a5691d03_3c05f194-bf46-4352-abaa-2f0a6f21b59d_33b9a1f9-2275-4ef1-8af2-130236fa7893": "21497"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20267,
+     "operations": [
+      {
+       "id": "2670c39d-5daa-4468-a12c-b2f798e7592f",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19624,
+        "text": "**Intimidating Glare** Demoralize loses the [auditory](link_trait_1469) trait and gains the [visual](link_trait_1479) trait, and you don't take a penalty if the creature doesn't understand your language."
+       }
+      }
+     ],
+     "name": "Intimidating Glare",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Intimidation"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You can [Demoralize](link_action_19624) with a mere glare. When you do, [Demoralize](link_action_19624) loses the [auditory](link_trait_1469) trait and gains the [visual](link_trait_1479) trait, and you don't take a penalty if the creature doesn't understand your language.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5162",
+       "book": "Player Core",
+       "page": "257"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1459441583765688,
+     "availability": null,
+     "search_tsv": "'1469':25B '1479':33B '19624':8B,19B 'action':7B,18B 'auditori':22B 'creatur':44B 'demor':5B,16B 'doesn':45B 'gain':28B 'glare':2A,12B 'intimid':1A 'languag':49B 'link':6B,17B,23B,31B 'lose':20B 'mere':11B 'penalti':41B 'take':39B 'trait':24B,26B,32B,34B 'understand':47B 'visual':30B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 21758,
+     "operations": [],
+     "name": "Base Kinesis",
+     "actions": "TWO-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "It's trivial for you to create some of your element or alter a portion of it that already exists. Choose one of your kinetic elements to affect. This impulse has a range of 30 feet (⬆️{{15+15\\*ceil(level/4)}} feet), and the Bulk of the target must be negligible or light (⬆️{{ceil(level/4)-1}} Bulk). The GM decides what Bulk the element is. You can't affect an element that's magical, secured in place (like a stone mortared in a wall), or attended by a creature unwilling to let you.\n\nChoose one of the following options, though the GM might allow you to make similar small alterations. Base Kinesis can't deal damage or cause conditions unless otherwise noted.\n\n*   **Generate** You bring an ordinary, non-magical piece of the chosen element from its elemental plane. The element can be used for any of its normal uses. For example, air can be breathed by an air-breathing creature, and fire casts light and can ignite flammable substances.\n    \n*   **Move** Move an existing piece of the element up to 20 feet in any direction. If you bring it into your space, you can catch it in an open hand. You can Sustain the impulse to keep moving the element.\n    \n*   **Suppress** You destroy an existing piece of element, such as snuffing out a flame or evaporating water from a cup. This affects only natural forms of the element, not durable, crafted goods like a stone statue, metal lock, or wooden door.\n    \n\n**Level (+4)** The range increases by 15 feet, and the maximum Bulk increases by 1 (allowing Bulk 1 at 5th level).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      2544,
+      2533,
+      1454
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 4532739738637696,
+     "availability": null,
+     "search_tsv": "'+15':40B '+4':255B '-1':57B '1':268B,271B '15':39B,260B '20':183B '30':37B '5th':273B 'affect':30B,70B,234B 'air':154B,161B 'air-breath':160B 'allow':105B,269B 'alreadi':21B 'alter':15B,111B 'attend':87B 'base':1A,112B 'breath':157B,162B 'bring':126B,190B 'bulk':46B,58B,63B,265B,270B 'cast':166B 'catch':197B 'caus':119B 'ceil':41B,55B 'choos':23B,95B 'chosen':135B 'condit':120B 'craft':243B 'creat':9B 'creatur':90B,163B 'cup':232B 'damag':117B 'deal':116B 'decid':61B 'destroy':215B 'direct':187B 'door':253B 'durabl':242B 'element':13B,28B,65B,72B,136B,139B,142B,180B,212B,220B,240B 'evapor':228B 'exampl':153B 'exist':22B,176B,217B 'feet':38B,43B,184B,261B 'fire':165B 'flame':226B 'flammabl':171B 'follow':99B 'form':237B 'generat':124B 'gm':60B,103B 'good':244B 'hand':202B 'ignit':170B 'impuls':32B,207B 'increas':258B,266B 'keep':209B 'kinesi':2A,113B 'kinet':27B 'let':93B 'level':254B,274B 'level/4':42B,56B 'light':54B,167B 'like':79B,245B 'lock':250B 'magic':75B,131B 'make':108B 'maximum':264B 'metal':249B 'might':104B 'mortar':82B 'move':173B,174B,210B 'must':50B 'natur':236B 'neglig':52B 'non':130B 'non-mag':129B 'normal':150B 'note':123B 'one':24B,96B 'open':201B 'option':100B 'ordinari':128B 'otherwis':122B 'piec':132B,177B,218B 'place':78B 'plane':140B 'portion':17B 'rang':35B,257B 'secur':76B 'similar':109B 'small':110B 'snuf':223B 'space':194B 'statu':248B 'stone':81B,247B 'substanc':172B 'suppress':213B 'sustain':205B 'target':49B 'though':101B 'trivial':5B 'unless':121B 'unwil':91B 'use':145B,151B 'wall':85B 'water':229B 'wooden':252B"
+    },
+    {
+     "id": 21780,
+     "operations": [],
+     "name": "Channel Elements",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "Your kinetic gate isn't active.",
+     "access": "",
+     "description": "You tap into your kinetic gate to make elements flow around you. Your kinetic aura activates, and as a part of this action, you can use a 1-action [Elemental Blast](link_feat_21757) or a 1-action [stance](link_trait_1480) [impulse](link_trait_2544). Your kinetic aura is a 10-foot emanation where pieces of your kinetic element (or all your kinetic elements, if you can channel more than one) flow around you. The kinetic aura can't damage anything or affect the environment around you unless another ability allows it to. Channel Elements has the traits of all your kinetic elements.\n\nYour kinetic aura automatically deactivates if you're knocked out, you use an [impulse](link_trait_2544) with the [overflow](link_trait_2545) trait, or you [Dismiss](link_action_19627) the aura. Though you can't use new impulses while your kinetic aura is deactivated, ones you already used remain, and you can still [Sustain](link_action_19858) any that can be sustained. [Stance](link_trait_1480) [impulses](link_trait_2544) are linked to your kinetic aura and end when the aura deactivates.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=2124",
+       "book": "Rage of Elements",
+       "page": "15"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1492,
+      2533,
+      1454
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 5955779722431483,
+     "availability": null,
+     "search_tsv": "'1':30B,39B '10':54B '1480':44B,173B '19627':136B '19858':164B '21757':36B '2544':48B,123B,177B '2545':129B 'abil':93B 'action':25B,31B,40B,135B,163B 'activ':18B 'affect':86B 'allow':94B 'alreadi':154B 'anoth':92B 'anyth':84B 'around':13B,76B,89B 'aura':17B,51B,80B,109B,138B,149B,183B,188B 'automat':110B 'blast':33B 'channel':1A,71B,97B 'damag':83B 'deactiv':111B,151B,189B 'dismiss':133B 'element':2A,11B,32B,62B,67B,98B,106B 'eman':56B 'end':185B 'environ':88B 'feat':35B 'flow':12B,75B 'foot':55B 'gate':8B 'impuls':45B,120B,145B,174B 'kinet':7B,16B,50B,61B,66B,79B,105B,108B,148B,182B 'knock':115B 'link':34B,42B,46B,121B,127B,134B,162B,171B,175B,179B 'make':10B 'new':144B 'one':74B,152B 'overflow':126B 'part':22B 'piec':58B 're':114B 'remain':156B 'stanc':41B,170B 'still':160B 'sustain':161B,169B 'tap':4B 'though':139B 'trait':43B,47B,101B,122B,128B,130B,172B,176B 'unless':91B 'use':28B,118B,143B,155B"
+    },
+    {
+     "id": 21757,
+     "operations": [
+      {
+       "id": "f9eb9c81-ec7c-4245-9b21-5b2ec9715ebf",
+       "type": "createValue",
+       "data": {
+        "variable": "KINETICIST_BLAST_DICE",
+        "value": 1,
+        "type": "num"
+       }
+      }
+     ],
+     "name": "Elemental Blast",
+     "actions": "ONE-TO-TWO-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "With a wave of your hand, you collect elemental matter from your aura and swing or hurl it. Choose one of your kinetic elements and a damage type listed for that element, then make a melee or ranged impulse attack against the AC of one creature. Add your Strength modifier (+{{ATTRIBUTE\\_STR}}) to the damage roll for a melee Elemental Blast. If you make a 2-action Elemental Blast, you gain a status bonus to the damage roll equal to your Constitution modifier (+{{ATTRIBUTE\\_CON}}).\n\nThe element determines the damage die, damage type, and range (for a ranged blast). A damage type other than a physical damage type adds its trait to the blast.\n\n*   **Air** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d6 electricity or slashing, 60 feet\n    \n*   **Earth** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d8 bludgeoning or piercing, 30 feet\n    \n*   **Fire** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d6 fire, 60 feet\n    \n*   **Metal** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d8 piercing or slashing, 30 feet\n    \n*   **Water** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d8 bludgeoning or cold, 30 feet\n    \n*   **Wood** ⬆️{{KINETICIST\\_BLAST\\_DICE}}d8 bludgeoning or vitality, 30 feet\n    \n\n**Critical Success** The target takes double damage.\n\n**Success** The target takes full damage.\n\n**Level (+4)** The damage increases by one die.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=2125",
+       "book": "Rage of Elements",
+       "page": "16"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1520,
+      2544,
+      2533,
+      1454
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 2983864126890201,
+     "availability": null,
+     "search_tsv": "'+4':189B '2':68B '30':135B,153B,163B,173B '60':125B,143B 'ac':45B 'action':69B 'add':49B,111B 'air':117B 'attack':42B 'attribut':53B,86B 'aura':15B 'blast':2A,63B,71B,101B,116B,119B,129B,139B,147B,157B,167B 'bludgeon':132B,160B,170B 'bonus':76B 'choos':21B 'cold':162B 'collect':10B 'con':87B 'constitut':84B 'creatur':48B 'critic':175B 'd6':121B,141B 'd8':131B,149B,159B,169B 'damag':29B,57B,79B,92B,94B,103B,109B,181B,187B,191B 'determin':90B 'dice':120B,130B,140B,148B,158B,168B 'die':93B,195B 'doubl':180B 'earth':127B 'electr':122B 'element':1A,11B,26B,34B,62B,70B,89B 'equal':81B 'feet':126B,136B,144B,154B,164B,174B 'fire':137B,142B 'full':186B 'gain':73B 'hand':8B 'hurl':19B 'impuls':41B 'increas':192B 'kinet':25B 'kineticist':118B,128B,138B,146B,156B,166B 'level':188B 'list':31B 'make':36B,66B 'matter':12B 'mele':38B,61B 'metal':145B 'modifi':52B,85B 'one':22B,47B,194B 'physic':108B 'pierc':134B,150B 'rang':40B,97B,100B 'roll':58B,80B 'slash':124B,152B 'status':75B 'str':54B 'strength':51B 'success':176B,182B 'swing':17B 'take':179B,185B 'target':178B,184B 'trait':113B 'type':30B,95B,104B,110B 'vital':172B 'water':155B 'wave':5B 'wood':165B"
+    },
+    {
+     "id": 21430,
+     "operations": null,
+     "name": "Flying Flame",
+     "actions": "TWO-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Kinetic Element (Fire)"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "A Tiny shape of flame appears, taking a form of your choice—such as a bird, an arrow, or a simple sphere. It Flies from you up to 30 feet in a path you choose. Each creature it passes through takes 1d6 (⬆️{{ceil(level/2)}}d6) fire damage with a basic Reflex save against your class DC ({CLASS\\_DC}). A creature attempts only one save, even if the flame passes through it multiple times.\n\n**Level (+2)** The damage increases by 1d6.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4238",
+       "book": "Rage of Elements",
+       "page": "28"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1542,
+      2544,
+      2533,
+      1454
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 6442742635446645,
+     "availability": null,
+     "search_tsv": "'+2':77B '1d6':44B,82B '30':31B 'appear':8B 'arrow':20B 'attempt':63B 'basic':52B 'bird':18B 'ceil':45B 'choic':14B 'choos':37B 'class':57B,59B 'creatur':39B,62B 'd6':47B 'damag':49B,79B 'dc':58B,60B 'even':67B 'feet':32B 'fire':48B 'flame':2A,7B,70B 'fli':1A,26B 'form':11B 'increas':80B 'level':76B 'level/2':46B 'multipl':74B 'one':65B 'pass':41B,71B 'path':35B 'reflex':53B 'save':54B,66B 'shape':5B 'simpl':23B 'sphere':24B 'take':9B,43B 'time':75B 'tini':4B"
+    },
+    {
+     "id": 23148,
+     "operations": [],
+     "name": "Kinetic Element (Fire)",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Access to [Fire](link_trait_1542) [Elemental Blast](link_feat_21757) and [Impulses](link_trait_2544). 1d6 (⬆️{{KINETICIST\\_BLAST\\_DICE}}d6) [fire](link_trait_1542), 60 feet.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      1542,
+      2533
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 4626017655369541,
+     "availability": null,
+     "search_tsv": "'1542':9B,28B '1d6':20B '21757':14B '2544':19B '60':29B 'access':4B 'blast':11B,22B 'd6':24B 'dice':23B 'element':2A,10B 'feat':13B 'feet':30B 'fire':3A,6B,25B 'impuls':16B 'kinet':1A 'kineticist':21B 'link':7B,12B,17B,26B 'trait':8B,18B,27B"
+    },
+    {
+     "id": 21497,
+     "operations": null,
+     "name": "Scorching Column",
+     "actions": "THREE-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Kinetic Element (Fire)"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "With an upward gesture, you shape a vertical column of extreme heat. The cylinder is 10 feet in diameter and 30 feet high, and the bottom must be within 60 feet of you. Each creature in the area takes 1d6 (⬆️{{ceil(level/3)}}d6) fire damage with a basic Reflex save against your class DC ({{CLASS\\_DC}}).\n\nThe flame remains briefly, making all squares in the column hazardous terrain until the end of your next turn, and you can [Sustain](link_action_19858) the [impulse](link_trait_2544) up to 1 minute. A creature takes 1 (⬆️{{1+2\\*floor((level-1)/3)}}) fire damage each time it moves into one of these squares.\n\n**Level (+3)** The initial damage increases by 1d6, and the hazardous terrain damage increases by 2.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4239",
+       "book": "Rage of Elements",
+       "page": "28"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1542,
+      2544,
+      2533,
+      2545,
+      1454
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 4727462926658806,
+     "availability": null,
+     "search_tsv": "'+2':99B '+3':116B '-1':102B '/3':103B '1':92B,97B,98B '10':18B '19858':84B '1d6':42B,122B '2':130B '2544':89B '30':23B '60':32B 'action':83B 'area':40B 'basic':50B 'bottom':28B 'briefli':62B 'ceil':43B 'class':55B,57B 'column':2A,11B,68B 'creatur':37B,95B 'cylind':16B 'd6':45B 'damag':47B,105B,119B,127B 'dc':56B,58B 'diamet':21B 'end':73B 'extrem':13B 'feet':19B,24B,33B 'fire':46B,104B 'flame':60B 'floor':100B 'gestur':6B 'hazard':69B,125B 'heat':14B 'high':25B 'impuls':86B 'increas':120B,128B 'initi':118B 'level':101B,115B 'level/3':44B 'link':82B,87B 'make':63B 'minut':93B 'move':109B 'must':29B 'next':76B 'one':111B 'reflex':51B 'remain':61B 'save':52B 'scorch':1A 'shape':8B 'squar':65B,114B 'sustain':81B 'take':41B,96B 'terrain':70B,126B 'time':107B 'trait':88B 'turn':77B 'upward':5B 'vertic':10B 'within':31B"
+    },
+    {
+     "id": 21530,
+     "operations": null,
+     "name": "Weapon Infusion",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "With a signature flair, you shape blasts of elemental power into the form of a weapon, such as a sword made of whirling wind or a bow that shoots flames. If your next action is an [Elemental Blast](link_feat_21757), choose a weapon shape for it to take. You can choose to change the blast's damage type to bludgeoning, piercing, or slashing-whichever suits the weapon shape-and you can choose other alterations depending on whether you make a melee or ranged blast.\n\n*   **Melee** Add one of the following traits of your choice: [agile](link_trait_1569), [backswing](link_trait_1619), [forceful](link_trait_1598), [reach](link_trait_1573), [sweep](link_trait_1562).\n    \n*   **Ranged** Choose one of three options: range increment 100 feet and the [volley 30 feet](link_trait_1939) trait, range increment 50 feet and the [propulsive](link_trait_1579) trait, or range increment 20 feet and the [thrown](link_trait_1575) trait.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4186",
+       "book": "Rage of Elements",
+       "page": "21"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "RollOption",
+         "label": "PF2E.SpecificRule.WeaponInfusion.Melee",
+         "domain": "all",
+         "option": "weapon-infusion:melee",
+         "predicate": [
+          "self:effect:weapon-infusion"
+         ],
+         "suboptions": [
+          {
+           "label": "PF2E.TraitAgile",
+           "value": "agile"
+          },
+          {
+           "label": "PF2E.TraitBackswing",
+           "value": "backswing"
+          },
+          {
+           "label": "PF2E.TraitForceful",
+           "value": "forceful"
+          },
+          {
+           "label": "PF2E.TraitReach",
+           "value": "reach"
+          },
+          {
+           "label": "PF2E.TraitSweep",
+           "value": "sweep"
+          }
+         ],
+         "toggleable": true,
+         "alwaysActive": true
+        },
+        {
+         "key": "RollOption",
+         "label": "PF2E.SpecificRule.WeaponInfusion.Ranged",
+         "domain": "all",
+         "option": "weapon-infusion:ranged",
+         "predicate": [
+          "self:effect:weapon-infusion"
+         ],
+         "suboptions": [
+          {
+           "label": "PF2E.TraitVolley30",
+           "value": "volley-30"
+          },
+          {
+           "label": "PF2E.TraitPropulsive",
+           "value": "propulsive"
+          },
+          {
+           "label": "PF2E.TraitThrown",
+           "value": "thrown"
+          }
+         ],
+         "toggleable": true,
+         "alwaysActive": true
+        }
+       ]
+      }
+     },
+     "traits": [
+      2548,
+      2533
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 8984471981170183,
+     "availability": null,
+     "search_tsv": "'100':128B '1562':119B '1569':103B '1573':115B '1575':160B '1579':148B '1598':111B '1619':107B '1939':137B '20':153B '21757':43B '30':133B '50':141B 'action':36B 'add':91B 'agil':100B 'alter':79B 'backsw':104B 'blast':9B,40B,58B,89B 'bludgeon':63B 'bow':29B 'chang':56B 'choic':99B 'choos':44B,54B,77B,121B 'damag':60B 'depend':80B 'element':11B,39B 'feat':42B 'feet':129B,134B,142B,154B 'flair':6B 'flame':32B 'follow':95B 'forc':108B 'form':15B 'increment':127B,140B,152B 'infus':2A 'link':41B,101B,105B,109B,113B,117B,135B,146B,158B 'made':23B 'make':84B 'mele':86B,90B 'next':35B 'one':92B,122B 'option':125B 'pierc':64B 'power':12B 'propuls':145B 'rang':88B,120B,126B,139B,151B 'reach':112B 'shape':8B,47B,73B 'shape-and':72B 'shoot':31B 'signatur':5B 'slash':67B 'slashing-whichev':66B 'suit':69B 'sweep':116B 'sword':22B 'take':51B 'three':124B 'thrown':157B 'trait':96B,102B,106B,110B,114B,118B,136B,138B,147B,149B,159B,161B 'type':61B 'volley':132B 'weapon':1A,18B,46B,71B 'whether':82B 'whichev':68B 'whirl':25B 'wind':26B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20090,
+     "operations": [],
+     "name": "Dwarven Doughtiness",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You are naturally calm and collected in the face of imminent danger. At the end of your turn, reduce your frightened condition by 2 instead of 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4387",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6221576561793150,
+     "availability": null,
+     "search_tsv": "'1':29B '2':26B 'calm':6B 'collect':8B 'condit':24B 'danger':14B 'doughti':2A 'dwarven':1A 'end':17B 'face':11B 'frighten':23B 'immin':13B 'instead':27B 'natur':5B 'reduc':21B 'turn':20B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 23141,
+     "operations": [],
+     "name": "Impulse Junction (Fire)",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Kinetic Element (Fire)"
+     ],
+     "frequency": "You can gain only one impulse junction per round.",
+     "cost": "",
+     "trigger": "Use a Fire Impulse that takes 2 actions or more. This happens before the other effects of the impulse.",
+     "requirements": "",
+     "access": "",
+     "description": "Increase the damage die size of fire damage dealt by the impulse by one step.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": false
+     },
+     "traits": [
+      1542,
+      3132
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 5441336857053374,
+     "availability": null,
+     "search_tsv": "'damag':6B,11B 'dealt':12B 'die':7B 'fire':3A,10B 'impuls':1A,15B 'increas':4B 'junction':2A 'one':17B 'size':8B 'step':18B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 23036,
+     "operations": [
+      {
+       "id": "c756dd30-bb68-4887-a0a6-ce0ee0dea8d7",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 21757
+       }
+      },
+      {
+       "id": "d9da9769-1bb6-452a-a6fc-89ef0ce91b1a",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 21758
+       }
+      }
+     ],
+     "name": "Impulses",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "An [impulse](link_trait_2544) is a special type of magical action available to kineticists, allowing them to wield or shape their element into diverse and powerful forms. To wield an element, you must have your [kinetic aura](link_class-feature_22885) active and have a free hand, as described in the [impulse](link_trait_2544) trait. You automatically gain the [Elemental Blast](link_feat_21757) and [Base Kinesis](link_feat_21758) impulses, and your [kinetic gate](link_class-feature_21797) selection gives you additional [impulse](link_trait_2544) feats. You can select more [impulse](link_trait_2544) feats with kineticist class feats, and at higher levels, you'll automatically get more with the gate's threshold class feature. You can select an [impulse](link_trait_2544) feat only if it matches one of your kinetic elements.\n\n#### Impulse Levels\n\nAny [impulse](link_trait_2544) you use is the same level you are. For instance, if you're 5th level, your [Elemental Blast](link_feat_21757) would be 5th level (and its counteract rank would be 3rd rank), even though you gained the action at 1st level.\n\nSimilar to spells, many [impulses](link_trait_2544) get more powerful as you increase in level. In these cases, the impulse ends with one or more “Level” entries. This either lists the levels at which the impulse gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level impulse with a “Level (+4)” entry would get stronger at 5th, 9th, 13th, and 17th levels.\n\n### Impulse Attacks And DCs\n\nAn [impulse](link_trait_2544) that requires a saving throw uses your kineticist class DC. Some of your impulses require you to attempt an impulse attack roll to see how effective they are. Your impulse attack roll uses the same proficiency and attribute modifier as your kineticist class DC. Like a spell attack modifier, your impulse attack modifier uses the following formula: d20 roll + attribute modifier + proficiency bonus + other bonuses + penalties. This means your impulse attack roll is typically 10 lower than your class DC. The drained condition can reduce your impulse attack rolls and class DCs. You can acquire a [gate attenuator](link_item_9348) to gain a bonus to your impulse attack modifier.\n\n#### Elemental Blast\n\nThe [Elemental Blast](link_feat_21757) [impulse](link_trait_2544) is a simple expression of your power, allowing you to attack with the pure matter of your kinetic element. Though each element has its own strengths and weaknesses, the basic principles to using them are the same. You can customize the appearance of your [Elemental Blast](link_feat_21757) and can even choose a different form each time you use the impulse.\n\n#### Base Kinesis\n\nThe [Base Kinesis](link_feat_21758) [impulse](link_trait_2544) lets you perform simple alterations to an element.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
+       "book": "Rage of Elements",
+       "page": "13"
+      }
+     },
+     "traits": [
+      2533
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 5466325294004111,
+     "availability": null,
+     "search_tsv": "'+4':258B '10':353B '13th':266B '17th':268B '1st':188B,252B '1st-level':251B '21757':68B,168B,396B,449B '21758':74B,470B '21797':84B '22885':44B '2544':6B,58B,92B,101B,130B,147B,197B,278B,400B,474B '3rd':179B '5th':161B,171B,264B '9348':379B '9th':265B 'acquir':373B 'action':13B,186B 'activ':45B 'addit':88B 'allow':17B,408B 'alter':479B 'appear':442B 'attack':271B,299B,309B,326B,330B,349B,366B,387B,411B 'attempt':296B 'attenu':376B 'attribut':316B,338B 'aura':39B 'automat':61B,113B 'avail':14B 'base':70B,463B,466B 'basi':247B 'basic':430B 'benefit':241B 'blast':65B,165B,390B,393B,446B 'bonus':341B,343B,383B 'case':208B 'choos':453B 'class':42B,82B,105B,121B,287B,321B,357B,369B 'class-featur':41B,81B 'condit':361B 'counteract':175B 'custom':440B 'd20':336B 'dc':288B,322B,358B 'dcs':273B,370B 'describ':52B,239B 'differ':455B 'divers':26B 'drain':360B 'effect':304B 'either':219B 'element':24B,33B,64B,140B,164B,389B,392B,419B,422B,445B,482B 'end':211B 'entri':217B,233B,259B 'even':181B,452B 'express':404B 'feat':67B,73B,93B,102B,106B,131B,167B,395B,448B,469B 'featur':43B,83B,122B 'follow':334B 'form':29B,456B 'formula':335B 'free':49B 'gain':62B,184B,381B 'gate':79B,118B,375B 'get':114B,198B,227B,261B 'give':86B 'hand':50B 'higher':109B 'impuls':1A,3B,55B,75B,89B,98B,127B,141B,144B,194B,210B,226B,254B,270B,275B,292B,298B,308B,329B,348B,365B,386B,397B,462B,471B 'increas':203B,243B 'instanc':157B,249B 'item':378B 'kinesi':71B,464B,467B 'kinet':38B,78B,139B,418B 'kineticist':16B,104B,286B,320B 'let':475B 'level':110B,142B,153B,162B,172B,189B,205B,216B,222B,253B,257B,269B 'like':323B 'link':4B,40B,56B,66B,72B,80B,90B,99B,128B,145B,166B,195B,276B,377B,394B,398B,447B,468B,472B 'list':220B 'll':112B 'lower':354B 'magic':12B 'mani':193B 'match':135B 'matter':415B 'mean':346B 'modifi':317B,327B,331B,339B,388B 'must':35B 'one':136B,213B 'penalti':344B 'perform':477B 'plus':236B 'power':28B,200B,407B 'principl':431B 'profici':314B,340B 'pure':414B 'rank':176B,180B 're':160B 'reduc':363B 'regular':246B 'requir':280B,293B 'roll':300B,310B,337B,350B,367B 'save':282B 'see':302B 'select':85B,96B,125B 'shape':22B 'sign':237B 'similar':190B 'simpl':403B,478B 'special':9B 'spell':192B,325B 'strength':426B 'stronger':262B 'though':182B,420B 'threshold':120B 'throw':283B 'time':458B 'trait':5B,57B,59B,91B,100B,129B,146B,196B,277B,399B,473B 'type':10B 'typic':352B 'upgrad':229B 'use':149B,284B,311B,332B,433B,460B 'weak':428B 'wield':20B,31B 'would':169B,177B,260B"
+    },
+    {
+     "id": 22885,
+     "operations": [
+      {
+       "id": "3898592a-bc72-4b5f-b991-d0a6f4022713",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 21780
+       }
+      }
+     ],
+     "name": "Kinetic Aura",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Through your kinetic gate, elements flow from an elemental plane to orbit your person. The form and appearance of this kinetic aura are unique to you. Examples include a chaotic wind orbiting the body, fragments of floating gravel, colorful wicks of flame, stars of raw metal always changing shape, floating snowflakes, or splinters dancing in the air. If you can channel more than one element, pieces of all your kinetic elements appear in the aura.\n\nYou have the [Channel Elements](link_feat_21780) action, which lets you activate your kinetic aura.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
+       "book": "Rage of Elements",
+       "page": "13"
+      }
+     },
+     "traits": [
+      2533
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 1728215854542647,
+     "availability": null,
+     "search_tsv": "'21780':85B 'action':86B 'activ':90B 'air':59B 'alway':49B 'appear':20B,74B 'aura':2A,24B,77B,93B 'bodi':36B 'chang':50B 'channel':63B,81B 'chaotic':32B 'color':41B 'danc':56B 'element':7B,11B,67B,73B,82B 'exampl':29B 'feat':84B 'flame':44B 'float':39B,52B 'flow':8B 'form':18B 'fragment':37B 'gate':6B 'gravel':40B 'includ':30B 'kinet':1A,5B,23B,72B,92B 'let':88B 'link':83B 'metal':48B 'one':66B 'orbit':14B,34B 'person':16B 'piec':68B 'plane':12B 'raw':47B 'shape':51B 'snowflak':53B 'splinter':55B 'star':45B 'uniqu':26B 'wick':42B 'wind':33B"
+    },
+    {
+     "id": 21797,
+     "operations": [
+      {
+       "id": "0c9adda9-f73f-4cbf-977f-5f0fa02aa2f9",
+       "type": "select",
+       "data": {
+        "title": "Kinetic Gate",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "f7010cd6-7380-4cea-9ea3-53aa1096b4f2",
+          "type": "CUSTOM",
+          "title": "Single Gate",
+          "description": "Your kinetic gate links to a single elemental plane, starting you with a single element but giving you greater power with it. Choose one element to be your kinetic element, and select two 1st-level impulse feats that have that element's trait.  \n  \nIn addition, you gain an impulse junction, a benefit that occurs when you use an impulse of the chosen element that takes 2 actions or more. This happens before the other effects of the impulse, unless noted otherwise. You can gain only one impulse junction per round; they are described in full below.",
+          "operations": [
+           {
+            "id": "3c3128e0-3412-4cf6-866c-0d61a5691d03",
+            "type": "select",
+            "data": {
+             "title": "Element",
+             "modeType": "PREDEFINED",
+             "optionType": "CUSTOM",
+             "optionsPredefined": [
+              {
+               "id": "b33f0647-fc9e-41f0-8847-ad59616ae4bd",
+               "type": "CUSTOM",
+               "title": "Air",
+               "description": "Before or after the other effects of the impulse, you can either Stride up to half your Speed or Step. If you have a fly Speed, you can Fly up to half your fly Speed instead.",
+               "operations": [
+                {
+                 "id": "4d4db6a8-5953-4f3a-8763-1ec2434fc0f8",
+                 "type": "select",
+                 "data": {
+                  "title": "Air Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "3e45ad18-e16d-4d06-aaf4-37b6f1767699",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Air",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "5eb074f8-9882-4a48-9c0c-66cd3186070c",
+                 "type": "select",
+                 "data": {
+                  "title": "Air Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "d05e4248-19df-4ccf-9d92-61ef47c3cf09",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Air",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "6ebcffca-7f3b-44d4-9f32-27b4c07a5676",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23146
+                 }
+                },
+                {
+                 "id": "e90aef6d-709d-4752-9c77-f96a0de1c521",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23139
+                 }
+                }
+               ]
+              },
+              {
+               "id": "96702c17-2f7b-482d-ac11-210df750d883",
+               "type": "CUSTOM",
+               "title": "Earth",
+               "description": "Fragments of stone float around you, granting you a +1 circumstance bonus to AC until the start of your next turn.",
+               "operations": [
+                {
+                 "id": "4c32466e-6b86-4fc6-b674-8d83f10acce6",
+                 "type": "select",
+                 "data": {
+                  "title": "Earth Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "f54d8def-3ecf-407c-9ac1-ab184915cc86",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Earth",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "1ebe5b59-f875-419a-a424-c4c8617942bf",
+                 "type": "select",
+                 "data": {
+                  "title": "Earth Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "6b291a6c-3c47-4298-b446-748497015eb8",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Earth",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "e8228d2c-90e5-40ac-8237-c732d8200ecd",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23147
+                 }
+                },
+                {
+                 "id": "ea092b46-8794-46d7-837e-e1e8a45c5987",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23140
+                 }
+                }
+               ]
+              },
+              {
+               "id": "3c05f194-bf46-4352-abaa-2f0a6f21b59d",
+               "type": "CUSTOM",
+               "title": "Fire",
+               "description": "Increase the damage die size of fire damage dealt by the impulse by one step.",
+               "operations": [
+                {
+                 "id": "002bde5d-00a0-4496-91aa-d2e6ca13c992",
+                 "type": "select",
+                 "data": {
+                  "title": "Fire Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "86debc24-a72e-44b0-815a-be641c9480da",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Fire",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "33b9a1f9-2275-4ef1-8af2-130236fa7893",
+                 "type": "select",
+                 "data": {
+                  "title": "Fire Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "486ae951-7094-40dc-9457-7291d0a6e4ed",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Fire",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "c32adab3-d5fe-4efc-943e-12f7c492b3ff",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23148
+                 }
+                },
+                {
+                 "id": "9fb7c8aa-66e0-4ad7-b600-8d06f7ced85f",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23141
+                 }
+                }
+               ]
+              },
+              {
+               "id": "574d3005-f1f8-49a4-abeb-4c78ee36749f",
+               "type": "CUSTOM",
+               "title": "Metal",
+               "description": "Choose acid, electricity, or piercing. Until the start of your next turn, each time a creature touches you or damages you with an unarmed melee attack or non-reach melee weapon, it takes damage of the chosen type equal to half your level (minimum 1 damage).",
+               "operations": [
+                {
+                 "id": "eb5d3957-2260-43b2-821e-b55d7e142675",
+                 "type": "select",
+                 "data": {
+                  "title": "Metal Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "f3c9fa87-7dbb-4717-b7e7-a8460277c760",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Metal",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "6a2bd530-6dc7-493b-b9f2-04dcf68c611c",
+                 "type": "select",
+                 "data": {
+                  "title": "Metal Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "26fa93ba-5736-452b-a0d6-42815b7efdf2",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Metal",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "9064d02a-c145-4445-bd62-45a6a3ad655e",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23149
+                 }
+                },
+                {
+                 "id": "3be4c0ec-412c-43ac-af7a-100a0b0ca433",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23142
+                 }
+                }
+               ]
+              },
+              {
+               "id": "80fc11a3-47a9-40fc-9182-72df231d74fb",
+               "type": "CUSTOM",
+               "title": "Water",
+               "description": "After the impulse's other effects, you can move one creature targeted by the impulse or in its area 5 feet in any direction, or 10 feet if it's in a body of water. This can't move the creature into the air. You can choose only a creature that's willing to be moved, that failed its save against the impulse, or that you succeeded at an impulse attack roll against.",
+               "operations": [
+                {
+                 "id": "4cc70789-ce54-4867-a2c2-941dcf9f6bc7",
+                 "type": "select",
+                 "data": {
+                  "title": "Water Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "d0c2a656-c9d1-414d-90db-3da5b7393a0d",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Water",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "96f38350-8a31-407c-8f5d-3c61924390d2",
+                 "type": "select",
+                 "data": {
+                  "title": "Water Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "6d254c81-2407-4dde-b052-551cd7fb4d23",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Water",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "50a36802-b680-4aea-ae7c-187e71a5d4a9",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23150
+                 }
+                },
+                {
+                 "id": "0918c998-2ec2-4fe5-92db-21a1c319328c",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23143
+                 }
+                }
+               ]
+              },
+              {
+               "id": "a920b1c5-1639-47c5-a3e7-daa165a8aeb1",
+               "type": "CUSTOM",
+               "title": "Wood",
+               "description": "You gain temporary Hit Points equal to your level that last until the start of your next turn.",
+               "operations": [
+                {
+                 "id": "0c243957-8f11-4eb5-a926-16eac36b4f37",
+                 "type": "select",
+                 "data": {
+                  "title": "Wood Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "57919a42-5493-4593-9701-d703bf6a065b",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Wood",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "879d0aa7-f9db-4166-a413-6ae03e1c7e61",
+                 "type": "select",
+                 "data": {
+                  "title": "Wood Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "7f35587c-715f-43d6-a771-d9737e8630e6",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Wood",
+                    "Impulse",
+                    "Kineticist"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                },
+                {
+                 "id": "93674f95-0358-47bf-a888-cdb7685eeeef",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23151
+                 }
+                },
+                {
+                 "id": "bb64b2e0-c628-42fb-8087-b575daf62fd7",
+                 "type": "giveAbilityBlock",
+                 "data": {
+                  "type": "feat",
+                  "abilityBlockId": 23144
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "3a9c01d4-2b58-4db8-b275-5e55d96e9fc0",
+          "type": "CUSTOM",
+          "title": "Dual Gate",
+          "description": "Your kinetic gate is a harmonious conduit between two planes, allowing you to combine their elements to give you a versatile set of abilities. Select two elements to be your kinetic elements. Then, select two 1st-level impulse feats, one with the trait of the first element and one with the trait of the other.",
+          "operations": [
+           {
+            "id": "1be0c00f-605e-4e4b-870c-c507703bc2a6",
+            "type": "select",
+            "data": {
+             "title": "",
+             "modeType": "PREDEFINED",
+             "optionType": "CUSTOM",
+             "optionsPredefined": [
+              {
+               "id": "6e8698a7-9a5b-4074-b2d2-280de02c468f",
+               "type": "CUSTOM",
+               "title": "First Kinetic Element",
+               "description": "Choose an impulse feat that corresponds with your selected element.",
+               "operations": [
+                {
+                 "id": "ee61efa8-6fc2-477f-bd25-03e7fbb4b332",
+                 "type": "select",
+                 "data": {
+                  "title": "First Element",
+                  "modeType": "PREDEFINED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [
+                   {
+                    "id": "40711cbb-2899-46b8-ae8b-0147d751f0ec",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "17b33f13-bf5b-4dd5-8388-3234af9ff9ea",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23146
+                     }
+                    }
+                   },
+                   {
+                    "id": "63c32000-00e6-4bc8-a332-45cb00a16fb1",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "35d88109-1395-407e-862a-9daa842c9abd",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23147
+                     }
+                    }
+                   },
+                   {
+                    "id": "798aed45-526b-44c1-9396-93e2fdc33f34",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "6a7482b5-f433-4cda-ab77-e757e09a4f13",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23148
+                     }
+                    }
+                   },
+                   {
+                    "id": "5a421e6d-f9a7-426a-8d72-eec56ea0c9e2",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "c421ad28-ea9b-4988-9ec7-fb3c3671e978",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23149
+                     }
+                    }
+                   },
+                   {
+                    "id": "22340065-6839-451c-af03-c01595a466a0",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "34aeedd2-3465-4df5-8dca-4edc9e2320fd",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23150
+                     }
+                    }
+                   },
+                   {
+                    "id": "363f7f75-0813-4f35-98f9-e395b983da1e",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "397eba49-ecb0-44a7-9a3a-c7cfde50860b",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23151
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                {
+                 "id": "6804300e-dcb4-4546-873a-01689b0a7bab",
+                 "type": "select",
+                 "data": {
+                  "title": "First Element Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "80625a7f-dc23-47dd-8756-2535b95c4905",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Kineticist",
+                    "Impulse"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           },
+           {
+            "id": "84e62fcd-6a35-4a99-aae8-e237bfc428cb",
+            "type": "select",
+            "data": {
+             "title": "",
+             "modeType": "PREDEFINED",
+             "optionType": "CUSTOM",
+             "optionsPredefined": [
+              {
+               "id": "e96ae2c2-cd08-41e4-9e07-6606dbc4b01d",
+               "type": "CUSTOM",
+               "title": "Second Kinetic Element",
+               "description": "Choose an impulse feat that corresponds with your selected element.",
+               "operations": [
+                {
+                 "id": "edc2c823-7d68-4a53-819b-8ef91793a1a3",
+                 "type": "select",
+                 "data": {
+                  "title": "Second Element",
+                  "modeType": "PREDEFINED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [
+                   {
+                    "id": "6e94ba41-1626-422e-995b-88cb631ca355",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "3a2d3da7-061b-439e-acfd-a9b3046f262e",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23146
+                     }
+                    }
+                   },
+                   {
+                    "id": "fbd45d7d-a2cb-4d14-a9d3-b977dca58653",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "3ffb71bf-a03b-40e8-854b-1c77722a070d",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23147
+                     }
+                    }
+                   },
+                   {
+                    "id": "52d9368f-92e1-4bc1-91cc-382b332d1314",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "046da925-d282-4f0e-b8d1-896ce1b87bfa",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23148
+                     }
+                    }
+                   },
+                   {
+                    "id": "ebd5b3e7-87fc-47af-9ed9-70a737f1412e",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "ade2f6da-6d63-46c5-8bc9-3d26da3cff07",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23149
+                     }
+                    }
+                   },
+                   {
+                    "id": "06856dc6-07b8-46f9-8833-82c9231fa225",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "d7324f3b-e255-4e27-aee2-a62f903ec123",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23150
+                     }
+                    }
+                   },
+                   {
+                    "id": "22c8f7ec-8727-42a9-9277-eed94c7aad9a",
+                    "type": "ABILITY_BLOCK",
+                    "operation": {
+                     "id": "c07f38de-b45f-4870-950b-61eedd0b2597",
+                     "type": "giveAbilityBlock",
+                     "data": {
+                      "type": "feat",
+                      "abilityBlockId": 23151
+                     }
+                    }
+                   }
+                  ]
+                 }
+                },
+                {
+                 "id": "a9c33961-84bd-4ab5-85f8-2ba392d1dd9f",
+                 "type": "select",
+                 "data": {
+                  "title": "Second Element Impulse Feat",
+                  "modeType": "FILTERED",
+                  "optionType": "ABILITY_BLOCK",
+                  "optionsPredefined": [],
+                  "optionsFilters": {
+                   "id": "389af93a-f7c0-427d-a57c-0f5bd9d0381b",
+                   "type": "ABILITY_BLOCK",
+                   "level": {
+                    "min": 1,
+                    "max": 1
+                   },
+                   "traits": [
+                    "Kineticist",
+                    "Impulse"
+                   ],
+                   "abilityBlockType": "feat"
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Kinetic Gate",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "As a kineticist, you've awakened or opened a kinetic gate, a supernatural conduit within your body that can channel elemental forces straight from the elemental planes. You can choose either a single gate (one element) or dual gate (two elements) at 1st level.  \n  \nWhen selecting an element for your kinetic gate, you can pick from six elements—air, earth, fire, metal, water, and wood. Elements you can channel are referred to as your kinetic elements. Your kinetic elements function even in environments where they normally wouldn't. For example, you could use fire actions underwater even though that's normally not possible, and you could create air in a vacuum.  \n  \nYour kinetic gate gives you impulse feats, magical actions that let you shape and control your elements in awesome ways. You can select more impulse feats using your kineticist class feats, as described under Impulses. At higher levels, the gate's threshold class feature gives you more impulse feats and lets you choose whether to improve with one element or access new kinetic elements.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
+       "book": "Rage of Elements",
+       "page": "13"
+      }
+     },
+     "traits": [
+      2533
+     ],
+     "content_source_id": 15,
+     "version": null,
+     "uuid": 5534213181418424,
+     "availability": null,
+     "search_tsv": "'1st':45B 'access':174B 'action':97B,122B 'air':61B,110B 'awaken':8B 'awesom':132B 'bodi':19B 'channel':22B,71B 'choos':32B,166B 'class':143B,156B 'conduit':16B 'control':128B 'could':94B,108B 'creat':109B 'describ':146B 'dual':40B 'earth':62B 'either':33B 'element':23B,28B,38B,43B,50B,60B,68B,78B,81B,130B,172B,177B 'environ':85B 'even':83B,99B 'exampl':92B 'feat':120B,139B,144B,162B 'featur':157B 'fire':63B,96B 'forc':24B 'function':82B 'gate':2A,13B,36B,41B,54B,116B,153B 'give':117B,158B 'higher':150B 'improv':169B 'impuls':119B,138B,148B,161B 'kinet':1A,12B,53B,77B,80B,115B,176B 'kineticist':5B,142B 'let':124B,164B 'level':46B,151B 'magic':121B 'metal':64B 'new':175B 'normal':88B,103B 'one':37B,171B 'open':10B 'pick':57B 'plane':29B 'possibl':105B 'refer':73B 'select':48B,136B 'shape':126B 'singl':35B 'six':59B 'straight':25B 'supernatur':15B 'though':100B 'threshold':155B 'two':42B 'underwat':98B 'use':95B,140B 'vacuum':113B 've':7B 'water':65B 'way':133B 'whether':167B 'within':17B 'wood':67B 'wouldn':89B"
+    }
+   ],
+   "physicalFeatures": [
+    {
+     "id": 20771,
+     "operations": [
+      {
+       "id": "4a54cb82-df74-402f-bf79-7a361f0b9aaa",
+       "type": "giveItem",
+       "data": {
+        "itemId": 6796
+       }
+      }
+     ],
+     "name": "Clan Dagger",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You get one [clan dagger](link_item_6796) for free, as it was given to you at birth. Selling this clan dagger is a terrible taboo and earns you the disdain of other dwarves.",
+     "special": "",
+     "type": "physical-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=368",
+       "book": "Player Core",
+       "page": "277"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5509761219133077,
+     "availability": null,
+     "search_tsv": "'6796':10B 'birth':20B 'clan':1A,6B,23B 'dagger':2A,7B,24B 'disdain':33B 'dwarv':36B 'earn':30B 'free':12B 'get':4B 'given':16B 'item':9B 'link':8B 'one':5B 'sell':21B 'taboo':28B 'terribl':27B"
+    }
+   ],
+   "heritages": [
+    {
+     "id": 20735,
+     "operations": [
+      {
+       "id": "2f1710dd-1e55-4072-9791-234e78c7fbdc",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, {{level/2}}"
+       }
+      },
+      {
+       "id": "4fba7c1b-d407-4780-a532-1e016a95f9c0",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, 1"
+       }
+      }
+     ],
+     "name": "Forge Dwarf",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You have a remarkable adaptation to hot environments. This grants you fire resistance equal to half your level (minimum 1), and you treat environmental heat effects as if they were one step less extreme (incredible heat becomes extreme, extreme heat becomes severe, and so on).",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=236",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "Resistance",
+         "type": "fire",
+         "value": "max(1,floor(@actor.level/2))"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6102704002216412,
+     "availability": null,
+     "search_tsv": "'1':22B 'adapt':7B 'becom':39B,43B 'dwarf':2A 'effect':28B 'environ':10B 'environment':26B 'equal':16B 'extrem':36B,40B,41B 'fire':14B 'forg':1A 'grant':12B 'half':18B 'heat':27B,38B,42B 'hot':9B 'incred':37B 'less':35B 'level':20B 'minimum':21B 'one':33B 'remark':6B 'resist':15B 'sever':44B 'step':34B 'treat':25B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1467,
+    "name": "Dwarf",
+    "description": "This indicates content from the dwarf ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=584",
+      "book": "Player Core",
+      "page": "455"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 7327654871424708,
+    "search_tsv": "'ancestri':8B 'content':4B 'dwarf':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "DWARVEN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [],
+   "innate": [],
+   "sources": []
+  },
+  "spell_sources": [],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 20,
+     "value": 20
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 22,
+  "ac": 14,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [
+    "Fire  1",
+    "Fire  1"
+   ],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+9",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_WARFARE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "9",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": -1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "KINETICIST"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "DWARF"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "WARRIOR"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "FORGE DWARF"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "INTIMIDATING GLARE",
+      "DWARVEN DOUGHTINESS",
+      "ELEMENTAL BLAST",
+      "BASE KINESIS",
+      "CHANNEL ELEMENTS",
+      "FLYING FLAME",
+      "SCORCHING COLUMN",
+      "KINETIC ELEMENT (FIRE)",
+      "IMPULSE JUNCTION (FIRE)",
+      "WEAPON INFUSION"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "DWARVEN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "KINETICIST",
+      "HUMANOID",
+      "DWARF"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "IMPULSES",
+      "KINETIC AURA",
+      "KINETIC GATE",
+      "KINETICIST FEAT"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLAN DAGGER"
+     ]
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CLAN DAGGER"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "38"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "4"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "764"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20735"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20267",
+      "20090",
+      "21757",
+      "21758",
+      "21780",
+      "21430",
+      "21497",
+      "23148",
+      "23141",
+      "21530"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "83"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "21717",
+      "23036",
+      "22885",
+      "21797",
+      "21722"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "20771"
+     ]
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "6796"
+     ]
+    },
+    "TRAIT_CLASS_KINETICIST_IDS": {
+     "name": "TRAIT_CLASS_KINETICIST_IDS",
+     "type": "num",
+     "value": 2533
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_DWARF_IDS": {
+     "name": "TRAIT_ANCESTRY_DWARF_IDS",
+     "type": "num",
+     "value": 1467
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

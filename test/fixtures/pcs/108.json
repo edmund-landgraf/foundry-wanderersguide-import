@@ -1,0 +1,3842 @@
+{
+ "version": 4,
+ "character": {
+  "id": 108,
+  "name": "Corvin Blackpowder",
+  "level": 4,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": [
+    {
+     "id": "c3f48ca1-21ce-4bf2-a659-bba375f87b0b",
+     "item": {
+      "id": 13810,
+      "name": "Arquebus",
+      "bulk": "2",
+      "level": 0,
+      "rarity": "UNCOMMON",
+      "description": "**Ammunition** [Firearm Ammunition](link_item_13504)\n\n* * *\n\nThis is a long rifle that offers more range than the average firearm, though the long barrel and ferocious kickback make the weapon particularly unsteady unless a [tripod](link_item_13501) or other stand is used to stabilize it.",
+      "group": "WEAPON",
+      "hands": "2",
+      "size": "MEDIUM",
+      "craft_requirements": "",
+      "usage": "",
+      "meta_data": {
+       "bulk": {},
+       "group": "firearm",
+       "range": 150,
+       "runes": {
+        "property": []
+       },
+       "damage": {
+        "die": "d8",
+        "dice": 1,
+        "extra": "",
+        "damageType": "piercing"
+       },
+       "hp_max": 20,
+       "reload": "1",
+       "source": {
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=574",
+        "book": "Guns & Gears",
+        "page": "151"
+       },
+       "charges": {},
+       "foundry": {},
+       "category": "martial",
+       "hardness": 5,
+       "material": {},
+       "quantity": 1,
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {
+        "grade": null,
+        "slots": [],
+        "capacity": ""
+       },
+       "unselectable": false,
+       "broken_threshold": 10,
+       "hp": 20
+      },
+      "operations": [],
+      "content_source_id": 17,
+      "version": "1.0",
+      "uuid": 2734336763279326,
+      "price": {
+       "gp": 8
+      },
+      "traits": [
+       3073,
+       1670,
+       2565
+      ],
+      "availability": null,
+      "search_tsv": "'13501':38B '13504':7B 'ammunit':2B,4B 'arquebus':1A 'averag':19B 'barrel':24B 'feroci':26B 'firearm':3B,20B 'item':6B,37B 'kickback':27B 'link':5B,36B 'long':11B,23B 'make':28B 'offer':14B 'particular':31B 'rang':16B 'rifl':12B 'stabil':45B 'stand':41B 'though':21B 'tripod':35B 'unless':33B 'unsteadi':32B 'use':43B 'weapon':30B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    },
+    {
+     "id": "bca65a84-9927-480b-b77c-053e5a10364f",
+     "item": {
+      "id": 7068,
+      "name": "Leather Armor",
+      "bulk": "1",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "A mix of flexible and molded boiled leather, a suit of this type of armor provides some protection with maximum flexibility.",
+      "group": "ARMOR",
+      "hands": null,
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "worn",
+      "meta_data": {
+       "hp": 0,
+       "bulk": {},
+       "group": "leather",
+       "runes": {
+        "potency": 0,
+        "property": []
+       },
+       "damage": {
+        "die": "",
+        "dice": 1,
+        "extra": "",
+        "damageType": ""
+       },
+       "hp_max": 0,
+       "source": {
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=41",
+        "book": "Player Core",
+        "page": "273"
+       },
+       "charges": {},
+       "dex_cap": 4,
+       "foundry": {
+        "items": [],
+        "rules": [],
+        "container_id": null
+       },
+       "ac_bonus": 1,
+       "category": "light",
+       "hardness": 0,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "strength": 0,
+       "base_item": "leather-armor",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "check_penalty": -1,
+       "speed_penalty": 0,
+       "broken_threshold": 0
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 2248562374661757,
+      "price": {
+       "gp": 2
+      },
+      "traits": [],
+      "availability": null,
+      "search_tsv": "'armor':2A,17B 'boil':9B 'flexibl':6B,23B 'leather':1A,10B 'maximum':22B 'mix':4B 'mold':8B 'protect':20B 'provid':18B 'suit':12B 'type':15B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    }
+   ]
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 4,
+    "name": "Dwarf",
+    "rarity": "COMMON",
+    "description": "> _Dwarves are a short, stocky people who are often stubborn, fierce, and devoted._\n\nDwarves have a well-earned reputation as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring. While trust from a dwarf is hard-won, once gained it is as strong as iron.\n\nIf you want to play a character who is as hard as nails, a stubborn and unrelenting adventurer, with a mix of rugged toughness and deep wisdom, you should play a dwarf.",
+    "trait_id": 1467,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-dwarf-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 20
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 83
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Gnomish\",\n  \"Goblin\",\n  \"Jotun\",\n  \"Orcish\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "802db98f-dfe6-4dac-b370-650edb781046",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "physical-feature",
+       "abilityBlockId": 20771
+      }
+     },
+     {
+      "id": "1cfee0a2-58bd-41d0-9b56-6b1ec041198a",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 518845481186385,
+    "deprecated": null,
+    "search_tsv": "'adventur':93B 'also':30B 'artisanship':38B 'care':58B 'charact':82B 'clannish':47B 'deep':101B 'deepli':36B 'devoted._':14B 'dwarf':1A,63B,107B 'dwarv':2B,15B 'earn':20B 'famili':53B 'fierc':12B 'friend':51B 'gain':69B 'hard':66B,86B 'hard-won':65B 'iron':75B 'mix':96B 'nail':88B 'often':10B 'peopl':7B,27B 'play':80B,105B 'reput':21B 'rug':98B 'seem':44B 'short':5B 'stern':26B 'stocki':6B 'stoic':24B 'stranger':41B 'strong':73B 'stubborn':11B,90B 'tough':99B 'trust':60B 'unbridl':33B 'unrel':92B 'untrust':45B 'valu':37B 'want':78B 'warm':56B 'well':19B 'well-earn':18B 'wisdom':102B 'won':67B 'zeal':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "book": "Player Core",
+      "page": "42"
+     }
+    }
+   },
+   "background": {
+    "id": 733,
+    "name": "Bounty Hunter",
+    "rarity": "COMMON",
+    "description": "> _Bringing in lawbreakers lined your pockets. Maybe you had an altruistic motive and sought to bring in criminals to make the streets safer, or maybe the coin was motivation enough. Your techniques for hunting down criminals transfer easily to the life of an adventurer._\n\nChoose two attribute boosts. One must be to **Strength** or **Wisdom**, and one is a free attribute boost.\n\nYou're trained in the Survival skill, and the Legal Lore skill. You gain the [Experienced Tracker](link_feat_20128) skill feat.",
+    "operations": [
+     {
+      "id": "947b85ab-b4d4-44ad-ad20-a3bffbc4d66c",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "645be254-36d2-4b5f-af3b-65a3242fe152",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "728521da-69cc-475c-9b0d-53a73cca9fda",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "a06cc2f9-0789-49ca-80b5-1dcdf68b3ada",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "db0f84a9-30c1-4832-afc5-467ae6272f51",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_WIS",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "c6e48da1-3d90-4719-bfd9-bc77bf1faa27",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "2ae44f50-feb0-4b7f-9fcf-6421fcc830b6",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "5663f209-96f9-4174-b8f3-517b721e080b",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "ffd0db8c-822e-4b7b-8fc5-1ec319bfdd97",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_SURVIVAL",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "7de9a455-41ee-4f63-8543-f2c3a535acbb",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_LEGAL",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     },
+     {
+      "id": "b4eccd77-b498-453f-aaa3-23688e4094d4",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20128
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 5500405731602402,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20128':84B 'adventurer._':46B 'altruist':13B 'attribut':49B,63B 'boost':50B,64B 'bounti':1A 'bring':3B,18B 'choos':47B 'coin':29B 'crimin':20B,38B 'easili':40B 'enough':32B 'experienc':80B 'feat':83B,86B 'free':62B 'gain':78B 'hunt':36B 'hunter':2A 'lawbreak':5B 'legal':74B 'life':43B 'line':6B 'link':82B 'lore':75B 'make':22B 'mayb':9B,27B 'motiv':14B,31B 'must':52B 'one':51B,59B 'pocket':8B 're':66B 'safer':25B 'skill':71B,76B,85B 'sought':16B 'street':24B 'strength':55B 'surviv':70B 'techniqu':34B 'tracker':81B 'train':67B 'transfer':39B 'two':48B 'wisdom':57B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=414",
+      "book": "Player Core",
+      "page": "85"
+     }
+    }
+   },
+   "class": {
+    "id": 62,
+    "name": "Gunslinger",
+    "rarity": "UNCOMMON",
+    "description": "> _While some fear projectile weapons, you savor the searing flash, wild kick, and cloying smoke that accompanies a gunshot, or snap of the cable and telltale thunk of your crossbow just before your bolt finds purchase. Ready to draw a bead on an enemy at every turn, you rely on your reflexes, steady hand, and knowledge of your weapons to riddle your foes with holes._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou strike from range with your firearms, seeking to defeat your opponents before they can pose a true threat. Depending on your choice of weapon, you might prefer to strike your opponent from a hidden position before they ever realize you're there, dash through a frenzied melee with pistols blazing, or glide effortlessly across the battlefield, waiting for the perfect moment to end the conflict with a single, well-placed shot.\n\n### **During Social Encounters…**\n\nYou have a keen eye and can see things coming from farther than most. You might not be the life of the party, but your companions know to pay attention when your subtle nod or concerned grunt indicates that something's amiss.\n\n### **While Exploring…**\n\nYou scout the group's position for incoming threats and help search for secret doors and hidden passages, keeping a weather eye out for unexpected threats.\n\n### **In Downtime…**\n\nYou might craft ammunition or keep your complex weapons clean and maintained, and you might look for work that matches your unique talents, such as working as a blacksmith, engineer, or part of the local watch. You might wander from town to town, or stay put for a spell to enjoy the silence that lingers between gunfights.\n\n### **You Might…**\n\n*   Seek out areas of great conflict where your unique choice of weaponry can help build your reputation.\n    \n*   Explore new horizons, trusting your honed senses and deadly weapon to keep you safe.\n    \n*   Demonstrate extensive knowledge about various types of guns and ammunition, along with curiosity about the latest in gun technology.\n    \n\n### **Others Probably…**\n\n*   Assume that since you know how your gun works, you must also understand how to resolve other mechanical challenges.\n    \n*   Underestimate you at first glance, thinking you rely on your gun because you lack any other skills.\n    \n*   Respect your eternal vigilance, unyielding grit, and excellent aim.",
+    "operations": [
+     {
+      "id": "2559fa71-578d-46f2-bc9c-97c8e16eda6f",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "3e1ff7b5-8c6f-4639-9b69-4ec91cb1359f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "d62e057c-cc7a-4e45-abc4-14ca08caaf44",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "b25a6514-7fd9-4d9c-8dd8-7fa9d191f955",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "947e9b98-fc4f-4169-97e5-ad97d178db66",
+      "type": "adjValue",
+      "data": {
+       "variable": "WEAPON_GROUP_CROSSBOW",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "935e7f0d-481b-42a3-95a3-017916ddbf48",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e7216506-7d66-43e2-aaa0-2aa7a5c366fa",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e7013c38-d8cb-43ed-8782-39bafcddf9bb",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "874ce963-a823-4a87-bab3-114599c82c8b",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "aadd8cd2-5e25-435d-ba12-63b66fb83903",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ea5aafe7-eec1-4014-a918-46dcc4d74741",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "16c994f3-8973-4bbc-acd0-e340341bae4f",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_DEX"
+       }
+      }
+     },
+     {
+      "id": "e604ecd1-4df8-4392-9e7e-19334ab8e2e8",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 8
+      }
+     },
+     {
+      "id": "a2775fa4-3235-4778-8bc3-89dd198cac36",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_DEX",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "c59ea6d1-8fc6-4a73-9051-d053acb0eb5e",
+      "type": "adjValue",
+      "data": {
+       "variable": "WEAPON_GROUP_FIREARM",
+       "value": {
+        "value": "E"
+       }
+      }
+     }
+    ],
+    "trait_id": 3075,
+    "artwork_url": "https://2e.aonprd.com/Images/Classes/Iconic_Nhalmika.png",
+    "content_source_id": 17,
+    "version": "1.0",
+    "uuid": 2720513852506906,
+    "skill_training_base": 3,
+    "deprecated": null,
+    "search_tsv": "'accompani':18B 'across':124B 'aim':373B 'along':318B 'also':340B 'amiss':187B 'ammunit':221B,317B 'area':279B 'assum':329B 'attent':175B 'battlefield':126B 'bead':42B 'blacksmith':246B 'blaze':120B 'bolt':35B 'build':291B 'cabl':25B 'challeng':347B 'choic':92B,286B 'clean':227B 'cloy':15B 'combat':68B 'come':155B 'companion':171B 'complex':225B 'concern':181B 'conflict':135B,282B 'craft':220B 'crossbow':31B 'curios':320B 'dash':113B 'dead':302B 'defeat':79B 'demonstr':308B 'depend':89B 'door':204B 'downtim':217B 'draw':40B 'effortless':123B 'encount':69B,145B 'end':133B 'enemi':45B 'engin':247B 'enjoy':268B 'etern':367B 'ever':108B 'everi':47B 'excel':372B 'explor':189B,294B 'extens':309B 'eye':150B,211B 'farther':157B 'fear':4B 'find':36B 'firearm':76B 'first':351B 'flash':11B 'foe':64B 'frenzi':116B 'glanc':352B 'glide':122B 'great':281B 'grit':370B 'group':193B 'grunt':182B 'gun':315B,325B,336B,358B 'gunfight':274B 'gunshot':20B 'gunsling':1A 'hand':55B 'help':200B,290B 'hidden':104B,206B 'holes._':66B 'hone':299B 'horizon':296B 'incom':197B 'indic':183B 'keen':149B 'keep':208B,223B,305B 'kick':13B 'know':172B,333B 'knowledg':57B,310B 'lack':361B 'latest':323B 'life':165B 'linger':272B 'local':252B 'look':233B 'maintain':229B 'match':237B 'mechan':346B 'mele':117B 'might':96B,161B,219B,232B,255B,276B 'moment':131B 'must':339B 'new':295B 'nod':179B 'oppon':81B,101B 'other':327B 'part':249B 'parti':168B 'passag':207B 'pay':174B 'perfect':130B 'pistol':119B 'place':141B 'pose':85B 'posit':105B,195B 'prefer':97B 'probabl':328B 'projectil':5B 'purchas':37B 'put':263B 'rang':73B 're':111B 'readi':38B 'realiz':109B 'reflex':53B 'reli':50B,355B 'reput':293B 'resolv':344B 'respect':365B 'riddl':62B 'safe':307B 'savor':8B 'scout':191B 'sear':10B 'search':201B 'secret':203B 'see':153B 'seek':77B,277B 'sens':300B 'shot':142B 'silenc':270B 'sinc':331B 'singl':138B 'skill':364B 'smoke':16B 'snap':22B 'social':144B 'someth':185B 'spell':266B 'stay':262B 'steadi':54B 'strike':71B,99B 'subtl':178B 'talent':240B 'technolog':326B 'telltal':27B 'thing':154B 'think':353B 'threat':88B,198B,215B 'thunk':28B 'town':258B,260B 'true':87B 'trust':297B 'turn':48B 'type':313B 'underestim':348B 'understand':341B 'unexpect':214B 'uniqu':239B,285B 'unyield':369B 'various':312B 'vigil':368B 'wait':127B 'wander':256B 'watch':253B 'weapon':6B,60B,94B,226B,303B 'weaponri':288B 'weather':210B 'well':140B 'well-plac':139B 'wild':12B 'work':235B,243B,337B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=73",
+      "book": "Guns & Gears",
+      "page": "105"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    17
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_DEX",
+    "background_947b85ab-b4d4-44ad-ad20-a3bffbc4d66c": "728521da-69cc-475c-9b0d-53a73cca9fda",
+    "background_2ae44f50-feb0-4b7f-9fcf-6421fcc830b6": "ATTRIBUTE_DEX",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ACROBATICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_ATHLETICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_STEALTH",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20748",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "28371",
+    "class-feature-24739_d8a96708-8b41-4b74-9be1-f8d42087ae1f": "ATTRIBUTE_DEX",
+    "class-feature-24739_18a7bfa6-6d55-46d5-a176-1a29706aa8ed": "ATTRIBUTE_WIS",
+    "class-feature-24739_b134d898-27fa-45b3-b39f-3711d2e028f0": "ATTRIBUTE_CON",
+    "class-feature-24739_452a7c14-44b7-4773-80c7-649e8b3359ed": "ATTRIBUTE_STR",
+    "class-feature-26372_d3e491cb-44e3-42cb-96da-5f99dbb4f15d": "26637",
+    "class-feature-26373_5b8bb778-c148-400a-9d12-86b16deaa883": "26641",
+    "class-feature-24729_31e223e3-4b63-4f21-aa96-ffcf2956730d": "19919",
+    "class-feature-24753_bb93bb00-2237-4303-b6ff-a34d7378a1a1": "19873",
+    "class-feature-24745_eee1a6ca-3343-46d2-9ef9-07aa5d22eba1": "SKILL_SURVIVAL",
+    "class-feature-24729_31e223e3-4b63-4f21-aa96-ffcf2956730d_19919_1e323240-f76f-42e9-bf07-7339bdab53a5": "863dbb98-9411-41f0-82c2-5bb7dfcaf57d",
+    "class-feature-24753_bb93bb00-2237-4303-b6ff-a34d7378a1a1_19873_b90c4985-266e-492a-8c82-08a51469bbe0": "SKILL_LORE_LEGAL",
+    "class-feature-26943_e58e45f3-622d-4a3f-8496-c5bda38fb726": "26804",
+    "class-feature-26943_e58e45f3-622d-4a3f-8496-c5bda38fb726_26804_b11bbf86-f1d2-4b39-a109-51b249839912": "SKILL_INTIMIDATION"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 19873,
+     "operations": [
+      {
+       "id": "04bafa6e-f452-4fbe-b2ef-356e41b48d48",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "ee786c86-da99-4015-bac4-e0dabcce3f90",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 7
+          },
+          "operator": "LESS_THAN",
+          "value": 3
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "0b0cd11e-9465-4b5c-8d8d-1104d7818960",
+          "type": "select",
+          "data": {
+           "title": "Select a Lore",
+           "modeType": "FILTERED",
+           "optionType": "ADJ_VALUE",
+           "optionsPredefined": [],
+           "optionsFilters": {
+            "id": "bace8a8e-b9e4-40b5-806b-5b3683db1a3a",
+            "type": "ADJ_VALUE",
+            "group": "ADD-LORE",
+            "value": {
+             "value": "T"
+            }
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "11c0c20f-e5ed-468c-99c2-8cf6a1ee7315",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "94996a09-c069-498c-9864-849568811f51",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 20
+          },
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 3
+         },
+         {
+          "id": "7d67dd4d-a056-4014-af5a-a885000c2ecc",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 20
+          },
+          "operator": "LESS_THAN",
+          "value": 7
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "b90c4985-266e-492a-8c82-08a51469bbe0",
+          "type": "select",
+          "data": {
+           "title": "Select a Lore",
+           "modeType": "FILTERED",
+           "optionType": "ADJ_VALUE",
+           "optionsPredefined": [],
+           "optionsFilters": {
+            "id": "c3e6585c-70bf-4436-8227-ad82fae8a5b2",
+            "type": "ADJ_VALUE",
+            "group": "ADD-LORE",
+            "value": {
+             "value": "E"
+            }
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "53f0ab89-d2f6-4f9d-ac14-a26468285c77",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "0b5d2101-30db-43f8-8f90-e1fbd55e258c",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 20
+          },
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 7
+         },
+         {
+          "id": "888d81b7-f759-45c1-9384-9e4566c0391e",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 20
+          },
+          "operator": "LESS_THAN",
+          "value": 15
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "8a4c45cc-6bad-49f9-8d80-3f1a8a1c3a86",
+          "type": "select",
+          "data": {
+           "title": "Select a Lore",
+           "modeType": "FILTERED",
+           "optionType": "ADJ_VALUE",
+           "optionsPredefined": [],
+           "optionsFilters": {
+            "id": "cf956383-138e-4d48-ab26-3db89c5b9994",
+            "type": "ADJ_VALUE",
+            "group": "ADD-LORE",
+            "value": {
+             "value": "M"
+            }
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "4201d69b-bf7a-4bbe-a363-0b2efee11d2c",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "1f062df7-cbe1-410a-93a1-c2e98ff8e674",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 20
+          },
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 15
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "f42500f7-2bfb-4753-a26c-d9e94f888d00",
+          "type": "select",
+          "data": {
+           "title": "Select a Lore",
+           "modeType": "FILTERED",
+           "optionType": "ADJ_VALUE",
+           "optionsPredefined": [],
+           "optionsFilters": {
+            "id": "0b8dc44e-9c8f-48b9-84a0-362a46a63f45",
+            "type": "ADJ_VALUE",
+            "group": "ADD-LORE",
+            "value": {
+             "value": "L"
+            }
+           }
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Additional Lore",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your knowledge has expanded to encompass a new field. Choose a Lore skill subcategory. You become trained in it. At 3rd, 7th, and 15th levels, you gain an additional skill increase you can apply only to the chosen Lore subcategory.",
+     "special": "You can select this feat more than once. Each time you must select a new subcategory of Lore and you gain the additional skill increases to that subcategory for the listed levels.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5114",
+       "book": "Player Core",
+       "page": "252"
+      },
+      "foundry": {
+       "rules": []
+      },
+      "canSelectMultipleTimes": true,
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3817590891921054,
+     "availability": null,
+     "search_tsv": "'15th':26B '3rd':23B '7th':24B 'addit':1A,31B 'appli':36B 'becom':18B 'choos':12B 'chosen':40B 'encompass':8B 'expand':6B 'field':11B 'gain':29B 'increas':33B 'knowledg':4B 'level':27B 'lore':2A,14B,41B 'new':10B 'skill':15B,32B 'subcategori':16B,42B 'train':19B"
+    },
+    {
+     "id": 19919,
+     "operations": [
+      {
+       "id": "1e323240-f76f-42e9-bf07-7339bdab53a5",
+       "type": "select",
+       "data": {
+        "title": "Select a Skill",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "99761770-29a1-4aa0-8f0d-40323ea438e5",
+          "type": "CUSTOM",
+          "title": "Acrobatics",
+          "description": "",
+          "operations": [
+           {
+            "id": "f509919e-7aa4-410c-a4c7-78bb0f70b144",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ACROBATICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "34bb4632-2f77-4a4e-8b38-99fa19386d0f",
+          "type": "CUSTOM",
+          "title": "Arcana",
+          "description": "",
+          "operations": [
+           {
+            "id": "77a34af3-d033-45e9-8281-062228a152b0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ARCANA",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "863dbb98-9411-41f0-82c2-5bb7dfcaf57d",
+          "type": "CUSTOM",
+          "title": "Athletics",
+          "description": "",
+          "operations": [
+           {
+            "id": "a9c48d22-c6d1-43e1-b8af-44a91092f4d6",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ATHLETICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "4033d822-4e72-4740-aa40-62990513b1c5",
+          "type": "CUSTOM",
+          "title": "Crafting",
+          "description": "",
+          "operations": [
+           {
+            "id": "b4c113c4-2d6e-4897-8d89-1773e6a07fb5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_CRAFTING",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "86628e99-4646-414c-b082-b346f609637d",
+          "type": "CUSTOM",
+          "title": "Deception",
+          "description": "",
+          "operations": [
+           {
+            "id": "17677a1d-8791-41e3-b5cf-5e19e8168530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DECEPTION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "31259bc7-b137-4b5b-9193-07f96a3b3377",
+          "type": "CUSTOM",
+          "title": "Diplomacy",
+          "description": "",
+          "operations": [
+           {
+            "id": "9885abf6-e68b-45e9-a8ad-ea4a725c9b61",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DIPLOMACY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "3b97e9d5-6276-491b-8b55-a962cab38024",
+          "type": "CUSTOM",
+          "title": "Intimidation",
+          "description": "",
+          "operations": [
+           {
+            "id": "4a6a3190-ba4d-4e6a-972a-b736fd16a018",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_INTIMIDATION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cb8cb834-52e7-45d3-9891-a623f1412aa0",
+          "type": "CUSTOM",
+          "title": "Medicine",
+          "description": "",
+          "operations": [
+           {
+            "id": "a323c65f-2122-42d1-ada3-ed7eb0821c5e",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_MEDICINE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "904b4089-5c8a-4d67-8467-680d849747bd",
+          "type": "CUSTOM",
+          "title": "Nature",
+          "description": "",
+          "operations": [
+           {
+            "id": "db4f3d09-c0f7-4728-ab5e-733c9edb1530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_NATURE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "ebdadff0-1dcc-4c37-a4a1-a7309a10debe",
+          "type": "CUSTOM",
+          "title": "Occultism",
+          "description": "",
+          "operations": [
+           {
+            "id": "a710604a-4cca-48ac-bf4c-3c2ee49e510b",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_OCCULTISM",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cc15e4f6-b604-4ae9-a678-86d97f86a879",
+          "type": "CUSTOM",
+          "title": "Performance",
+          "description": "",
+          "operations": [
+           {
+            "id": "d7583963-4229-4cad-8d3f-763b86cdd554",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_PERFORMANCE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "2ef947d9-a5a6-4694-80da-597b32dfbd90",
+          "type": "CUSTOM",
+          "title": "Religion",
+          "description": "",
+          "operations": [
+           {
+            "id": "de8c2052-9948-488c-a349-0c95813382fe",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_RELIGION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "055a403e-8fd3-4ac8-98e2-e0ebe3117ca8",
+          "type": "CUSTOM",
+          "title": "Society",
+          "description": "",
+          "operations": [
+           {
+            "id": "a84188f5-ae4a-4297-9d4e-184ddebf6128",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SOCIETY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "553d6796-7b71-4f2b-b938-9bb0ecac2258",
+          "type": "CUSTOM",
+          "title": "Stealth",
+          "description": "",
+          "operations": [
+           {
+            "id": "66e6c85e-a01a-4e52-bdbc-706b509c3e16",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_STEALTH",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "0f84226c-2133-4a27-8f93-3e5191241ce7",
+          "type": "CUSTOM",
+          "title": "Survival",
+          "description": "",
+          "operations": [
+           {
+            "id": "aefa8688-982f-4fd5-8c77-8721b37016f5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SURVIVAL",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "db3acf4c-3903-478d-a2ac-3ca7fa1e729b",
+          "type": "CUSTOM",
+          "title": "Thievery",
+          "description": "",
+          "operations": [
+           {
+            "id": "420820f4-44c4-40f2-9d8d-184a1fb9acf0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_THIEVERY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "dd462888-a8f8-4909-9e73-ffd6e329e751",
+          "type": "CUSTOM",
+          "title": "Lore",
+          "description": "",
+          "operations": []
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Assurance",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in at least one skill"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Even in the worst circumstances, you can perform basic tasks. Choose a skill you're trained in. You can forgo rolling a skill check for that skill to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers).\n\n(⇧Trained: {{12+level}})\n\n(⇧Expert: {{14+level}})\n\n(⇧Master: {{16+level}})\n\n(⇧Legendary: {{18+level}})",
+     "special": "You can select this feat multiple times. Each time, choose a different skill and gain the benefits for that skill.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5121",
+       "book": "Player Core",
+       "page": "252"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "assurance",
+         "prompt": "PF2E.SpecificRule.Prompt.Skill",
+         "choices": [
+          {
+           "label": "PF2E.SkillAcr",
+           "value": "acrobatics"
+          },
+          {
+           "label": "PF2E.SkillArc",
+           "value": "arcana"
+          },
+          {
+           "label": "PF2E.SkillAth",
+           "value": "athletics"
+          },
+          {
+           "label": "PF2E.SkillCra",
+           "value": "crafting"
+          },
+          {
+           "label": "PF2E.SkillDec",
+           "value": "deception"
+          },
+          {
+           "label": "PF2E.SkillDip",
+           "value": "diplomacy"
+          },
+          {
+           "label": "PF2E.SkillItm",
+           "value": "intimidation"
+          },
+          {
+           "label": "PF2E.SkillMed",
+           "value": "medicine"
+          },
+          {
+           "label": "PF2E.SkillNat",
+           "value": "nature"
+          },
+          {
+           "label": "PF2E.SkillOcc",
+           "value": "occultism"
+          },
+          {
+           "label": "PF2E.SkillPrf",
+           "value": "performance"
+          },
+          {
+           "label": "PF2E.SkillRel",
+           "value": "religion"
+          },
+          {
+           "label": "PF2E.SkillSoc",
+           "value": "society"
+          },
+          {
+           "label": "PF2E.SkillSte",
+           "value": "stealth"
+          },
+          {
+           "label": "PF2E.SkillSur",
+           "value": "survival"
+          },
+          {
+           "label": "PF2E.SkillThi",
+           "value": "thievery"
+          },
+          {
+           "label": "PF2E.SkillLore",
+           "value": "lore"
+          }
+         ]
+        },
+        {
+         "key": "SubstituteRoll",
+         "slug": "assurance",
+         "label": "PF2E.SpecificRule.SubstituteRoll.Assurance",
+         "value": 10,
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}"
+        },
+        {
+         "key": "AdjustModifier",
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}",
+         "suppress": true,
+         "predicate": [
+          "substitute:assurance",
+          {
+           "not": "bonus:type:proficiency"
+          }
+         ]
+        }
+       ]
+      },
+      "canSelectMultipleTimes": true,
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1460,
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4918231942996785,
+     "availability": null,
+     "search_tsv": "'10':35B '12':49B '14':52B '16':55B '18':58B 'appli':41B 'assur':1A 'basic':10B 'bonus':38B,44B 'check':25B 'choos':12B 'circumst':6B 'even':2B 'expert':51B 'forgo':21B 'instead':30B 'legendari':57B 'level':50B,53B,56B,59B 'master':54B 'modifi':47B 'penalti':45B 'perform':9B 'profici':37B 're':16B 'receiv':31B 'result':33B 'roll':22B 'skill':14B,24B,28B 'task':11B 'train':17B,48B 'worst':5B"
+    },
+    {
+     "id": 20128,
+     "operations": null,
+     "name": "Experienced Tracker",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Survival"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Tracking is second nature to you, and when necessary you can follow a trail without pause. You can [Track](link_action_19861) while moving at full Speed by taking a –5 penalty to your Survival check. If you're a master in Survival, you don't take the –5 penalty. If you're legendary in Survival, you no longer need to roll a new Survival check every hour when tracking, though you still need to roll whenever there are significant changes in the trail.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5146",
+       "book": "Player Core",
+       "page": "255"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7408979339197677,
+     "availability": null,
+     "search_tsv": "'19861':24B '5':33B,51B 'action':23B 'chang':83B 'check':38B,68B 'everi':69B 'experienc':1A 'follow':14B 'full':28B 'hour':70B 'legendari':56B 'link':22B 'longer':61B 'master':43B 'move':26B 'natur':6B 'necessari':11B 'need':62B,76B 'new':66B 'paus':18B 'penalti':34B,52B 're':41B,55B 'roll':64B,78B 'second':5B 'signific':82B 'speed':29B 'still':75B 'surviv':37B,45B,58B,67B 'take':31B,49B 'though':73B 'track':3B,21B,72B 'tracker':2A 'trail':16B,86B 'whenev':79B 'without':17B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 26637,
+     "operations": [],
+     "name": "Cover Fire",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per round",
+     "cost": "",
+     "trigger": "",
+     "requirements": "You're wielding a loaded firearm or crossbow.",
+     "access": "",
+     "description": "You lay down suppressive fire to protect allies by forcing foes to take cover from your wild attacks. Make a firearm or crossbow [Strike](link_action_19856); the target must decide before you roll your attack whether it will duck out of the way. If the target ducks, it gains a +2 circumstance bonus to AC against your attack, or a +4 circumstance bonus to AC if it has cover. It also takes a –2 circumstance penalty to ranged attack rolls until the end of its next turn. If the target chooses not to duck, you gain a +1 circumstance bonus to your attack roll for that [Strike](link_action_19856).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=8657",
+       "book": "Guns & Gears",
+       "page": "111"
+      }
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 5430462486523714,
+     "availability": null,
+     "search_tsv": "'+1':101B '+2':54B '+4':64B '19856':29B,113B '2':77B 'ac':58B,68B 'action':28B,112B 'alli':10B 'also':74B 'attack':20B,38B,61B,82B,106B 'bonus':56B,66B,103B 'choos':94B 'circumst':55B,65B,78B,102B 'cover':1A,16B,72B 'crossbow':25B 'decid':33B 'duck':42B,50B,97B 'end':86B 'fire':2A,7B 'firearm':23B 'foe':13B 'forc':12B 'gain':52B,99B 'lay':4B 'link':27B,111B 'make':21B 'must':32B 'next':89B 'penalti':79B 'protect':9B 'rang':81B 'roll':36B,83B,107B 'strike':26B,110B 'suppress':6B 'take':15B,75B 'target':31B,49B,93B 'turn':90B 'way':46B 'whether':39B 'wild':19B"
+    },
+    {
+     "id": 26641,
+     "operations": [],
+     "name": "Hit the Dirt!",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "A creature you can see attempts a ranged Strike against you.",
+     "requirements": "",
+     "access": "",
+     "description": "You fling yourself out of harm's way. You [Leap](link_action_19735). Your movement gives you a +2 circumstance bonus to AC against the triggering attack. Regardless of whether or not the triggering attack hits, you land prone after completing your [Leap](link_action_19735).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=8660",
+       "book": "Guns & Gears",
+       "page": "111"
+      }
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 5864522719495195,
+     "availability": null,
+     "search_tsv": "'+2':22B '19735':16B,49B 'ac':26B 'action':15B,48B 'attack':30B,38B 'bonus':24B 'circumst':23B 'complet':44B 'dirt':3A 'fling':5B 'give':19B 'harm':9B 'hit':1A,39B 'land':41B 'leap':13B,46B 'link':14B,47B 'movement':18B 'prone':42B 'regardless':31B 'trigger':29B,37B 'way':11B 'whether':33B"
+    },
+    {
+     "id": 26354,
+     "operations": [],
+     "name": "Into the Fray",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "You roll initiative.",
+     "requirements": "",
+     "access": "",
+     "description": "You know trouble can lurk around every corner, and your hands never stray far from your holsters. You can [Interact](link_action_19733) to draw a one-handed ranged weapon and can then [Interact](link_action_19733) to draw a one-handed melee weapon. As your first action on your first turn, you can [Stride](link_action_19855) as a free action toward an enemy you can perceive. If you can't perceive any enemies or can't end your movement closer to one, you can't use this [Stride](link_action_19855).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=3675",
+       "book": "Guns & Gears",
+       "page": "108"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 4175529590437845,
+     "availability": null,
+     "search_tsv": "'19733':26B,41B '19855':63B,98B 'action':25B,40B,53B,62B,67B,97B 'around':9B 'closer':87B 'corner':11B 'draw':28B,43B 'end':84B 'enemi':70B,80B 'everi':10B 'far':17B 'first':52B,56B 'fray':3A 'free':66B 'hand':14B,32B,47B 'holster':20B 'interact':23B,38B 'know':5B 'link':24B,39B,61B,96B 'lurk':8B 'mele':48B 'movement':86B 'never':15B 'one':31B,46B,89B 'one-hand':30B,45B 'perceiv':73B,78B 'rang':33B 'stray':16B 'stride':60B,95B 'toward':68B 'troubl':6B 'turn':57B 'use':93B 'weapon':34B,49B"
+    },
+    {
+     "id": 26353,
+     "operations": [],
+     "name": "Reloading Strike",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "You’re wielding a firearm or crossbow in one hand, and your other hand either wields a one-handed melee weapon or is empty.",
+     "access": "",
+     "description": "You make a melee attack and reload in one fluid movement. [Strike](link_action_19856) an opponent within reach with your one-handed melee weapon (or, if your other hand is empty, with an [unarmed](link_trait_2398) attack), and then [Interact](link_action_19733) to reload. You don’t need a free hand to reload in this way and this reload does not trigger reactions.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=3674",
+       "book": "Guns & Gears",
+       "page": "108"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 3418387210187793,
+     "availability": null,
+     "search_tsv": "'19733':48B '19856':17B '2398':41B 'action':16B,47B 'attack':7B,42B 'empti':35B 'fluid':12B 'free':56B 'hand':26B,33B,57B 'interact':45B 'link':15B,39B,46B 'make':4B 'mele':6B,27B 'movement':13B 'need':54B 'one':11B,25B 'one-hand':24B 'oppon':19B 'reach':21B 'reaction':69B 'reload':1A,9B,50B,59B,65B 'strike':2A,14B 'trait':40B 'trigger':68B 'unarm':38B 'way':62B 'weapon':28B 'within':20B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 28371,
+     "operations": [
+      {
+       "id": "2f6ede72-8e0a-4cfd-87de-6a4c759deb77",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SKILL_DIPLOMACY",
+        "value": 1,
+        "type": "circumstance",
+        "text": "While Gathering Information or Making an Impression when interacting with citizens of Alkenstar, Dongun Hold, or their allies."
+       }
+      },
+      {
+       "id": "6bb1e74b-826b-434f-8fe3-262f42a9c9db",
+       "type": "giveItem",
+       "data": {
+        "itemId": 13567
+       }
+      }
+     ],
+     "name": "Clan Pistol",
+     "actions": null,
+     "level": 1,
+     "rarity": "UNCOMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "You are from Dongun Hold or Alkenstar.",
+     "description": "Raised in the ancient halls of Dongun Hold or the surrounding region, you display your lineage with a [clan pistol](link_item_13567), rather than a clan dagger. You get one clan pistol of your clan for free, as it was given to you at birth. This replaces your [clan dagger](link_item_6796). Selling this pistol is a terrible taboo and earns you the disdain of other dwarves. You are trained with the clan pistol. In addition, when your clan pistol is visible, you gain a +1 circumstance bonus on checks to [Gather Information](link_action_19723) or [Make an Impression](link_action_19739) when interacting with citizens of Alkenstar, Dongun Hold, or their allies.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=8786",
+       "book": "Guns & Gears",
+       "page": "200"
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 8117735763231977,
+     "availability": null,
+     "search_tsv": "'+1':90B '13567':25B '19723':100B '19739':107B '6796':56B 'action':99B,106B 'addit':80B 'alkenstar':113B 'alli':118B 'ancient':6B 'birth':48B 'bonus':92B 'check':94B 'circumst':91B 'citizen':111B 'clan':1A,21B,29B,34B,38B,52B,77B,83B 'dagger':30B,53B 'disdain':68B 'display':16B 'dongun':9B,114B 'dwarv':71B 'earn':65B 'free':40B 'gain':88B 'gather':96B 'get':32B 'given':44B 'hall':7B 'hold':10B,115B 'impress':104B 'inform':97B 'interact':109B 'item':24B,55B 'lineag':18B 'link':23B,54B,98B,105B 'make':102B 'one':33B 'pistol':2A,22B,35B,59B,78B,84B 'rais':3B 'rather':26B 'region':14B 'replac':50B 'sell':57B 'surround':13B 'taboo':63B 'terribl':62B 'train':74B 'visibl':86B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 26804,
+     "operations": [
+      {
+       "id": "74abc5f5-57ed-4ede-ac38-e94da71bbc02",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 26353
+       }
+      },
+      {
+       "id": "323d5473-fa48-4aab-a05d-8f24005debc3",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 26354
+       }
+      },
+      {
+       "id": "a9f56a47-ee00-40eb-bdd2-4bb1a4b6e47d",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "93589896-2e1f-4df9-a9b0-5b4ded585e63",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 9
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "c2f89d35-30ad-43a5-a957-58ed9b394e50",
+          "type": "giveAbilityBlock",
+          "data": {
+           "type": "feat",
+           "abilityBlockId": 26355
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "f0c9a4e3-e12f-4e9e-a30f-8d8d3fa2525b",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "37236577-6866-4608-a2a1-4bf422198737",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 15
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "ee740b70-30fa-468c-b6fe-b3123843883d",
+          "type": "giveAbilityBlock",
+          "data": {
+           "type": "feat",
+           "abilityBlockId": 26356
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "b11bbf86-f1d2-4b39-a109-51b249839912",
+       "type": "adjValue",
+       "data": {
+        "variable": "SKILL_ACROBATICS",
+        "value": {
+         "value": "T"
+        }
+       }
+      }
+     ],
+     "name": "Way of the Drifter",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You're a wanderer traveling from land to land with your gun and a melee weapon as company. Maybe you learned to fight with blade and pistol as a Shackles pirate, mastered the hand cannon and katana in Minkai, or practiced with a hatchet and clan pistol in Dongun Hold. You win battles by relying on mobility and flexible use of your weapons.\n\n**Slinger's Reload** [Reloading Strike](link_feat_26353)\n\n**Deeds** _Initial_ [Into the Fray](link_feat_26354); _Advanced_ [Finish the Job](link_feat_26355); _Greater_ [Drifter's Wake](link_feat_26356)\n\n**Way Skill** Acrobatics",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Ways.aspx?ID=7",
+       "book": "Guns & Gears",
+       "page": "108"
+      },
+      "unselectable": false
+     },
+     "traits": [
+      3861
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 8108299075894068,
+     "availability": null,
+     "search_tsv": "'26353':75B '26354':83B '26355':90B '26356':97B 'acrobat':100B 'advanc':84B 'battl':57B 'blade':29B 'cannon':39B 'clan':50B 'compani':22B 'deed':76B 'dongun':53B 'drifter':4A,92B 'feat':74B,82B,89B,96B 'fight':27B 'finish':85B 'flexibl':63B 'fray':80B 'greater':91B 'gun':16B 'hand':38B 'hatchet':48B 'hold':54B 'initi':77B 'job':87B 'katana':41B 'land':11B,13B 'learn':25B 'link':73B,81B,88B,95B 'master':36B 'mayb':23B 'mele':19B 'minkai':43B 'mobil':61B 'pirat':35B 'pistol':31B,51B 'practic':45B 're':6B 'reli':59B 'reload':70B,71B 'shackl':34B 'skill':99B 'slinger':68B 'strike':72B 'travel':9B 'use':64B 'wake':94B 'wander':8B 'way':1A,98B 'weapon':20B,67B 'win':56B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 26943,
+     "operations": [
+      {
+       "id": "e58e45f3-622d-4a3f-8496-c5bda38fb726",
+       "type": "select",
+       "data": {
+        "title": "Select a Gunslinger's Way",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "1560b1e3-f412-426b-a33a-fe0b61133d94",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Gunslinger Way"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Gunslinger's Way",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "All gunslingers have a particular way they follow, a combination of philosophy and combat style that defines both how they fight and the weapons they excel with. Your way grants you an initial deed, a unique reload action called a slinger's reload, and proficiency with a particular skill. You also gain advanced and greater deeds at later levels, as well as access to way-specific feats.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=73",
+       "book": "Guns & Gears",
+       "page": "105"
+      }
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 131361476673817,
+     "availability": null,
+     "search_tsv": "'access':66B 'action':41B 'advanc':56B 'also':54B 'call':42B 'combat':17B 'combin':13B 'deed':37B,59B 'defin':20B 'excel':29B 'feat':71B 'fight':24B 'follow':11B 'gain':55B 'grant':33B 'greater':58B 'gunsling':1A,5B 'initi':36B 'later':61B 'level':62B 'particular':8B,51B 'philosophi':15B 'profici':48B 'reload':40B,46B 'skill':52B 'slinger':44B 'specif':70B 'style':18B 'uniqu':39B 'way':3A,9B,32B,69B 'way-specif':68B 'weapon':27B 'well':64B"
+    },
+    {
+     "id": 39994,
+     "operations": [],
+     "name": "Slinger's Precision",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You deal an extra +2 precision damage with [Strikes](link_action_19856) made using non-[repeating](link_trait_2863) crossbows and you deal an extra 1d4 precision damage on [Strikes](link_action_19856) using non-[repeating](link_trait_2863) firearms.\n\nIf you have gunslinging legend, you instead deal +3 additional precision damage with [Strikes](link_action_19856) using non-[repeating](link_trait_2863) crossbows and an additional 1d6 precision damage with [Strikes](link_action_19856) using non-[repeating](link_trait_2863) firearms.\n\nIf you are using a [combination](link_trait_3369) weapon whose ranged form is a firearm or crossbow, you use your proficiency with firearms and crossbows for attacks made with the melee configuration of that weapon.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 309583989270649,
+     "availability": null,
+     "search_tsv": "'+2':8B '+3':52B '19856':15B,36B,60B,78B '1d4':29B '1d6':71B '2863':22B,42B,66B,84B '3369':94B 'action':14B,35B,59B,77B 'addit':53B,70B 'attack':113B 'combin':91B 'configur':118B 'crossbow':23B,67B,103B,111B 'damag':10B,31B,55B,73B 'deal':5B,26B,51B 'extra':7B,28B 'firearm':43B,85B,101B,109B 'form':98B 'gunsling':47B 'instead':50B 'legend':48B 'link':13B,20B,34B,40B,58B,64B,76B,82B,92B 'made':16B,114B 'mele':117B 'non':18B,38B,62B,80B 'precis':3A,9B,30B,54B,72B 'profici':107B 'rang':97B 'repeat':19B,39B,63B,81B 'slinger':1A 'strike':12B,33B,57B,75B 'trait':21B,41B,65B,83B,93B 'use':17B,37B,61B,79B,89B,105B 'weapon':95B,121B 'whose':96B"
+    },
+    {
+     "id": 25044,
+     "operations": [
+      {
+       "id": "8583afc8-b3af-4dfd-9942-b263f840bcbb",
+       "type": "adjValue",
+       "data": {
+        "variable": "SAVE_WILL",
+        "value": {
+         "value": "E"
+        }
+       }
+      },
+      {
+       "id": "f3781c73-669f-4c7a-a2aa-20744a743012",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_WILL",
+        "text": "When you fail against an effect that would give you the controlled condition, you can attempt a second save against the effect at the start of your next turn."
+       }
+      }
+     ],
+     "name": "Stubborn",
+     "actions": null,
+     "level": 3,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You don't like being told what to do, and you don't give up. Your proficiency rank for Will saves increases to expert. When you fail, but don't critically fail, a Will save against an effect that would give you the controlled condition, you can attempt a second save against the effect at the start of your next turn. On a successful second save, the controlled condition ends, though any other effects remain. As normal, failing this second save doesn't allow you to attempt a third save on the subsequent turn.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=73",
+       "book": "Guns & Gears",
+       "page": "105"
+      }
+     },
+     "traits": [
+      3075
+     ],
+     "content_source_id": 17,
+     "version": null,
+     "uuid": 2229169270055208,
+     "availability": null,
+     "search_tsv": "'allow':85B 'attempt':49B,88B 'condit':46B,70B 'control':45B,69B 'critic':32B 'doesn':83B 'effect':39B,55B,75B 'end':71B 'expert':25B 'fail':28B,33B,79B 'give':15B,42B 'increas':23B 'like':5B 'next':61B 'normal':78B 'profici':18B 'rank':19B 'remain':76B 'save':22B,36B,52B,67B,82B,91B 'second':51B,66B,81B 'start':58B 'stubborn':1A 'subsequ':94B 'success':65B 'third':90B 'though':72B 'told':7B 'turn':62B,95B 'would':41B"
+    }
+   ],
+   "physicalFeatures": [
+    {
+     "id": 20771,
+     "operations": [
+      {
+       "id": "4a54cb82-df74-402f-bf79-7a361f0b9aaa",
+       "type": "giveItem",
+       "data": {
+        "itemId": 6796
+       }
+      }
+     ],
+     "name": "Clan Dagger",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You get one [clan dagger](link_item_6796) for free, as it was given to you at birth. Selling this clan dagger is a terrible taboo and earns you the disdain of other dwarves.",
+     "special": "",
+     "type": "physical-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=368",
+       "book": "Player Core",
+       "page": "277"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5509761219133077,
+     "availability": null,
+     "search_tsv": "'6796':10B 'birth':20B 'clan':1A,6B,23B 'dagger':2A,7B,24B 'disdain':33B 'dwarv':36B 'earn':30B 'free':12B 'get':4B 'given':16B 'item':9B 'link':8B 'one':5B 'sell':21B 'taboo':28B 'terribl':27B"
+    }
+   ],
+   "heritages": [
+    {
+     "id": 20748,
+     "operations": [
+      {
+       "id": "23700105-28a6-4006-860c-4dbff506f2f1",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_FORT",
+        "value": 2,
+        "type": "circumstance",
+        "text": "against attempts to Reposition, Shove, or Trip you."
+       }
+      },
+      {
+       "id": "46c3b450-e743-4422-b04f-7ab45124f3b6",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_REFLEX",
+        "value": 2,
+        "type": "circumstance",
+        "text": "against attempts to Reposition, Shove, or Trip you."
+       }
+      }
+     ],
+     "name": "Rock Dwarf",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your ancestors lived and worked among the ancient stones of the mountains or the depths of the earth. This makes you solid as a rock when you plant your feet. You gain a +2 circumstance bonus to your Fortitude or Reflex DC against attempts to [Reposition](link_action_19843), [Shove](link_action_19849), or [Trip](link_action_19865) you. This bonus also applies to saving throws against spells or effects that attempt to force you to move or knock you prone.\n\nIn addition, if any effect would force you to move 10 feet or more, you are moved only half the distance.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=237",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "label": "PF2E.SkillVariant.VsShoveOrTrip",
+         "value": 2,
+         "selector": [
+          "fortitude",
+          "reflex"
+         ],
+         "predicate": [
+          {
+           "or": [
+            "action:shove",
+            "action:trip",
+            "action:reposition"
+           ]
+          }
+         ],
+         "hideIfDisabled": true
+        },
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "label": "PF2E.SkillVariant.VsProne",
+         "value": 2,
+         "selector": "saving-throw",
+         "predicate": [
+          "inflicts:prone"
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1988646872874987,
+     "availability": null,
+     "search_tsv": "'+2':36B '10':94B '19843':51B '19849':55B '19865':60B 'action':50B,54B,59B 'addit':85B 'also':64B 'among':8B 'ancestor':4B 'ancient':10B 'appli':65B 'attempt':46B,74B 'bonus':38B,63B 'circumst':37B 'dc':44B 'depth':17B 'distanc':104B 'dwarf':2A 'earth':20B 'effect':72B,88B 'feet':32B,95B 'forc':76B,90B 'fortitud':41B 'gain':34B 'half':102B 'knock':81B 'link':49B,53B,58B 'live':5B 'make':22B 'mountain':14B 'move':79B,93B,100B 'plant':30B 'prone':83B 'reflex':43B 'reposit':48B 'rock':1A,27B 'save':67B 'shove':52B 'solid':24B 'spell':70B 'stone':11B 'throw':68B 'trip':57B 'work':7B 'would':89B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1467,
+    "name": "Dwarf",
+    "description": "This indicates content from the dwarf ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=584",
+      "book": "Player Core",
+      "page": "455"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 7327654871424708,
+    "search_tsv": "'ancestri':8B 'content':4B 'dwarf':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "DWARVEN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [
+   {
+    "id": "c3f48ca1-21ce-4bf2-a659-bba375f87b0b",
+    "item": {
+     "id": 13810,
+     "name": "Arquebus",
+     "bulk": "2",
+     "level": 0,
+     "rarity": "UNCOMMON",
+     "description": "**Ammunition** [Firearm Ammunition](link_item_13504)\n\n* * *\n\nThis is a long rifle that offers more range than the average firearm, though the long barrel and ferocious kickback make the weapon particularly unsteady unless a [tripod](link_item_13501) or other stand is used to stabilize it.",
+     "group": "WEAPON",
+     "hands": "2",
+     "size": "MEDIUM",
+     "craft_requirements": "",
+     "usage": "",
+     "meta_data": {
+      "bulk": {},
+      "group": "firearm",
+      "range": 150,
+      "runes": {
+       "property": []
+      },
+      "damage": {
+       "die": "d8",
+       "dice": 1,
+       "extra": "",
+       "damageType": "piercing"
+      },
+      "hp_max": 20,
+      "reload": "1",
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=574",
+       "book": "Guns & Gears",
+       "page": "151"
+      },
+      "charges": {},
+      "foundry": {},
+      "category": "martial",
+      "hardness": 5,
+      "material": {},
+      "quantity": 1,
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {
+       "grade": null,
+       "slots": [],
+       "capacity": ""
+      },
+      "unselectable": false,
+      "broken_threshold": 10,
+      "hp": 20
+     },
+     "operations": [],
+     "content_source_id": 17,
+     "version": "1.0",
+     "uuid": 2734336763279326,
+     "price": {
+      "gp": 8
+     },
+     "traits": [
+      3073,
+      1670,
+      2565
+     ],
+     "availability": null,
+     "search_tsv": "'13501':38B '13504':7B 'ammunit':2B,4B 'arquebus':1A 'averag':19B 'barrel':24B 'feroci':26B 'firearm':3B,20B 'item':6B,37B 'kickback':27B 'link':5B,36B 'long':11B,23B 'make':28B 'offer':14B 'particular':31B 'rang':16B 'rifl':12B 'stabil':45B 'stand':41B 'though':21B 'tripod':35B 'unless':33B 'unsteadi':32B 'use':43B 'weapon':30B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   },
+   {
+    "id": "bca65a84-9927-480b-b77c-053e5a10364f",
+    "item": {
+     "id": 7068,
+     "name": "Leather Armor",
+     "bulk": "1",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "A mix of flexible and molded boiled leather, a suit of this type of armor provides some protection with maximum flexibility.",
+     "group": "ARMOR",
+     "hands": null,
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "worn",
+     "meta_data": {
+      "hp": 0,
+      "bulk": {},
+      "group": "leather",
+      "runes": {
+       "potency": 0,
+       "property": []
+      },
+      "damage": {
+       "die": "",
+       "dice": 1,
+       "extra": "",
+       "damageType": ""
+      },
+      "hp_max": 0,
+      "source": {
+       "url": "https://2e.aonprd.com/Armor.aspx?ID=41",
+       "book": "Player Core",
+       "page": "273"
+      },
+      "charges": {},
+      "dex_cap": 4,
+      "foundry": {
+       "items": [],
+       "rules": [],
+       "container_id": null
+      },
+      "ac_bonus": 1,
+      "category": "light",
+      "hardness": 0,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "strength": 0,
+      "base_item": "leather-armor",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "check_penalty": -1,
+      "speed_penalty": 0,
+      "broken_threshold": 0
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 2248562374661757,
+     "price": {
+      "gp": 2
+     },
+     "traits": [],
+     "availability": null,
+     "search_tsv": "'armor':2A,17B 'boil':9B 'flexibl':6B,23B 'leather':1A,10B 'maximum':22B 'mix':4B 'mold':8B 'protect':20B 'provid':18B 'suit':12B 'type':15B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   }
+  ],
+  "total_bulk": "4",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [],
+   "innate": [],
+   "sources": []
+  },
+  "spell_sources": [],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 20,
+     "value": 20
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 50,
+  "ac": 20,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus against attempts to Reposition, Shove, or Trip you.",
+        "source": "Rock Dwarf"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+12",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus against attempts to Reposition, Shove, or Trip you.",
+        "source": "Rock Dwarf"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "When you fail against an effect that would give you the controlled condition, you can attempt a second save against the effect at the start of your next turn.",
+        "source": "Stubborn (Lvl. 3)"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+8",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)",
+        "source": "Assurance"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+1 circumstance bonus While Gathering Information or Making an Impression when interacting with citizens of Alkenstar, Dongun Hold, or their allies.",
+        "source": "Clan Pistol"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+5",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+6",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+10",
+    "parts": {
+     "level": 4,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+8",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+8",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_LEGAL": {
+    "total": "+8",
+    "parts": {
+     "level": 4,
+     "profValue": 4,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "9",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": -1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "GUNSLINGER"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "DWARF"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "BOUNTY HUNTER"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ROCK DWARF"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "EXPERIENCED TRACKER",
+      "CLAN PISTOL",
+      "COVER FIRE",
+      "WAY OF THE DRIFTER",
+      "RELOADING STRIKE",
+      "INTO THE FRAY",
+      "HIT THE DIRT!",
+      "ASSURANCE",
+      "ADDITIONAL LORE"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "DWARVEN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "GUNSLINGER",
+      "HUMANOID",
+      "DWARF"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "GUNSLINGER FEAT",
+      "GUNSLINGER'S WAY",
+      "SLINGER'S PRECISION",
+      "SKILL FEAT",
+      "GENERAL FEAT",
+      "SKILL INCREASE",
+      "STUBBORN"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLAN DAGGER"
+     ]
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CLAN DAGGER",
+      "CLAN PISTOL"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "62"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "4"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "733"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20748"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20128",
+      "28371",
+      "26637",
+      "26804",
+      "26353",
+      "26354",
+      "26641",
+      "19919",
+      "19873"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "83"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "24739",
+      "26372",
+      "26943",
+      "39994",
+      "26373",
+      "24729",
+      "24753",
+      "24745",
+      "25044",
+      "26374",
+      "24730"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "20771"
+     ]
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "6796",
+      "13567"
+     ]
+    },
+    "TRAIT_CLASS_GUNSLINGER_IDS": {
+     "name": "TRAIT_CLASS_GUNSLINGER_IDS",
+     "type": "num",
+     "value": 3075
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_DWARF_IDS": {
+     "name": "TRAIT_ANCESTRY_DWARF_IDS",
+     "type": "num",
+     "value": 1467
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

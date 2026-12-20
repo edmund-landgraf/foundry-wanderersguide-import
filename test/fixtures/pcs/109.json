@@ -1,0 +1,4416 @@
+{
+ "version": 4,
+ "character": {
+  "id": 109,
+  "name": "Mei Stillwater",
+  "level": 8,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": [
+    {
+     "id": "89ebdf52-f5a5-49f0-960c-26a709ba46ea",
+     "item": {
+      "id": 6749,
+      "name": "Bo Staff",
+      "bulk": "2",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "This strong but slender staff is tapered at the ends and well balanced. It's designed to be an offensive and defensive weapon.",
+      "group": "WEAPON",
+      "hands": "2",
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "",
+      "meta_data": {
+       "hp": 12,
+       "bulk": {},
+       "group": "club",
+       "range": null,
+       "runes": {
+        "property": []
+       },
+       "damage": {
+        "die": "d8",
+        "dice": 1,
+        "extra": "",
+        "damageType": "bludgeoning"
+       },
+       "hp_max": 12,
+       "reload": "",
+       "charges": {},
+       "foundry": {
+        "bonus": 0,
+        "items": [],
+        "rules": [],
+        "bonus_damage": 0,
+        "container_id": null,
+        "splash_damage": 0
+       },
+       "category": "martial",
+       "hardness": 3,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "base_item": "bo-staff",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {
+        "grade": null,
+        "slots": []
+       },
+       "unselectable": false,
+       "broken_threshold": 6,
+       "base_item_content": {
+        "id": 6749,
+        "bulk": "2",
+        "name": "Bo Staff",
+        "size": "MEDIUM",
+        "uuid": 7160181320149169,
+        "group": "WEAPON",
+        "hands": "2",
+        "level": 0,
+        "price": {
+         "sp": 2
+        },
+        "usage": "held in two hands",
+        "rarity": "COMMON",
+        "traits": [
+         3630,
+         1572,
+         1573,
+         1537
+        ],
+        "version": "1.0",
+        "meta_data": {
+         "hp": 0,
+         "bulk": {},
+         "group": "club",
+         "range": null,
+         "runes": {
+          "potency": 0,
+          "property": [],
+          "striking": 0
+         },
+         "damage": {
+          "die": "d8",
+          "dice": 1,
+          "extra": "",
+          "damageType": "bludgeoning"
+         },
+         "hp_max": 0,
+         "reload": "",
+         "charges": {},
+         "foundry": {
+          "bonus": 0,
+          "items": [],
+          "rules": [],
+          "bonus_damage": 0,
+          "container_id": null,
+          "splash_damage": 0
+         },
+         "category": "martial",
+         "hardness": 0,
+         "material": {
+          "type": null,
+          "grade": null
+         },
+         "quantity": 1,
+         "base_item": "bo-staff",
+         "image_url": "",
+         "is_shoddy": false,
+         "starfinder": {},
+         "unselectable": false,
+         "broken_threshold": 0
+        },
+        "operations": null,
+        "description": "This strong but slender staff is tapered at the ends and well balanced. It's designed to be an offensive and defensive weapon.",
+        "availability": null,
+        "content_source_id": 1,
+        "craft_requirements": null
+       }
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 7160181320149169,
+      "price": {
+       "sp": 2
+      },
+      "traits": [
+       3630,
+       1572,
+       1573,
+       1537
+      ],
+      "availability": null,
+      "search_tsv": "'balanc':15B 'bo':1A 'defens':24B 'design':18B 'end':12B 'offens':22B 'slender':6B 'staff':2A,7B 'strong':4B 'taper':9B 'weapon':25B 'well':14B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    }
+   ]
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 7,
+    "name": "Halfling",
+    "rarity": "COMMON",
+    "description": "> _Halflings are a short, resilient people who exhibit remarkable curiosity and humor._\n\nClaiming no place as their own, halflings control few settlements larger than villages. Instead, they frequently live among [humans](link_trait_1436) within larger cities, carving out small communities alongside taller folk. Optimistic, cheerful, and driven by powerful wanderlust, halflings make up for their short stature with an abundance of bravado. At once excitable and easygoing, halflings are the best kind of opportunists, and their passions favor joy over violence. While their curiosity sometimes drives them toward adventure, halflings also carry strong ties to house and home.\n\nIf you want to play a character who must contend with these opposing drives toward adventure and comfort, you should play a halfling.",
+    "trait_id": 1474,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-halfling-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 6
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "small"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_STR",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 87
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Dwarven\",\n  \"Elven\",\n  \"Gnomish\",\n  \"Goblin\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 21333
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_DEX",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "ef38d67c-fdb2-4bf6-aa2d-3e90502764f2",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 8172245851438367,
+    "deprecated": null,
+    "search_tsv": "'1436':35B 'abund':62B 'adventur':91B,116B 'alongsid':43B 'also':93B 'among':31B 'best':73B 'bravado':64B 'carri':94B 'carv':39B 'charact':107B 'cheer':47B 'citi':38B 'claim':14B 'comfort':118B 'communiti':42B 'contend':110B 'control':21B 'curios':11B,86B 'drive':88B,114B 'driven':49B 'easygo':69B 'excit':67B 'exhibit':9B 'favor':80B 'folk':45B 'frequent':29B 'halfl':1A,2B,20B,53B,70B,92B,123B 'home':100B 'hous':98B 'human':32B 'humor._':13B 'instead':27B 'joy':81B 'kind':74B 'larger':24B,37B 'link':33B 'live':30B 'make':54B 'must':109B 'opportunist':76B 'oppos':113B 'optimist':46B 'passion':79B 'peopl':7B 'place':16B 'play':105B,121B 'power':51B 'remark':10B 'resili':6B 'settlement':23B 'short':5B,58B 'small':41B 'sometim':87B 'statur':59B 'strong':95B 'taller':44B 'tie':96B 'toward':90B,115B 'trait':34B 'villag':26B 'violenc':83B 'wanderlust':52B 'want':103B 'within':36B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=63",
+      "book": "Player Core",
+      "page": "58"
+     }
+    }
+   },
+   "background": {
+    "id": 751,
+    "name": "Martial Disciple",
+    "rarity": "COMMON",
+    "description": "> _You dedicated yourself to intense training and rigorous study to become a great warrior. The school you attended might have been a traditionalist monastery, an elite military academy, or the local branch of a prestigious mercenary organization._\n\nChoose two attribute boosts. One must be to Strength or Dexterity, and one is a free attribute boost.\n\nYou're trained in your choice of the Acrobatics or Athletics skill. You gain a skill feat: [Cat Fall](link_feat_19983) if you chose Acrobatics or [Quick Jump](link_feat_20443) if you chose Athletics. You're also trained in the Warfare Lore skill.",
+    "operations": [
+     {
+      "id": "931ce3b1-dc3b-444a-a244-88a19bb785e9",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "6496ff20-a7f0-4747-9c3b-0e0035e8c30e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "70e7cc15-dcca-4b5a-9a3e-57cf853b0fd4",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "03987ba9-0ae3-4d6e-ae45-6108cdab94b2",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "9dd39116-d3db-4cf1-9a75-0323292aa738",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_DEX",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "4ba33902-1239-4f65-9485-f437008a4a4e",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "c8e55416-934a-447d-b300-931ec35d08d3",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "a49a8ec6-5000-4a50-8edd-0fe091857ced",
+      "type": "select",
+      "data": {
+       "title": "Select Acrobatics or Athletics",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "6d78615d-c3da-4a85-8af7-85cf17d2b47e",
+         "type": "CUSTOM",
+         "title": "Acrobatics",
+         "description": "You're trained in Acrobatics and you gain the [Cat Fall](link_feat_19983) skill feat.",
+         "operations": [
+          {
+           "id": "5d2a94fd-586e-4174-aedb-dbd99ab01810",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ACROBATICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "a75fe58f-da8d-4265-9dea-68a01a24454e",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 19983
+           }
+          }
+         ]
+        },
+        {
+         "id": "db08e06e-e1c6-4c12-9fd0-87a3273284d7",
+         "type": "CUSTOM",
+         "title": "Athletics",
+         "description": "You're trained in Athletics and you gain the [Quick Jump](link_feat_20443) skill feat.",
+         "operations": [
+          {
+           "id": "52794ad8-ca7d-4f64-93d4-cbff558671e3",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ATHLETICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "f4ee8c40-344e-4707-9016-dabc04ec94ea",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 20443
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "c67bff50-4c30-4efc-afbd-2712f709cfae",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_WARFARE",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 8662832055483308,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'19983':79B '20443':89B 'academi':30B 'acrobat':66B,83B 'also':96B 'athlet':68B,93B 'attend':20B 'attribut':42B,56B 'becom':13B 'boost':43B,57B 'branch':34B 'cat':75B 'choic':63B 'choos':40B 'chose':82B,92B 'dedic':4B 'dexter':50B 'discipl':2A 'elit':28B 'fall':76B 'feat':74B,78B,88B 'free':55B 'gain':71B 'great':15B 'intens':7B 'jump':86B 'link':77B,87B 'local':33B 'lore':101B 'martial':1A 'mercenari':38B 'might':21B 'militari':29B 'monasteri':26B 'must':45B 'one':44B,52B 'organization._':39B 'prestigi':37B 'quick':85B 're':59B,95B 'rigor':10B 'school':18B 'skill':69B,73B,102B 'strength':48B 'studi':11B 'traditionalist':25B 'train':8B,60B,97B 'two':41B 'warfar':100B 'warrior':16B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=432",
+      "book": "Player Core",
+      "page": "87"
+     }
+    }
+   },
+   "class": {
+    "id": 111,
+    "name": "Monk",
+    "rarity": "COMMON",
+    "description": "> _The strength of your fist flows from your mind and spirit. You seek perfection, honing your body into a flawless instrument and your mind into an orderly bastion of wisdom. You're a fierce combatant renowned for martial arts skills and combat stances that grant you unique fighting moves. While the challenge of mastering many fighting styles drives you to great heights, you also enjoy meditating on philosophical questions and discovering new ways to obtain peace and enlightenment._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou speed into the fray, dodging or leaping past obstacles with acrobatic maneuvers. You strike opponents in a rapid flurry of attacks, using your bare fists or wielding specialized weapons that you mastered during your monastic training. Stances let you change up your combat style for different situations, and qi abilities allow you to perform mystic feats like healing yourself and soaring through the air.\n\n### **During Social Encounters…**\n\nYour perceptiveness lets you see through falsehoods, and your philosophical training provides insight into any situation.\n\n### **While Exploring…**\n\nYou climb up walls, dodge traps, overcome obstacles, and leap over pits. You usually stay toward the outside of the group to protect more vulnerable members, and you're well suited to looking for danger or moving stealthily.\n\n### **In Downtime…**\n\nYou diligently exercise, eat healthy foods, meditate, and study various philosophies. You might also take up a craft that you strive to perfect.\n\n### **You Might…**\n\n*   Maintain a regimen of physical training and meditation.\n    \n*   Face adversity with a calm and measured approach, never panicking or\n    \n    succumbing to despair.\n    \n*   Look to the future for ways you can improve, while remaining at peace\n    \n    with your present self.\n    \n\n### **Others Probably…**\n\n*   Marvel at your feats of physical prowess.\n    \n*   Think you're more than a bit uptight, given your vows and tenets.\n    \n*   Come to you for philosophical advice.",
+    "operations": [
+     {
+      "id": "962cdd60-0185-4085-a3b1-c9ae15fcb19f",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "2823d1cc-d572-449f-82ba-4ae9e100ea0a",
+         "type": "CUSTOM",
+         "title": "Strength",
+         "description": "You select Strength as your key attribute.",
+         "operations": [
+          {
+           "id": "ce3f28ac-ce1e-4c4e-8fc1-5fef8e6804cb",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_STR",
+            "value": {
+             "value": 1
+            }
+           }
+          },
+          {
+           "id": "b9b5b0d9-fa7f-4f95-a5b5-27621264c738",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_STR"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "ef212534-5b76-43f1-9d21-824e30f7b642",
+         "type": "CUSTOM",
+         "title": "Dexterity",
+         "description": "You select Dexterity as your key attribute.",
+         "operations": [
+          {
+           "id": "c2c484d0-2570-4c70-bb9b-72e403dbb4f5",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_DEX",
+            "value": {
+             "value": 1
+            }
+           }
+          },
+          {
+           "id": "b3ce89f8-e21a-4a6c-afb4-06c1082fdbcf",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_DEX"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "89c86e2d-0428-4026-9864-8df38785fb7f",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 10
+      }
+     },
+     {
+      "id": "84dc328a-2ad9-4c09-b019-0a2939f38849",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e319d3f4-78a8-4b17-91db-97706f3a1954",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "a8e89dbe-6964-4bfe-b290-fdcc1d7a1369",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "0bd957f5-bc90-47b6-abf3-79dab0200c49",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "e7a37596-1d12-4a3f-9ce2-bc14b38803f2",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "8415b8e5-f7f6-4981-a440-4ce9041fca92",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "dd7ac036-223e-4d1a-9329-e038a54b21db",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "E"
+       }
+      }
+     }
+    ],
+    "trait_id": 3630,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-monk-rm-detail-2.png?format=webp&quality=90&width=1920",
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 8517861867453246,
+    "skill_training_base": 4,
+    "deprecated": null,
+    "search_tsv": "'abil':133B 'acrobat':94B 'advers':243B 'advic':300B 'air':147B 'allow':134B 'also':65B,222B 'approach':249B 'art':40B 'attack':104B 'bare':107B 'bastion':29B 'bit':288B 'bodi':18B 'calm':246B 'challeng':53B 'chang':123B 'climb':170B 'combat':36B,43B,81B,126B 'come':295B 'craft':226B 'danger':203B 'despair':255B 'differ':129B 'dilig':210B 'discov':72B 'dodg':88B,173B 'downtim':208B 'drive':59B 'eat':212B 'encount':82B,150B 'enjoy':66B 'enlightenment._':79B 'exercis':211B 'explor':168B 'face':242B 'falsehood':157B 'feat':139B,278B 'fierc':35B 'fight':49B,57B 'fist':6B,108B 'flawless':21B 'flow':7B 'flurri':102B 'food':214B 'fray':87B 'futur':259B 'given':290B 'grant':46B 'great':62B 'group':189B 'heal':141B 'healthi':213B 'height':63B 'hone':16B 'improv':264B 'insight':163B 'instrument':22B 'leap':90B,178B 'let':121B,153B 'like':140B 'look':201B,256B 'maintain':234B 'maneuv':95B 'mani':56B 'martial':39B 'marvel':275B 'master':55B,115B 'measur':248B 'medit':67B,215B,241B 'member':194B 'might':221B,233B 'mind':10B,25B 'monast':118B 'monk':1A 'move':50B,205B 'mystic':138B 'never':250B 'new':73B 'obstacl':92B,176B 'obtain':76B 'oppon':98B 'order':28B 'other':273B 'outsid':186B 'overcom':175B 'panick':251B 'past':91B 'peac':77B,268B 'percept':152B 'perfect':15B,231B 'perform':137B 'philosoph':69B,160B,299B 'philosophi':219B 'physic':238B,280B 'pit':180B 'present':271B 'probabl':274B 'protect':191B 'provid':162B 'prowess':281B 'qi':132B 'question':70B 'rapid':101B 're':33B,197B,284B 'regimen':236B 'remain':266B 'renown':37B 'see':155B 'seek':14B 'self':272B 'situat':130B,166B 'skill':41B 'soar':144B 'social':149B 'special':111B 'speed':84B 'spirit':12B 'stanc':44B,120B 'stay':183B 'stealthili':206B 'strength':3B 'strike':97B 'strive':229B 'studi':217B 'style':58B,127B 'succumb':253B 'suit':199B 'take':223B 'tenet':294B 'think':282B 'toward':184B 'train':119B,161B,239B 'trap':174B 'uniqu':48B 'uptight':289B 'use':105B 'usual':182B 'various':218B 'vow':292B 'vulner':193B 'wall':172B 'way':74B,261B 'weapon':112B 'well':198B 'wield':110B 'wisdom':31B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=60",
+      "book": "Player Core 2",
+      "page": "114"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    256
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_CON",
+    "background_931ce3b1-dc3b-444a-a244-88a19bb785e9": "9dd39116-d3db-4cf1-9a75-0323292aa738",
+    "background_4ba33902-1239-4f65-9485-f437008a4a4e": "ATTRIBUTE_WIS",
+    "background_a49a8ec6-5000-4a50-8edd-0fe091857ced": "6d78615d-c3da-4a85-8af7-85cf17d2b47e",
+    "class_962cdd60-0185-4085-a3b1-c9ae15fcb19f": "ef212534-5b76-43f1-9d21-824e30f7b642",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ACROBATICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_ATHLETICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_STEALTH",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-3": "SKILL_SURVIVAL",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20740",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20063",
+    "ancestry-section-491735390724817_9f26290c-a2db-4c45-9b34-5053e60c106d-1": "20031",
+    "class-feature-30965_d900cf62-993b-4f6b-a497-33345c8419f6": "ATTRIBUTE_DEX",
+    "class-feature-30965_4a800419-f7d5-43a3-8f4a-b03a8e76eb37": "ATTRIBUTE_WIS",
+    "class-feature-30965_ff531ab1-3d9a-43a0-b9c4-d7c29af9e830": "ATTRIBUTE_CON",
+    "class-feature-30965_18fee4ba-a9a5-4f9c-85f4-fad3f73e0480": "ATTRIBUTE_STR",
+    "class-feature-31126_39c45876-27f2-4891-a584-590f397ec3ab": "32211",
+    "class-feature-31127_4abd68be-10fe-4361-9421-5eedbe17a627": "32589",
+    "class-feature-30975_7321a331-60eb-4fc6-a9cb-e76f92b16cef": "19919",
+    "class-feature-30970_8be52fe8-0e0f-4c15-be23-13943282f27f": "19983",
+    "class-feature-30986_b494f324-953d-4d8c-a838-6e48b2e029e2": "SKILL_MEDICINE",
+    "class-feature-31128_226c57b9-bfde-4e54-a2a8-4309d2bc26d5": "32676",
+    "class-feature-30977_160efbb6-db1f-4f36-a12d-f231990c4669": "19946",
+    "class-feature-30966_fcc45fe6-efc8-4ea6-b0ec-5070f870f8db": "ATTRIBUTE_DEX",
+    "class-feature-30966_3909a5dd-1df6-4f6b-a287-17275228e686": "ATTRIBUTE_WIS",
+    "class-feature-30966_a36ab775-c49c-408f-a84a-dccef98a9243": "ATTRIBUTE_CON",
+    "class-feature-30966_b6deef7d-13fb-497a-9f2e-607954bfbf29": "ATTRIBUTE_STR",
+    "class-feature-30987_17424b70-0636-4c0e-b966-7f90256afc0b": "SKILL_INTIMIDATION",
+    "class-feature-31129_87f751fa-6cb5-44cf-a6fa-85d437927cb8": "32835",
+    "class-feature-30978_0856cfe8-16ef-4039-a351-9ad0336b7bdf": "20007",
+    "class-feature-30971_8e506dbc-ffb8-44a3-864f-31d590c712a3": "20051",
+    "class-feature-30988_435f0bcc-1064-422a-b2ff-a06db35be72d": "SKILL_SOCIETY",
+    "background_a49a8ec6-5000-4a50-8edd-0fe091857ced_6d78615d-c3da-4a85-8af7-85cf17d2b47e_5d2a94fd-586e-4174-aedb-dbd99ab01810": "SKILL_NATURE",
+    "ancestry-section-491735390724817_9f26290c-a2db-4c45-9b34-5053e60c106d-1_20031_d624594a-2cdc-4d45-82f3-c5a90a341c61_e45b21ec-7ce6-4a0e-8c09-63072f2bc9e7": "1436",
+    "ancestry-section-491735390724817_9f26290c-a2db-4c45-9b34-5053e60c106d-1_20031_2e7a3d94-3feb-454b-8db7-2d028fc05942": "20205",
+    "class-feature-30975_7321a331-60eb-4fc6-a9cb-e76f92b16cef_19919_1e323240-f76f-42e9-bf07-7339bdab53a5": "99761770-29a1-4aa0-8f0d-40323ea438e5",
+    "class-feature-31128_226c57b9-bfde-4e54-a2a8-4309d2bc26d5_32676_4667de06-4cf6-4a05-b7e2-bb313b99bcd6": "1528fa59-8a1e-4a3e-b493-7b5c7bdf8f8e",
+    "class-feature-31263_5b0d50cc-9092-43fb-a81e-b4557ac76338": "34e52358-f924-4624-be83-7a64c639fd32"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 19875,
+     "operations": [
+      {
+       "id": "e45b21ec-7ce6-4a0e-8c09-63072f2bc9e7",
+       "type": "select",
+       "data": {
+        "title": "Select an Ancestry",
+        "modeType": "FILTERED",
+        "optionType": "TRAIT",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "ce97e46a-fc00-4a70-a59a-4e7f32ff85db",
+         "type": "TRAIT",
+         "isAncestry": true
+        }
+       }
+      }
+     ],
+     "name": "Adopted Ancestry",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You’re fully immersed in another ancestry’s culture and traditions, whether born into them, earned through rite of passage, or bonded through a deep friendship or romance. Choose a common ancestry or another ancestry to which you have access. You can select ancestry feats from the ancestry you chose, in addition to your character’s own ancestry, as long as the ancestry feats don’t require any physiological feature that you lack, as determined by the GM.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5115",
+       "book": "Player Core",
+       "page": "252"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "ancestry",
+         "prompt": "PF2E.SpecificRule.AdoptedAncestry.Prompt",
+         "choices": {
+          "filter": [
+           {
+            "not": "item:slug:{actor|system.details.ancestry.trait}"
+           }
+          ],
+          "itemType": "ancestry",
+          "slugsAsValues": true
+         }
+        },
+        {
+         "key": "ActiveEffectLike",
+         "mode": "override",
+         "path": "system.details.ancestry.adopted",
+         "value": "{item|flags.pf2e.rulesSelections.ancestry}"
+        },
+        {
+         "key": "ActiveEffectLike",
+         "mode": "add",
+         "path": "system.details.ancestry.countsAs",
+         "value": "{item|flags.pf2e.rulesSelections.ancestry}"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7560143691375321,
+     "availability": null,
+     "search_tsv": "'access':42B 'addit':54B 'adopt':1A 'ancestri':2A,9B,34B,37B,46B,50B,60B,65B 'anoth':8B,36B 'bond':24B 'born':15B 'charact':57B 'choos':31B 'chose':52B 'common':33B 'cultur':11B 'deep':27B 'determin':77B 'earn':18B 'feat':47B,66B 'featur':72B 'friendship':28B 'fulli':5B 'gm':80B 'immers':6B 'lack':75B 'long':62B 'passag':22B 'physiolog':71B 're':4B 'requir':69B 'rite':20B 'romanc':30B 'select':45B 'tradit':13B 'whether':14B"
+    },
+    {
+     "id": 19919,
+     "operations": [
+      {
+       "id": "1e323240-f76f-42e9-bf07-7339bdab53a5",
+       "type": "select",
+       "data": {
+        "title": "Select a Skill",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "99761770-29a1-4aa0-8f0d-40323ea438e5",
+          "type": "CUSTOM",
+          "title": "Acrobatics",
+          "description": "",
+          "operations": [
+           {
+            "id": "f509919e-7aa4-410c-a4c7-78bb0f70b144",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ACROBATICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "34bb4632-2f77-4a4e-8b38-99fa19386d0f",
+          "type": "CUSTOM",
+          "title": "Arcana",
+          "description": "",
+          "operations": [
+           {
+            "id": "77a34af3-d033-45e9-8281-062228a152b0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ARCANA",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "863dbb98-9411-41f0-82c2-5bb7dfcaf57d",
+          "type": "CUSTOM",
+          "title": "Athletics",
+          "description": "",
+          "operations": [
+           {
+            "id": "a9c48d22-c6d1-43e1-b8af-44a91092f4d6",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ATHLETICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "4033d822-4e72-4740-aa40-62990513b1c5",
+          "type": "CUSTOM",
+          "title": "Crafting",
+          "description": "",
+          "operations": [
+           {
+            "id": "b4c113c4-2d6e-4897-8d89-1773e6a07fb5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_CRAFTING",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "86628e99-4646-414c-b082-b346f609637d",
+          "type": "CUSTOM",
+          "title": "Deception",
+          "description": "",
+          "operations": [
+           {
+            "id": "17677a1d-8791-41e3-b5cf-5e19e8168530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DECEPTION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "31259bc7-b137-4b5b-9193-07f96a3b3377",
+          "type": "CUSTOM",
+          "title": "Diplomacy",
+          "description": "",
+          "operations": [
+           {
+            "id": "9885abf6-e68b-45e9-a8ad-ea4a725c9b61",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DIPLOMACY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "3b97e9d5-6276-491b-8b55-a962cab38024",
+          "type": "CUSTOM",
+          "title": "Intimidation",
+          "description": "",
+          "operations": [
+           {
+            "id": "4a6a3190-ba4d-4e6a-972a-b736fd16a018",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_INTIMIDATION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cb8cb834-52e7-45d3-9891-a623f1412aa0",
+          "type": "CUSTOM",
+          "title": "Medicine",
+          "description": "",
+          "operations": [
+           {
+            "id": "a323c65f-2122-42d1-ada3-ed7eb0821c5e",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_MEDICINE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "904b4089-5c8a-4d67-8467-680d849747bd",
+          "type": "CUSTOM",
+          "title": "Nature",
+          "description": "",
+          "operations": [
+           {
+            "id": "db4f3d09-c0f7-4728-ab5e-733c9edb1530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_NATURE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "ebdadff0-1dcc-4c37-a4a1-a7309a10debe",
+          "type": "CUSTOM",
+          "title": "Occultism",
+          "description": "",
+          "operations": [
+           {
+            "id": "a710604a-4cca-48ac-bf4c-3c2ee49e510b",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_OCCULTISM",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cc15e4f6-b604-4ae9-a678-86d97f86a879",
+          "type": "CUSTOM",
+          "title": "Performance",
+          "description": "",
+          "operations": [
+           {
+            "id": "d7583963-4229-4cad-8d3f-763b86cdd554",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_PERFORMANCE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "2ef947d9-a5a6-4694-80da-597b32dfbd90",
+          "type": "CUSTOM",
+          "title": "Religion",
+          "description": "",
+          "operations": [
+           {
+            "id": "de8c2052-9948-488c-a349-0c95813382fe",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_RELIGION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "055a403e-8fd3-4ac8-98e2-e0ebe3117ca8",
+          "type": "CUSTOM",
+          "title": "Society",
+          "description": "",
+          "operations": [
+           {
+            "id": "a84188f5-ae4a-4297-9d4e-184ddebf6128",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SOCIETY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "553d6796-7b71-4f2b-b938-9bb0ecac2258",
+          "type": "CUSTOM",
+          "title": "Stealth",
+          "description": "",
+          "operations": [
+           {
+            "id": "66e6c85e-a01a-4e52-bdbc-706b509c3e16",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_STEALTH",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "0f84226c-2133-4a27-8f93-3e5191241ce7",
+          "type": "CUSTOM",
+          "title": "Survival",
+          "description": "",
+          "operations": [
+           {
+            "id": "aefa8688-982f-4fd5-8c77-8721b37016f5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SURVIVAL",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "db3acf4c-3903-478d-a2ac-3ca7fa1e729b",
+          "type": "CUSTOM",
+          "title": "Thievery",
+          "description": "",
+          "operations": [
+           {
+            "id": "420820f4-44c4-40f2-9d8d-184a1fb9acf0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_THIEVERY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "dd462888-a8f8-4909-9e73-ffd6e329e751",
+          "type": "CUSTOM",
+          "title": "Lore",
+          "description": "",
+          "operations": []
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Assurance",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in at least one skill"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Even in the worst circumstances, you can perform basic tasks. Choose a skill you're trained in. You can forgo rolling a skill check for that skill to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers).\n\n(⇧Trained: {{12+level}})\n\n(⇧Expert: {{14+level}})\n\n(⇧Master: {{16+level}})\n\n(⇧Legendary: {{18+level}})",
+     "special": "You can select this feat multiple times. Each time, choose a different skill and gain the benefits for that skill.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5121",
+       "book": "Player Core",
+       "page": "252"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "assurance",
+         "prompt": "PF2E.SpecificRule.Prompt.Skill",
+         "choices": [
+          {
+           "label": "PF2E.SkillAcr",
+           "value": "acrobatics"
+          },
+          {
+           "label": "PF2E.SkillArc",
+           "value": "arcana"
+          },
+          {
+           "label": "PF2E.SkillAth",
+           "value": "athletics"
+          },
+          {
+           "label": "PF2E.SkillCra",
+           "value": "crafting"
+          },
+          {
+           "label": "PF2E.SkillDec",
+           "value": "deception"
+          },
+          {
+           "label": "PF2E.SkillDip",
+           "value": "diplomacy"
+          },
+          {
+           "label": "PF2E.SkillItm",
+           "value": "intimidation"
+          },
+          {
+           "label": "PF2E.SkillMed",
+           "value": "medicine"
+          },
+          {
+           "label": "PF2E.SkillNat",
+           "value": "nature"
+          },
+          {
+           "label": "PF2E.SkillOcc",
+           "value": "occultism"
+          },
+          {
+           "label": "PF2E.SkillPrf",
+           "value": "performance"
+          },
+          {
+           "label": "PF2E.SkillRel",
+           "value": "religion"
+          },
+          {
+           "label": "PF2E.SkillSoc",
+           "value": "society"
+          },
+          {
+           "label": "PF2E.SkillSte",
+           "value": "stealth"
+          },
+          {
+           "label": "PF2E.SkillSur",
+           "value": "survival"
+          },
+          {
+           "label": "PF2E.SkillThi",
+           "value": "thievery"
+          },
+          {
+           "label": "PF2E.SkillLore",
+           "value": "lore"
+          }
+         ]
+        },
+        {
+         "key": "SubstituteRoll",
+         "slug": "assurance",
+         "label": "PF2E.SpecificRule.SubstituteRoll.Assurance",
+         "value": 10,
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}"
+        },
+        {
+         "key": "AdjustModifier",
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}",
+         "suppress": true,
+         "predicate": [
+          "substitute:assurance",
+          {
+           "not": "bonus:type:proficiency"
+          }
+         ]
+        }
+       ]
+      },
+      "canSelectMultipleTimes": true,
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1460,
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4918231942996785,
+     "availability": null,
+     "search_tsv": "'10':35B '12':49B '14':52B '16':55B '18':58B 'appli':41B 'assur':1A 'basic':10B 'bonus':38B,44B 'check':25B 'choos':12B 'circumst':6B 'even':2B 'expert':51B 'forgo':21B 'instead':30B 'legendari':57B 'level':50B,53B,56B,59B 'master':54B 'modifi':47B 'penalti':45B 'perform':9B 'profici':37B 're':16B 'receiv':31B 'result':33B 'roll':22B 'skill':14B,24B,28B 'task':11B 'train':17B,48B 'worst':5B"
+    },
+    {
+     "id": 19946,
+     "operations": null,
+     "name": "Battle Medicine",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Medicine"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": "You're holding or wearing a healer's toolkit.",
+     "access": null,
+     "description": "You can patch up wounds, even in combat. Attempt a Medicine check with the same DC as for [Treat Wounds](link_action_19864) and restore the corresponding amount of HP; this doesn’t remove the wounded condition. As with [Treat Wounds](link_action_19864), you can attempt checks against higher DCs if you have the minimum proficiency rank. The target is then immune to your Battle Medicine for 1 day. This does not make them immune to, or otherwise count as, [Treat Wounds](link_action_19864).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5125",
+       "book": "Player Core",
+       "page": "253"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1442,
+      1433,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6504518758038491,
+     "availability": null,
+     "search_tsv": "'1':71B '19864':25B,46B,88B 'action':24B,45B,87B 'amount':30B 'attempt':11B,49B 'battl':1A,68B 'check':14B,50B 'combat':10B 'condit':39B 'correspond':29B 'count':82B 'day':72B 'dc':18B 'dcs':53B 'doesn':34B 'even':8B 'higher':52B 'hp':32B 'immun':65B,78B 'link':23B,44B,86B 'make':76B 'medicin':2A,13B,69B 'minimum':58B 'otherwis':81B 'patch':5B 'profici':59B 'rank':60B 'remov':36B 'restor':27B 'target':62B 'treat':21B,42B,84B 'wound':7B,22B,38B,43B,85B"
+    },
+    {
+     "id": 19983,
+     "operations": [],
+     "name": "Cat Fall",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Acrobatics"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your catlike aerial acrobatics allow you to cushion your falls. Treat falls as 10 feet shorter. If you’re an expert in Acrobatics, treat falls as 25 feet shorter and 50 feet if you’re a master. If you’re legendary in Acrobatics, you always land on your feet and don’t take damage, regardless of the distance of the fall.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5131",
+       "book": "Player Core",
+       "page": "253"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5345300989678044,
+     "availability": null,
+     "search_tsv": "'10':16B '25':29B '50':33B 'acrobat':6B,25B,45B 'aerial':5B 'allow':7B 'alway':47B 'cat':1A 'catlik':4B 'cushion':10B 'damag':56B 'distanc':60B 'expert':23B 'fall':2A,12B,14B,27B,63B 'feet':17B,30B,34B,51B 'land':48B 'legendari':43B 'master':39B 're':21B,37B,42B 'regardless':57B 'shorter':18B,31B 'take':55B 'treat':13B,26B"
+    },
+    {
+     "id": 20007,
+     "operations": [
+      {
+       "id": "320d5132-62ec-4ee9-8a7e-7736ab2a1d70",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19612,
+        "text": "**Combat Climber** You’re not off-guard while Climbing and can Climb with a hand occupied. You must still use another hand and both legs to Climb."
+       }
+      }
+     ],
+     "name": "Combat Climber",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Athletics"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your techniques allow you to fight as you climb. You’re not off-guard while Climbing and can [Climb](link_action_19612) with a hand occupied. You must still use another hand and both legs to [Climb](link_action_19612).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5134",
+       "book": "Player Core",
+       "page": "253"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7823850126597428,
+     "availability": null,
+     "search_tsv": "'19612':25B,43B 'action':24B,42B 'allow':5B 'anoth':34B 'climb':11B,19B,22B,40B 'climber':2A 'combat':1A 'fight':8B 'guard':17B 'hand':28B,35B 'leg':38B 'link':23B,41B 'must':31B 'occupi':29B 'off-guard':15B 're':13B 'still':32B 'techniqu':4B 'use':33B"
+    },
+    {
+     "id": 20051,
+     "operations": [],
+     "name": "Diehard",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "It takes more to kill you than most. You die from the dying condition at dying 5, rather than dying 4.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5140",
+       "book": "Player Core",
+       "page": "254"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ActiveEffectLike",
+         "mode": "upgrade",
+         "path": "system.attributes.dying.max",
+         "value": 5
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6034082238070966,
+     "availability": null,
+     "search_tsv": "'4':22B '5':18B 'condit':15B 'die':11B,14B,17B,21B 'diehard':1A 'kill':6B 'rather':19B 'take':3B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 32211,
+     "operations": [
+      {
+       "id": "1ffac331-bd50-4f14-a355-685ddef8b8f0",
+       "type": "giveItem",
+       "data": {
+        "itemId": 15506
+       }
+      }
+     ],
+     "name": "Crane Stance",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": "You are unarmored",
+     "access": null,
+     "description": "Your arms flutter like a crane's wings. You gain a +1 circumstance bonus to AC, but the only [Strikes](link_action_19856) you can make are [crane wing](link_item_15506) attacks. These deal 1d6 bludgeoning damage; are in the brawling group; and have the [agile](link_trait_1569), [finesse](link_trait_1570), [nonlethal](link_trait_1571), and [unarmed](link_trait_2398) traits.\n\nWhile in Crane Stance, reduce the DC for [High Jump](link_action_19727) and [Long Jump](link_action_19738) by 5, and when you [Leap](link_action_19735), you can move an additional 5 feet horizontally or 2 feet vertically.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5976",
+       "book": "Player Core 2",
+       "page": "118"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      3630,
+      1480
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 6967363626153661,
+     "availability": null,
+     "search_tsv": "'+1':14B '15506':34B '1569':52B '1570':56B '1571':60B '19727':79B '19735':94B '19738':85B '19856':25B '1d6':38B '2':104B '2398':65B '5':87B,100B 'ac':18B 'action':24B,78B,84B,93B 'addit':99B 'agil':49B 'arm':4B 'attack':35B 'bludgeon':39B 'bonus':16B 'brawl':44B 'circumst':15B 'crane':1A,8B,30B,69B 'damag':40B 'dc':73B 'deal':37B 'feet':101B,105B 'finess':53B 'flutter':5B 'gain':12B 'group':45B 'high':75B 'horizont':102B 'item':33B 'jump':76B,82B 'leap':91B 'like':6B 'link':23B,32B,50B,54B,58B,63B,77B,83B,92B 'long':81B 'make':28B 'move':97B 'nonleth':57B 'reduc':71B 'stanc':2A,70B 'strike':22B 'trait':51B,55B,59B,64B,66B 'unarm':62B 'vertic':106B 'wing':10B,31B"
+    },
+    {
+     "id": 30999,
+     "operations": [],
+     "name": "Flurry of Blows",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Make two unarmed [Strikes](link_action_19856). If both hit the same creature, combine their damage for the purpose of resistances and weaknesses. Apply your multiple attack penalty to the [Strikes](link_action_19856) normally. As a [flourish](link_trait_1462) ability, you can use Flurry of Blows only once per turn.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      1462,
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 1391548415062148,
+     "availability": null,
+     "search_tsv": "'1462':44B '19856':10B,37B 'abil':45B 'action':9B,36B 'appli':27B 'attack':30B 'blow':3A,51B 'combin':17B 'creatur':16B 'damag':19B 'flourish':41B 'flurri':1A,49B 'hit':13B 'link':8B,35B,42B 'make':4B 'multipl':29B 'normal':38B 'penalti':31B 'per':54B 'purpos':22B 'resist':24B 'strike':7B,34B 'trait':43B 'turn':55B 'two':5B 'unarm':6B 'use':48B 'weak':26B"
+    },
+    {
+     "id": 32589,
+     "operations": null,
+     "name": "Mountain Stance",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": "You are unarmored and touching the ground",
+     "access": null,
+     "description": "You enter the stance of an implacable mountain—a technique created by dwarven monks—allowing you to strike with the weight of an avalanche and block blows with your garments. The only [Strikes](link_action_19856) you can make are falling stone [unarmed](link_trait_2398) attacks. These deal 1d8 bludgeoning damage; are in the brawling group; and have the [forceful](link_trait_1598), [nonlethal](link_trait_1571), and [unarmed](link_trait_2398) traits.\n\nWhile in Mountain Stance, you gain a +4 item bonus to AC and a +2 circumstance bonus to any defenses against [Reposition](link_action_19843), [Shove](link_action_19849), [Trip](link_action_19865), and other forced movement effects. You have a Dexterity modifier cap to your AC of +0, meaning you don't add your Dexterity to your AC, and your Speeds are all reduced by 5 feet. The item bonus to AC from Mountain Stance is cumulative with armor potency runes on your explorer's clothing, mystic armor, and bands of force.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5980",
+       "book": "Player Core 2",
+       "page": "118"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      3630,
+      1480
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4761299094336536,
+     "availability": null,
+     "search_tsv": "'+0':125B '+2':91B '+4':84B '1571':70B '1598':66B '19843':101B '19849':105B '19856':38B '19865':109B '1d8':52B '2398':48B,75B '5':143B 'ac':88B,123B,135B,149B 'action':37B,100B,104B,108B 'add':130B 'allow':17B 'armor':156B,165B 'attack':49B 'avalanch':26B 'band':167B 'block':28B 'blow':29B 'bludgeon':53B 'bonus':86B,93B,147B 'brawl':58B 'cap':120B 'circumst':92B 'cloth':163B 'creat':13B 'cumul':154B 'damag':54B 'deal':51B 'defens':96B 'dexter':118B,132B 'dwarven':15B 'effect':114B 'enter':4B 'explor':161B 'fall':43B 'feet':144B 'forc':63B,112B,169B 'gain':82B 'garment':32B 'group':59B 'implac':9B 'item':85B,146B 'link':36B,46B,64B,68B,73B,99B,103B,107B 'make':41B 'mean':126B 'modifi':119B 'monk':16B 'mountain':1A,10B,79B,151B 'movement':113B 'mystic':164B 'nonleth':67B 'potenc':157B 'reduc':141B 'reposit':98B 'rune':158B 'shove':102B 'speed':138B 'stanc':2A,6B,80B,152B 'stone':44B 'strike':20B,35B 'techniqu':12B 'trait':47B,65B,69B,74B,76B 'trip':106B 'unarm':45B,72B 'weight':23B"
+    },
+    {
+     "id": 32676,
+     "operations": [
+      {
+       "id": "6192ba48-ac6a-47d5-b65f-39a8ef598d5b",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "MONK:::-:::DIVINE:::ATTRIBUTE_WIS"
+       }
+      },
+      {
+       "id": "19eb8932-dbe1-417b-a0ed-4e70776d1288",
+       "type": "adjValue",
+       "data": {
+        "variable": "SPELL_ATTACK",
+        "value": {
+         "value": "T"
+        }
+       }
+      },
+      {
+       "id": "d242de3d-f7fc-4148-983c-ff6cfcf4c68d",
+       "type": "adjValue",
+       "data": {
+        "variable": "SPELL_DC",
+        "value": {
+         "value": "T"
+        }
+       }
+      },
+      {
+       "id": "9183bae6-9854-499a-b14e-c39395f0d85d",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      },
+      {
+       "id": "4667de06-4cf6-4a05-b7e2-bb313b99bcd6",
+       "type": "select",
+       "data": {
+        "title": "Choose a Spell",
+        "modeType": "PREDEFINED",
+        "optionType": "SPELL",
+        "optionsPredefined": [
+         {
+          "id": "cde83d55-e235-4c85-9512-b7a292ee3300",
+          "type": "SPELL",
+          "operation": {
+           "id": "094cddb7-4ee2-47d0-b551-2fa605a63675",
+           "type": "giveSpell",
+           "data": {
+            "type": "FOCUS",
+            "castingSource": "MONK",
+            "spellId": 6385
+           }
+          }
+         },
+         {
+          "id": "1528fa59-8a1e-4a3e-b493-7b5c7bdf8f8e",
+          "type": "SPELL",
+          "operation": {
+           "id": "1de86cfd-fcfa-4191-9e63-d2d2a1de79f3",
+           "type": "giveSpell",
+           "data": {
+            "type": "NORMAL",
+            "spellId": 6386
+           }
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Qi Spells",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You have cultivated your qi to produce magical effects. You gain [inner upheaval](link_spell_6385), [qi rush](link_spell_6386), or another 1st-rank monk qi spell you have access to.",
+     "special": "You can select this feat more than once, choosing a different spell each time.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5981",
+       "book": "Player Core 2",
+       "page": "119"
+      },
+      "foundry": {
+       "rules": []
+      },
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5826878631289800,
+     "availability": null,
+     "search_tsv": "'1st':27B '1st-rank':26B '6385':18B '6386':23B 'access':34B 'anoth':25B 'cultiv':5B 'effect':11B 'gain':13B 'inner':14B 'link':16B,21B 'magic':10B 'monk':29B 'produc':9B 'qi':1A,7B,19B,30B 'rank':28B 'rush':20B 'spell':2A,17B,22B,31B 'upheav':15B"
+    },
+    {
+     "id": 32835,
+     "operations": [
+      {
+       "id": "db520c56-75f6-452c-9a5e-19a745d2cf4d",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 30999,
+        "text": "**Stunning Blows** When you target the same creature with two Strikes from your Flurry of Blows, you can try to stun the creature. If either Strike hits and deals damage, the target must succeed at a Fortitude save against your class DC or be stunned 1 (or stunned 3 on a critical failure). This is an incapacitation effect."
+       }
+      }
+     ],
+     "name": "Stunning Blows",
+     "actions": null,
+     "level": 2,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Flurry of Blows"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "The focused power of your flurry threatens to overwhelm your opponent. When you target the same creature with two [Strikes](link_action_19856) from your [Flurry of Blows](link_feat_30999), you can try to stun the creature. If either [Strike](link_action_19856) hits and deals damage, the target must succeed at a Fortitude save against your class DC or be stunned 1 (or stunned 3 on a critical failure). This is an [incapacitation](link_trait_1481) effect.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5989",
+       "book": "Player Core 2",
+       "page": "121"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "RollOption",
+         "domain": "damage",
+         "option": "stunning-blows",
+         "toggleable": true
+        },
+        {
+         "key": "Note",
+         "text": "PF2E.SpecificRule.Monk.StunningFist.Note",
+         "title": "{item|name}",
+         "selector": "strike-damage",
+         "predicate": [
+          "stunning-blows"
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 65597054167446,
+     "availability": null,
+     "search_tsv": "'1':66B '1481':80B '19856':25B,46B '3':69B '30999':33B 'action':24B,45B 'blow':2A,30B 'class':61B 'creatur':19B,40B 'critic':72B 'damag':50B 'dc':62B 'deal':49B 'effect':81B 'either':42B 'failur':73B 'feat':32B 'flurri':8B,28B 'focus':4B 'fortitud':57B 'hit':47B 'incapacit':77B 'link':23B,31B,44B,78B 'must':53B 'oppon':13B 'overwhelm':11B 'power':5B 'save':58B 'strike':22B,43B 'stun':1A,38B,65B,68B 'succeed':54B 'target':16B,52B 'threaten':9B 'trait':79B 'tri':36B 'two':21B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20063,
+     "operations": [],
+     "name": "Distracting Shadows",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You have learned to remain hidden by using larger folk as a distraction to avoid drawing attention to yourself. You can use creatures that are at least one size larger than you (usually medium or larger) as cover for the [Hide](link_action_19726) and [Sneak](link_action_19850) actions, though you still can't use such creatures as cover for other uses, such as the [Take Cover](link_action_19860) action.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4455",
+       "book": "Player Core",
+       "page": "60"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 7974507630310229,
+     "availability": null,
+     "search_tsv": "'19726':46B '19850':51B '19860':73B 'action':45B,50B,52B,72B,74B 'attent':19B 'avoid':17B 'cover':40B,62B,70B 'creatur':25B,60B 'distract':1A,15B 'draw':18B 'folk':12B 'hidden':8B 'hide':43B 'larger':11B,32B,38B 'learn':5B 'least':29B 'link':44B,49B,71B 'medium':36B 'one':30B 'remain':7B 'shadow':2A 'size':31B 'sneak':48B 'still':55B 'take':69B 'though':53B 'use':10B,24B,58B,65B 'usual':35B"
+    },
+    {
+     "id": 20205,
+     "operations": [],
+     "name": "Halfling Luck",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per day",
+     "cost": null,
+     "trigger": "You fail a skill check or saving throw.",
+     "requirements": null,
+     "access": null,
+     "description": "Your happy-go-lucky nature makes it seem like misfortune avoids you, and to an extent, that might even be true. You can reroll the triggering check, but you must use the new result, even if it's worse.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4458",
+       "book": "Player Core",
+       "page": "60"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1460,
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 849602522077222,
+     "availability": null,
+     "search_tsv": "'avoid':14B 'check':30B 'even':22B,38B 'extent':19B 'go':6B 'halfl':1A 'happi':5B 'happy-go-lucki':4B 'like':12B 'luck':2A 'lucki':7B 'make':9B 'might':21B 'misfortun':13B 'must':33B 'natur':8B 'new':36B 'rerol':27B 'result':37B 'seem':11B 'trigger':29B 'true':24B 'use':34B 'wors':42B"
+    },
+    {
+     "id": 20031,
+     "operations": [
+      {
+       "id": "d624594a-2cdc-4d45-82f3-c5a90a341c61",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 19875
+       }
+      },
+      {
+       "id": "2e7a3d94-3feb-454b-8db7-2d028fc05942",
+       "type": "select",
+       "data": {
+        "title": "Select an Ancestry Feat",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "2a88522c-a0de-47d7-a980-914cf0572e88",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [],
+         "abilityBlockType": "feat",
+         "isFromAncestry": true
+        }
+       }
+      }
+     ],
+     "name": "Cultural Adaptability",
+     "actions": null,
+     "level": 5,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "During your adventures, you've honed your ability to adapt to the culture of the predominant ancestry around you. You gain the [Adopted Ancestry](link_feat_19875) general feat, and you also gain one 1st-level ancestry feat from the ancestry you chose for the [Adopted Ancestry](link_feat_19875) feat.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4465",
+       "book": "Player Core",
+       "page": "60"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "GrantItem",
+         "uuid": "Compendium.pf2e.feats-srd.Item.Adopted Ancestry"
+        },
+        {
+         "key": "ChoiceSet",
+         "flag": "feat",
+         "prompt": "PF2E.SpecificRule.Prompt.LevelOneAncestryFeat",
+         "choices": {
+          "filter": [
+           {
+            "eq": [
+             "item:trait",
+             "{actor|system.details.ancestry.adopted}"
+            ]
+           },
+           "item:level:1"
+          ]
+         },
+         "adjustName": false
+        },
+        {
+         "key": "GrantItem",
+         "uuid": "{item|flags.pf2e.rulesSelections.feat}"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 3156042846079658,
+     "availability": null,
+     "search_tsv": "'19875':29B,53B '1st':38B '1st-level':37B 'abil':10B 'adapt':2A,12B 'adopt':25B,49B 'adventur':5B 'also':34B 'ancestri':19B,26B,40B,44B,50B 'around':20B 'chose':46B 'cultur':1A,15B 'feat':28B,31B,41B,52B,54B 'gain':23B,35B 'general':30B 'hone':8B 'level':39B 'link':27B,51B 'one':36B 'predomin':18B 've':7B"
+    }
+   ],
+   "otherFeats": [],
+   "classFeatures": [
+    {
+     "id": 31170,
+     "operations": [
+      {
+       "id": "74f7d96e-78c1-47a8-b08d-cb4e85d2102d",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 30999
+       }
+      }
+     ],
+     "name": "Flurry of Blows",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You can attack rapidly with the [Flurry of Blows](link_feat_30999) action.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 1475773479929729,
+     "availability": null,
+     "search_tsv": "'30999':15B 'action':16B 'attack':6B 'blow':3A,12B 'feat':14B 'flurri':1A,10B 'link':13B 'rapid':7B"
+    },
+    {
+     "id": 31169,
+     "operations": [
+      {
+       "id": "6e2a39c9-5401-4192-a2a2-7ecefbb4a7df",
+       "type": "giveItem",
+       "data": {
+        "itemId": 15475
+       }
+      }
+     ],
+     "name": "Powerful Fist",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your fists are deadly weapons. The damage die for your fist increases to 1d6 instead of 1d4. You don’t take the normal –2 circumstance penalty when making a lethal attack with your fist or any other [unarmed](link_trait_2398) attacks.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=60",
+       "book": "Player Core 2",
+       "page": "114"
+      }
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4306968733775302,
+     "availability": null,
+     "search_tsv": "'1d4':19B '1d6':16B '2':26B '2398':43B 'attack':33B,44B 'circumst':27B 'damag':9B 'dead':6B 'die':10B 'fist':2A,4B,13B,36B 'increas':14B 'instead':17B 'lethal':32B 'link':41B 'make':30B 'normal':25B 'penalti':28B 'power':1A 'take':23B 'trait':42B 'unarm':40B 'weapon':7B"
+    },
+    {
+     "id": 31255,
+     "operations": [
+      {
+       "id": "8782cf26-030b-4a4c-b4aa-3ebcb7855f1b",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SPEED",
+        "value": 10,
+        "type": "status",
+        "text": ""
+       }
+      }
+     ],
+     "name": "Incredible Movement +10 feet",
+     "actions": null,
+     "level": 3,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You move like the wind. You gain a +10-foot status bonus to your Speed whenever you’re not wearing armor.You move like the wind. The bonus increases by 5 feet for every 4 levels you have beyond 3rd.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8573431361659592,
+     "availability": null,
+     "search_tsv": "'+10':3A,13B '3rd':43B '4':38B '5':34B 'armor.you':25B 'beyond':42B 'bonus':16B,31B 'everi':37B 'feet':4A,35B 'foot':14B 'gain':11B 'increas':32B 'incred':1A 'level':39B 'like':7B,27B 'move':6B,26B 'movement':2A 're':22B 'speed':19B 'status':15B 'wear':24B 'whenev':20B 'wind':9B,29B"
+    },
+    {
+     "id": 31260,
+     "operations": [],
+     "name": "Mystic Strikes",
+     "actions": null,
+     "level": 3,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Focusing your will into your physical attacks imbues them with mystical energy. Your unarmed attacks become [magical](link_trait_1504), allowing them to get past resistances to non-[magical](link_trait_1504) attacks. However, you still need an item such as [handwraps of mighty blows](link_item_7020) to gain an item bonus to attack rolls or increase your attacks’ weapon damage dice.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=60",
+       "book": "Player Core 2",
+       "page": "114"
+      }
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5364706406113980,
+     "availability": null,
+     "search_tsv": "'1504':22B,34B '7020':50B 'allow':23B 'attack':9B,17B,35B,57B,62B 'becom':18B 'blow':47B 'bonus':55B 'damag':64B 'dice':65B 'energi':14B 'focus':3B 'gain':52B 'get':26B 'handwrap':44B 'howev':36B 'imbu':10B 'increas':60B 'item':41B,49B,54B 'link':20B,32B,48B 'magic':19B,31B 'mighti':46B 'mystic':1A,13B 'need':39B 'non':30B 'past':27B 'physic':8B 'resist':28B 'roll':58B 'still':38B 'strike':2A 'trait':21B,33B 'unarm':16B 'weapon':63B"
+    },
+    {
+     "id": 31261,
+     "operations": [
+      {
+       "id": "7d46fa71-ea08-4a22-ab5c-7cf7b0c976b1",
+       "type": "adjValue",
+       "data": {
+        "variable": "UNARMED_ATTACKS",
+        "value": {
+         "value": "E"
+        }
+       }
+      },
+      {
+       "id": "24f6a75a-e6ba-425e-9019-64504ba85495",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_CRITICAL_SPECIALIZATIONS",
+        "value": "brawling weapons"
+       }
+      },
+      {
+       "id": "f380efc0-bb2e-4937-8f46-2eef95c2c58f",
+       "type": "adjValue",
+       "data": {
+        "variable": "SIMPLE_WEAPONS",
+        "value": {
+         "value": "E"
+        }
+       }
+      }
+     ],
+     "name": "Expert Strikes",
+     "actions": null,
+     "level": 5,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You’ve practiced martial arts and have now surpassed your former skill. Your proficiency ranks for unarmed attacks and simple weapons increase to expert. When you get a critical hit with an unarmed attack in the brawling group, you get its critical specialization effect.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=60",
+       "book": "Player Core 2",
+       "page": "114"
+      }
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8131449084087238,
+     "availability": null,
+     "search_tsv": "'art':7B 'attack':20B,36B 'brawl':39B 'critic':31B,44B 'effect':46B 'expert':1A,26B 'former':13B 'get':29B,42B 'group':40B 'hit':32B 'increas':24B 'martial':6B 'practic':5B 'profici':16B 'rank':17B 'simpl':22B 'skill':14B 'special':45B 'strike':2A 'surpass':11B 'unarm':19B,35B 've':4B 'weapon':23B"
+    },
+    {
+     "id": 31262,
+     "operations": [
+      {
+       "id": "89174501-29e9-4fcf-9aaa-a65a4e703559",
+       "type": "adjValue",
+       "data": {
+        "variable": "PERCEPTION",
+        "value": {
+         "value": "E"
+        }
+       }
+      }
+     ],
+     "name": "Perception Expertise",
+     "actions": null,
+     "level": 5,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You remain alert to threats around you. Your proficiency rank for Perception increases to expert.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 2147586416284063,
+     "availability": null,
+     "search_tsv": "'alert':5B 'around':8B 'expert':17B 'expertis':2A 'increas':15B 'percept':1A,14B 'profici':11B 'rank':12B 'remain':4B 'threat':7B"
+    },
+    {
+     "id": 31256,
+     "operations": [
+      {
+       "id": "31bb7776-aae2-4752-be36-646a84934334",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SPEED",
+        "value": 15,
+        "type": "status",
+        "text": ""
+       }
+      }
+     ],
+     "name": "Incredible Movement +15 feet",
+     "actions": null,
+     "level": 7,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You move like the wind. You gain a +15-foot status bonus to your Speed whenever you’re not wearing armor.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8420111562345041,
+     "availability": null,
+     "search_tsv": "'+15':3A,13B 'armor':25B 'bonus':16B 'feet':4A 'foot':14B 'gain':11B 'incred':1A 'like':7B 'move':6B 'movement':2A 're':22B 'speed':19B 'status':15B 'wear':24B 'whenev':20B 'wind':9B"
+    },
+    {
+     "id": 31263,
+     "operations": [
+      {
+       "id": "5b0d50cc-9092-43fb-a81e-b4557ac76338",
+       "type": "select",
+       "data": {
+        "title": "Select a Save",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "34e52358-f924-4624-be83-7a64c639fd32",
+          "type": "CUSTOM",
+          "title": "Fortitude",
+          "description": "Your proficiency rank for Fortitude saving throws increases to master. When you roll a success on a Fortitude saving throw, you get a critical success instead.",
+          "operations": [
+           {
+            "id": "94b465f2-b781-4393-9f03-5e78d49cebf9",
+            "type": "adjValue",
+            "data": {
+             "variable": "SAVE_FORT",
+             "value": {
+              "value": "M"
+             }
+            }
+           },
+           {
+            "id": "230d946c-ecd9-48c4-a99e-94bfcb2dff54",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SAVE_FORT",
+             "text": "When you roll a success, you get a critical success instead."
+            }
+           },
+           {
+            "id": "e9c417ed-d21b-4a56-b2eb-75f1b2193c8f",
+            "type": "createValue",
+            "data": {
+             "variable": "MONK_SAVES_FORTITUDE",
+             "value": true,
+             "type": "bool"
+            }
+           }
+          ]
+         },
+         {
+          "id": "7e2da8f8-0de2-4a48-b000-5a0f646b02e1",
+          "type": "CUSTOM",
+          "title": "Reflex",
+          "description": "Your proficiency rank for Reflex saving throws increases to master. When you roll a success on a Reflex saving throw, you get a critical success instead.",
+          "operations": [
+           {
+            "id": "1df3eb66-e318-4109-abf2-0685f97b9d02",
+            "type": "adjValue",
+            "data": {
+             "variable": "SAVE_REFLEX",
+             "value": {
+              "value": "M"
+             }
+            }
+           },
+           {
+            "id": "7f5a8657-5916-4eea-880c-106f77356527",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SAVE_REFLEX",
+             "text": "When you roll a success, you get a critical success instead."
+            }
+           },
+           {
+            "id": "913527fc-cb4c-4bd8-9f1b-66d6ccc6d0d5",
+            "type": "createValue",
+            "data": {
+             "variable": "MONK_SAVES_REFLEX",
+             "value": true,
+             "type": "bool"
+            }
+           }
+          ]
+         },
+         {
+          "id": "8d179308-3f02-48af-9367-79dd4cf70d01",
+          "type": "CUSTOM",
+          "title": "Will",
+          "description": "Your proficiency rank for Will saving throws increases to master. When you roll a success on a Will saving throw, you get a critical success instead.",
+          "operations": [
+           {
+            "id": "8673f47f-7614-4dfb-a2f3-b453db55b8b9",
+            "type": "adjValue",
+            "data": {
+             "variable": "SAVE_WILL",
+             "value": {
+              "value": "M"
+             }
+            }
+           },
+           {
+            "id": "d5bc87c0-48c5-4f40-9998-52e5496a5519",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SAVE_WILL",
+             "text": "When you roll a success, you get a critical success instead."
+            }
+           },
+           {
+            "id": "325ef42e-e218-4e13-adeb-b5536027557f",
+            "type": "createValue",
+            "data": {
+             "variable": "MONK_SAVES_WILL",
+             "value": true,
+             "type": "bool"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Path to Perfection",
+     "actions": null,
+     "level": 7,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You have progressed along your own path to enlightenment. Choose your Fortitude, Reflex, or Will saving throw. Your proficiency rank for the chosen saving throw increases to master. When you roll a success on the chosen saving throw, you get a critical success instead.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=60",
+       "book": "Player Core 2",
+       "page": "114"
+      }
+     },
+     "traits": [
+      3630
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8807084238146388,
+     "availability": null,
+     "search_tsv": "'along':7B 'choos':13B 'chosen':26B,39B 'critic':45B 'enlighten':12B 'fortitud':15B 'get':43B 'increas':29B 'instead':47B 'master':31B 'path':1A,10B 'perfect':3A 'profici':22B 'progress':6B 'rank':23B 'reflex':16B 'roll':34B 'save':19B,27B,40B 'success':36B,46B 'throw':20B,28B,41B"
+    },
+    {
+     "id": 31219,
+     "operations": [
+      {
+       "id": "cd80f3bf-88ea-471a-93e4-4d1720db08ed",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_SPECIALIZATION",
+        "value": true
+       }
+      }
+     ],
+     "name": "Weapon Specialization",
+     "actions": null,
+     "level": 7,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You’ve learned how to inflict greater injuries with the weapons you know best. You deal 2 additional damage with weapons and unarmed attacks in which you are an expert. This damage increases to 3 if you’re a master and 4 if you’re legendary.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3627,
+      3628,
+      3629,
+      3630,
+      3633
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 2118896408973848,
+     "availability": null,
+     "search_tsv": "'2':19B '3':37B '4':44B 'addit':20B 'attack':26B 'best':16B 'damag':21B,34B 'deal':18B 'expert':32B 'greater':9B 'increas':35B 'inflict':8B 'injuri':10B 'know':15B 'learn':5B 'legendari':48B 'master':42B 're':40B,47B 'special':2A 'unarm':25B 've':4B 'weapon':1A,13B,23B"
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 20740,
+     "operations": [
+      {
+       "id": "6d73204b-b184-4ea7-b7be-9b8049c6b9d6",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_FORT",
+        "text": "When you roll a success against an emotion effect, you get a critical success instead."
+       }
+      },
+      {
+       "id": "840b34d7-ba09-4d81-b272-973b69b5b4e2",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_REFLEX",
+        "text": "When you roll a success against an emotion effect, you get a critical success instead."
+       }
+      },
+      {
+       "id": "46f3442e-0649-4d83-88e6-bded4f7c0dc2",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SAVE_WILL",
+        "text": "When you roll a success against an emotion effect, you get a critical success instead."
+       }
+      }
+     ],
+     "name": "Gutsy Halfling",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your family line is known for keeping a level head and staving off fear when the chips were down. When you roll a success on a saving throw against an [emotion](link_trait_1486) effect, you get a critical success instead.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=255",
+       "book": "Player Core",
+       "page": "59"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "AdjustDegreeOfSuccess",
+         "type": "save",
+         "selector": "saving-throw",
+         "predicate": [
+          "emotion"
+         ],
+         "adjustment": {
+          "success": "one-degree-better"
+         }
+        }
+       ]
+      }
+     },
+     "traits": [
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 3147156782210643,
+     "availability": null,
+     "search_tsv": "'1486':36B 'chip':19B 'critic':41B 'effect':37B 'emot':33B 'famili':4B 'fear':16B 'get':39B 'gutsi':1A 'halfl':2A 'head':12B 'instead':43B 'keep':9B 'known':7B 'level':11B 'line':5B 'link':34B 'roll':24B 'save':29B 'stave':14B 'success':26B,42B 'throw':30B 'trait':35B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1474,
+    "name": "Halfling",
+    "description": "This indicates content from the halfling ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=621",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 1814241673844771,
+    "search_tsv": "'ancestri':8B 'content':4B 'halfl':1A,7B 'indic':3B"
+   },
+   {
+    "id": 1436,
+    "name": "Human",
+    "description": "This indicates content from the human ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=627",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 3,
+    "uuid": 6771889225659605,
+    "search_tsv": "'ancestri':8B 'content':4B 'human':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "HALFLING"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20776,
+      "operations": [
+       {
+        "id": "1c98e2a2-5228-4d57-bb09-d0c87d3d055a",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "normal vision"
+        }
+       }
+      ],
+      "name": "Normal Vision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "In bright light, such as sunlight, you can observe things clearly. However, creatures and objects in areas of dim light have the concealed condition for you and, in darkness, they're hidden or undetected.  \n  \nYou have the blinded condition while in darkness, though you may be able to see illuminated areas beyond the darkness. If you can see into an illuminated area, it can observe creatures within that illuminated area normally. After being in darkness, sudden exposure to bright light might make you dazzled for a short time, as determined by the GM.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 423202486919968,
+      "availability": null,
+      "search_tsv": "'abl':49B 'area':19B,53B,64B,72B 'beyond':54B 'blind':40B 'bright':4B,81B 'clear':13B 'conceal':25B 'condit':26B,41B 'creatur':15B,68B 'dark':31B,44B,56B,77B 'dazzl':86B 'determin':92B 'dim':21B 'exposur':79B 'gm':95B 'hidden':34B 'howev':14B 'illumin':52B,63B,71B 'light':5B,22B,82B 'make':84B 'may':47B 'might':83B 'normal':1A,73B 'object':17B 'observ':11B,67B 're':33B 'see':51B,60B 'short':89B 'sudden':78B 'sunlight':8B 'thing':12B 'though':45B 'time':90B 'undetect':36B 'vision':2A 'within':69B"
+     },
+     "senseName": "Normal Vision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [
+   {
+    "id": "89ebdf52-f5a5-49f0-960c-26a709ba46ea",
+    "item": {
+     "id": 6749,
+     "name": "Bo Staff",
+     "bulk": "2",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "This strong but slender staff is tapered at the ends and well balanced. It's designed to be an offensive and defensive weapon.",
+     "group": "WEAPON",
+     "hands": "2",
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "",
+     "meta_data": {
+      "hp": 12,
+      "bulk": {},
+      "group": "club",
+      "range": null,
+      "runes": {
+       "property": []
+      },
+      "damage": {
+       "die": "d8",
+       "dice": 1,
+       "extra": "",
+       "damageType": "bludgeoning"
+      },
+      "hp_max": 12,
+      "reload": "",
+      "charges": {},
+      "foundry": {
+       "bonus": 0,
+       "items": [],
+       "rules": [],
+       "bonus_damage": 0,
+       "container_id": null,
+       "splash_damage": 0
+      },
+      "category": "martial",
+      "hardness": 3,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "base_item": "bo-staff",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {
+       "grade": null,
+       "slots": []
+      },
+      "unselectable": false,
+      "broken_threshold": 6,
+      "base_item_content": {
+       "id": 6749,
+       "bulk": "2",
+       "name": "Bo Staff",
+       "size": "MEDIUM",
+       "uuid": 7160181320149169,
+       "group": "WEAPON",
+       "hands": "2",
+       "level": 0,
+       "price": {
+        "sp": 2
+       },
+       "usage": "held in two hands",
+       "rarity": "COMMON",
+       "traits": [
+        3630,
+        1572,
+        1573,
+        1537
+       ],
+       "version": "1.0",
+       "meta_data": {
+        "hp": 0,
+        "bulk": {},
+        "group": "club",
+        "range": null,
+        "runes": {
+         "potency": 0,
+         "property": [],
+         "striking": 0
+        },
+        "damage": {
+         "die": "d8",
+         "dice": 1,
+         "extra": "",
+         "damageType": "bludgeoning"
+        },
+        "hp_max": 0,
+        "reload": "",
+        "charges": {},
+        "foundry": {
+         "bonus": 0,
+         "items": [],
+         "rules": [],
+         "bonus_damage": 0,
+         "container_id": null,
+         "splash_damage": 0
+        },
+        "category": "martial",
+        "hardness": 0,
+        "material": {
+         "type": null,
+         "grade": null
+        },
+        "quantity": 1,
+        "base_item": "bo-staff",
+        "image_url": "",
+        "is_shoddy": false,
+        "starfinder": {},
+        "unselectable": false,
+        "broken_threshold": 0
+       },
+       "operations": null,
+       "description": "This strong but slender staff is tapered at the ends and well balanced. It's designed to be an offensive and defensive weapon.",
+       "availability": null,
+       "content_source_id": 1,
+       "craft_requirements": null
+      }
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 7160181320149169,
+     "price": {
+      "sp": 2
+     },
+     "traits": [
+      3630,
+      1572,
+      1573,
+      1537
+     ],
+     "availability": null,
+     "search_tsv": "'balanc':15B 'bo':1A 'defens':24B 'design':18B 'end':12B 'offens':22B 'slender':6B 'staff':2A,7B 'strong':4B 'taper':9B 'weapon':25B 'well':14B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   }
+  ],
+  "total_bulk": "2",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [
+    {
+     "spell_id": 6386,
+     "source": "MONK"
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "MONK",
+     "type": "-",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "MONK",
+     "type": "-",
+     "tradition": "DIVINE",
+     "attribute": "ATTRIBUTE_WIS"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       14,
+       9,
+       4
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 24,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 6386,
+    "name": "Qi Rush",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "ONE-ACTION",
+    "traits": [
+     1432,
+     3630
+    ],
+    "defense": "",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "description": "Accelerated by your qi, you move with such speed you become a blur. Move two times: two [Strides](link_action_19855), two [Steps](link_action_19853), or one [Stride](link_action_19855) and one [Step](link_action_19853) (in either order). You gain the concealed condition during this movement and until the start of your next turn.",
+    "meta_data": {
+     "focus": true,
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=2054",
+      "book": "Player Core 2",
+      "page": "256"
+     }
+    },
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 5146071637642212,
+    "heightened": {
+     "text": [],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'19853':28B,40B '19855':23B,34B 'acceler':3B 'action':22B,27B,33B,39B 'becom':13B 'blur':15B 'conceal':47B 'condit':48B 'either':42B 'gain':45B 'link':21B,26B,32B,38B 'move':8B,16B 'movement':51B 'next':58B 'one':30B,36B 'order':43B 'qi':1A,6B 'rush':2A 'speed':11B 'start':55B 'step':25B,37B 'stride':20B,31B 'time':18B 'turn':59B 'two':17B,19B,24B",
+    "casting_source": "MONK"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Small",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 15,
+     "bmap": {},
+     "conditionals": [],
+     "total": 40,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 110,
+  "ac": 26,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+17",
+    "parts": {
+     "level": 8,
+     "profValue": 6,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "When you roll a success against an emotion effect, you get a critical success instead.",
+        "source": "Gutsy Halfling"
+       },
+       {
+        "text": "When you roll a success, you get a critical success instead.",
+        "source": "Path to Perfection (Lvl. 7)"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+16",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "When you roll a success against an emotion effect, you get a critical success instead.",
+        "source": "Gutsy Halfling"
+       }
+      ]
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+16",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "When you roll a success against an emotion effect, you get a critical success instead.",
+        "source": "Gutsy Halfling"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)",
+        "source": "Assurance"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+11",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+10",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+10",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+12",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+12",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+12",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+16",
+    "parts": {
+     "level": 8,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus when using the Seek action to find hidden or undetected creatures within 30 feet of you",
+        "source": "Keen Eyes"
+       }
+      ]
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+14",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_WARFARE": {
+    "total": "+10",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+10",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "20",
+    "parts": {
+     "level": 8,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 4,
+    "partial": true
+   },
+   "ATTRIBUTE_CON": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 0,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "KEEN EYES"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "MONK"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "HALFLING"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "MARTIAL DISCIPLE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "GUTSY HALFLING"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "CAT FALL",
+      "DISTRACTING SHADOWS",
+      "CULTURAL ADAPTABILITY",
+      "ADOPTED ANCESTRY",
+      "HALFLING LUCK",
+      "FLURRY OF BLOWS",
+      "CRANE STANCE",
+      "MOUNTAIN STANCE",
+      "ASSURANCE",
+      "QI SPELLS",
+      "BATTLE MEDICINE",
+      "STUNNING BLOWS",
+      "COMBAT CLIMBER",
+      "DIEHARD"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "QI RUSH"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "HALFLING"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "MONK",
+      "HUMANOID",
+      "HALFLING",
+      "HUMAN"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "FLURRY OF BLOWS",
+      "MONK FEAT",
+      "POWERFUL FIST",
+      "SKILL FEAT",
+      "GENERAL FEAT",
+      "INCREDIBLE MOVEMENT +10 FEET",
+      "MYSTIC STRIKES",
+      "SKILL INCREASE",
+      "EXPERT STRIKES",
+      "PERCEPTION EXPERTISE",
+      "INCREDIBLE MOVEMENT +15 FEET",
+      "PATH TO PERFECTION",
+      "WEAPON SPECIALIZATION"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CRANE WING",
+      "POWERFUL FIST"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "21333"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "111"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "7"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "751"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20740"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "19983",
+      "20063",
+      "20031",
+      "19875",
+      "20205",
+      "30999",
+      "32211",
+      "32589",
+      "19919",
+      "32676",
+      "19946",
+      "32835",
+      "20007",
+      "20051"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "6386"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "87"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "30965",
+      "31170",
+      "31126",
+      "31169",
+      "31127",
+      "30975",
+      "30970",
+      "31255",
+      "31260",
+      "30986",
+      "31128",
+      "30977",
+      "30966",
+      "31261",
+      "31262",
+      "30987",
+      "31129",
+      "30978",
+      "30971",
+      "31256",
+      "31263",
+      "30988",
+      "31219",
+      "31131",
+      "30979"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "15506",
+      "15475"
+     ]
+    },
+    "TRAIT_CLASS_MONK_IDS": {
+     "name": "TRAIT_CLASS_MONK_IDS",
+     "type": "num",
+     "value": 3630
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_HALFLING_IDS": {
+     "name": "TRAIT_ANCESTRY_HALFLING_IDS",
+     "type": "num",
+     "value": 1474
+    },
+    "TRAIT_ANCESTRY_HUMAN_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMAN_IDS",
+     "type": "num",
+     "value": 1436
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

@@ -1,10 +1,24 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { dirname, resolve } from "node:path";
 import { readFoundryCharacter, LINK_FLAG } from "../scripts/foundry-read-relay.js";
-import { scrubActorFlags } from "../../WandersGuideUI/server/foundry-actor-scrub.mjs";
-import { findBuilderCharacter, planBuilderUpdate, applyConflict, serverCreateCharacter } from "../../WandersGuideUI/src/process/import/foundry/builder-delta.mjs";
 
 const HOST = "https://amba.wandersguide.site/functions/v1";
+
+const wguiRoots = [
+  resolve(dirname(fileURLToPath(import.meta.url)), "../../WandersGuideUI"),
+  resolve(dirname(fileURLToPath(import.meta.url)), "../../wt/bridge-0.2.13-fixes/WandersGuideUI"),
+];
+const wguiRoot = wguiRoots.find((root) => existsSync(resolve(root, "server/foundry-actor-scrub.mjs")));
+const hasWgui = Boolean(wguiRoot);
+
+async function loadWgui() {
+  const scrub = await import(pathToFileURL(resolve(wguiRoot, "server/foundry-actor-scrub.mjs")));
+  const delta = await import(pathToFileURL(resolve(wguiRoot, "src/process/import/foundry/builder-delta.mjs")));
+  return { scrubActorFlags: scrub.scrubActorFlags, ...delta };
+}
 
 function actorSource(flags) {
   return {
@@ -31,27 +45,27 @@ function actorSource(flags) {
   };
 }
 
-function throughBothScrubs(flags) {
+function throughBothScrubs(flags, scrubActorFlags) {
   const foundry = readFoundryCharacter(actorSource(flags), "ACTOR123");
   return scrubActorFlags(structuredClone(foundry));
 }
 
-test("both scrubs leave the allowlisted link and drop secrets", () => {
+test("Foundry to WG scrub and builder delta", { skip: hasWgui ? false : "WandersGuideUI checkout not found beside this repo" }, async () => {
+  const { scrubActorFlags, findBuilderCharacter, planBuilderUpdate, applyConflict, serverCreateCharacter } = await loadWgui();
+
   const actor = throughBothScrubs({
     other: { token: "secret-token" },
-    "foundry-wanderersguide-import": { wgId: 15, host: HOST, importDigest: "digest", wgLeftovers: { a: 1 }, wgSelections: { "ancestry_op": "7" } },
-  });
-  assert.deepEqual(actor.flags[LINK_FLAG], { wgId: 15, host: HOST, wgSelections: { "ancestry_op": "7" } });
+    [LINK_FLAG]: { wgId: 15, host: HOST, importDigest: "digest", wgLeftovers: { a: 1 }, wgSelections: { "ancestry_op": "7" } },
+  }, scrubActorFlags);
+  assert.deepEqual(actor.flags[LINK_FLAG], { wgId: 15, host: HOST });
   assert.equal(JSON.stringify(actor).includes("secret"), false);
   assert.equal(JSON.stringify(actor).includes("digest"), false);
   assert.equal(actor.items[0].system.flags?.[LINK_FLAG], undefined);
   assert.deepEqual(actor.items[0].flags[LINK_FLAG], { wgItemId: 8 });
-  const bare = throughBothScrubs({ "foundry-wanderersguide-import": {} });
+  const bare = throughBothScrubs({ [LINK_FLAG]: {} }, scrubActorFlags);
   assert.equal(Object.hasOwn(bare.flags, LINK_FLAG), false);
-});
 
-test("lookup, host mismatch, rejected link, idempotent create, and the write body", () => {
-  const linked = throughBothScrubs({ "foundry-wanderersguide-import": { wgId: 15, host: HOST } });
+  const linked = throughBothScrubs({ [LINK_FLAG]: { wgId: 15, host: HOST } }, scrubActorFlags);
   const characters = [{ id: 15, name: "Old", level: 1, updated_at: "t1", inventory: [{ id: 8, name: "Staff" }], meta_data: { calculated_stats: { hp_max: 11 } } }];
   const found = findBuilderCharacter(characters, { wgId: linked.flags[LINK_FLAG].wgId, host: HOST, signedInHost: HOST, worldId: "World1", actorId: "ACTOR123" });
   assert.equal(found.action, "update");
@@ -68,10 +82,10 @@ test("lookup, host mismatch, rejected link, idempotent create, and the write bod
   });
   assert.equal(update.confirm, true);
   assert.equal(update.body.name, "Yutrexxvb");
-  assert.equal(update.body.hp_current, 4);
+  assert.equal(update.body.hp_current, undefined, "session HP is reported, not written");
   assert.equal(update.body.inventory.length, 2);
   assert.equal(update.body.meta_data.calculated_stats.hp_max, 11);
-  assert.equal(update.rows.find((row) => row.field === "hp_current").status, "write");
+  assert.equal(update.rows.find((row) => row.field === "hp_current").status, "not applied");
   const conflict = applyConflict(found.character, { ...found.character, name: "Newer", updated_at: "t2" });
   assert.equal(conflict.stale, true);
   assert.equal(conflict.character.updated_at, "t2");

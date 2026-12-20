@@ -1,0 +1,3779 @@
+{
+ "version": 4,
+ "character": {
+  "id": 85,
+  "name": "Brannoc Runecarver",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 4,
+    "name": "Dwarf",
+    "rarity": "COMMON",
+    "description": "> _Dwarves are a short, stocky people who are often stubborn, fierce, and devoted._\n\nDwarves have a well-earned reputation as a stoic and stern people, but they also have an unbridled zeal and deeply value artisanship. To a stranger, they can seem untrusting and clannish, but to their friends and family, they are warm and caring. While trust from a dwarf is hard-won, once gained it is as strong as iron.\n\nIf you want to play a character who is as hard as nails, a stubborn and unrelenting adventurer, with a mix of rugged toughness and deep wisdom, you should play a dwarf.",
+    "trait_id": 1467,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-dwarf-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 20
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 83
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Gnomish\",\n  \"Goblin\",\n  \"Jotun\",\n  \"Orcish\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CON",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "802db98f-dfe6-4dac-b370-650edb781046",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "physical-feature",
+       "abilityBlockId": 20771
+      }
+     },
+     {
+      "id": "1cfee0a2-58bd-41d0-9b56-6b1ec041198a",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 518845481186385,
+    "deprecated": null,
+    "search_tsv": "'adventur':93B 'also':30B 'artisanship':38B 'care':58B 'charact':82B 'clannish':47B 'deep':101B 'deepli':36B 'devoted._':14B 'dwarf':1A,63B,107B 'dwarv':2B,15B 'earn':20B 'famili':53B 'fierc':12B 'friend':51B 'gain':69B 'hard':66B,86B 'hard-won':65B 'iron':75B 'mix':96B 'nail':88B 'often':10B 'peopl':7B,27B 'play':80B,105B 'reput':21B 'rug':98B 'seem':44B 'short':5B 'stern':26B 'stocki':6B 'stoic':24B 'stranger':41B 'strong':73B 'stubborn':11B,90B 'tough':99B 'trust':60B 'unbridl':33B 'unrel':92B 'untrust':45B 'valu':37B 'want':78B 'warm':56B 'well':19B 'well-earn':18B 'wisdom':102B 'won':67B 'zeal':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "book": "Player Core",
+      "page": "42"
+     }
+    }
+   },
+   "background": {
+    "id": 728,
+    "name": "Artisan",
+    "rarity": "COMMON",
+    "description": "> _As an apprentice, you practiced a particular form of building or crafting, developing a specialized skill. You might have been a blacksmith's apprentice toiling over the forge for countless hours, a young tailor sewing garments of all kinds, or a shipwright shaping the hulls of ships._\n\nChoose two attribute boosts. One must be to Strength or Intelligence, and one is a free attribute boost.\n\nYou're trained in the Crafting skill and the Guild Lore skill. You gain the [Specialty Crafting](link_feat_20570) skill feat.",
+    "operations": [
+     {
+      "id": "5502d43e-91ed-401d-998e-066990cb4052",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "c8479d5b-1c36-44b7-8213-f2307d5371d4",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "1a0e3c62-c44f-415c-9e2a-9e780cd9fc98",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "a2404f04-d554-4a10-aac2-c993b6c23e2e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "90548a74-be04-4fe8-994c-9f3b1ab527d1",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_INT",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "a19e4eb7-cf34-4475-837f-fb04040ff939",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "3443a6a7-e4fb-4b4b-a543-332deaa463e7",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "98d8be35-64c1-4afd-8070-3184dcd0021e",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "6cf474b4-e11a-41e3-88a2-7c69dfdd5536",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_CRAFTING",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "95b6d864-537b-4477-a01b-60b0df1699a3",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20570
+      }
+     },
+     {
+      "id": "88f15c86-6b26-4be8-adbe-42d7f9ac1b2e",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_GUILD",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 2915762362929581,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20570':86B 'apprentic':4B,25B 'artisan':1A 'attribut':51B,65B 'blacksmith':23B 'boost':52B,66B 'build':11B 'choos':49B 'countless':31B 'craft':13B,72B,83B 'develop':14B 'feat':85B,88B 'forg':29B 'form':9B 'free':64B 'gain':80B 'garment':37B 'guild':76B 'hour':32B 'hull':46B 'intellig':59B 'kind':40B 'link':84B 'lore':77B 'might':19B 'must':54B 'one':53B,61B 'particular':8B 'practic':6B 're':68B 'sew':36B 'shape':44B 'ships._':48B 'shipwright':43B 'skill':17B,73B,78B,87B 'special':16B 'specialti':82B 'strength':57B 'tailor':35B 'toil':26B 'train':69B 'two':50B 'young':34B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=409",
+      "book": "Player Core",
+      "page": "84"
+     }
+    }
+   },
+   "class": {
+    "id": 336,
+    "name": "Runesmith",
+    "rarity": "COMMON",
+    "description": "> _At the heart of all communication is the word, and at the heart of all magic is the rune. Equal parts scholar and artist, you devote yourself to the study of these mystic symbols, learning to carve, etch, brand, and paint the building blocks of magic to channel powers greater than yourself._\n\n### During Combat Encounters...\n\nYou make a canvass of the battlefield, tracing beneficial runes onto your allies to strengthen and empower them while looking for opportunities to carve harmful runes onto those who oppose you. When the moment is right, you invoke your runes to bring their magic to life.\n\n### During Social Encounters...\n\nYour knowledge of magical theory––if not practice––can translate into a surprising array of facts for any dialogue. Even if you might not be the most persuasive, you can support a more eloquent teammate with a subtly paced runic enchantment.\n\n### While Exploring...\n\nYou study ancient inscriptions you find on temple walls or lost artifacts to glean their history and forewarn your party. You take time to maintain runic inscriptions on your allies' gear, ensuring they'll be ready for the next encounter.\n\n### In Downtime...\n\nYou balance scholarly magical research with an ardent practice of your craft. You might begin each morning composing a poem or spend each afternoon toiling at a forge, your understanding of runes growing day by day.\n\n### You Might...\n\n*   Pull from your study of languages an scripts in everyday conversation, using the odd word or maxim in an ancient language when the common tongue doesn't quite suffice.\n    \n*   Customize your magic items with small phrases or engravings that hold personal meaning.\n    \n\n### Others Probably...\n\n*   As for your assistance when a necklace clasp needs fixing or their armor needs resizing.\n    \n*   Think you are a practitioner of magic instead of a humble scholar.",
+    "operations": [
+     {
+      "id": "14067962-9f6d-468e-8609-198ca07a2a54",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e9b47402-0fc7-48ae-af84-e8732dca0f2b",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "8b0476d9-1394-48d7-81e6-eeb8a33f20ee",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "3c897c8d-a343-409a-b52e-7da417e4f5de",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "bb15a5b6-1fcb-48ae-8c1b-d860e3af69e4",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e1a93100-5803-4cff-b2af-449b9b836a04",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "9e88b080-54bf-4721-8771-f4c4c4ba61c9",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e97ed170-d1de-4379-b909-077d30aeecb9",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ab34dc1d-13f9-45f1-b6b3-3c9e505d57da",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "5401c6ea-51c8-4c41-9b05-dbf6ca3436a3",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "05aa2544-d6df-43a2-aebe-14ccce50f4d7",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 8
+      }
+     },
+     {
+      "id": "485e06a6-5dc6-4aed-a57a-7ec35c557558",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       }
+      }
+     },
+     {
+      "id": "5bd0237f-d430-43bd-b52a-2e92261930e5",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_CRAFTING",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ad35e3fb-ee79-4e0e-8833-4520861a8f9f",
+      "type": "select",
+      "data": {
+       "title": "Select a Skill",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "401c0485-9e3e-475f-ab3e-a600febaa633",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "963826c1-c89b-4400-8997-e5714975eb86",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_ARCANA",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "bc003575-1a36-4024-96ca-7bdbb02833f9",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "3b51d3a1-ec2a-43ea-98db-5e17d185c105",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_NATURE",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "a1a2f0db-3cd0-4f3b-859a-e15e5e826190",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "10203209-17aa-4f57-af53-033c13f248bb",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_OCCULTISM",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "e57818ec-97cb-4641-b9d0-8e65de036625",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "f98596ff-bd27-4647-88cf-6959fb9eb070",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_RELIGION",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "b22895b7-cefb-4fd1-84eb-3894a18ee6a4",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_INT",
+       "value": {
+        "value": 1
+       }
+      }
+     }
+    ],
+    "trait_id": 5134,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-runesmith-detail.png?format=webp&quality=90&width=3840",
+    "content_source_id": 842,
+    "version": "1.0",
+    "uuid": 2763734129353850,
+    "skill_training_base": 2,
+    "deprecated": false,
+    "search_tsv": "'afternoon':214B 'alli':69B,178B 'ancient':151B,248B 'ardent':198B 'armor':285B 'array':119B 'artifact':160B 'artist':25B 'assist':276B 'balanc':192B 'battlefield':63B 'begin':205B 'benefici':65B 'block':45B 'brand':40B 'bring':98B 'build':44B 'canvass':60B 'carv':38B,80B 'channel':49B 'clasp':280B 'combat':55B 'common':252B 'communic':7B 'compos':208B 'convers':239B 'craft':202B 'custom':258B 'day':224B,226B 'devot':27B 'dialogu':124B 'doesn':254B 'downtim':190B 'eloqu':139B 'empow':73B 'enchant':146B 'encount':56B,105B,188B 'engrav':266B 'ensur':180B 'equal':21B 'etch':39B 'even':125B 'everyday':238B 'explor':148B 'fact':121B 'find':154B 'fix':282B 'forewarn':166B 'forg':218B 'gear':179B 'glean':162B 'greater':51B 'grow':223B 'harm':81B 'heart':4B,14B 'histori':164B 'hold':268B 'humbl':298B 'inscript':152B,175B 'instead':295B 'invok':94B 'item':261B 'knowledg':107B 'languag':234B,249B 'learn':36B 'life':102B 'll':182B 'look':76B 'lost':159B 'magic':17B,47B,100B,109B,194B,260B,294B 'maintain':173B 'make':58B 'maxim':245B 'mean':270B 'might':128B,204B,228B 'moment':90B 'morn':207B 'mystic':34B 'necklac':279B 'need':281B,286B 'next':187B 'odd':242B 'onto':67B,83B 'opportun':78B 'oppos':86B 'other':271B 'pace':144B 'paint':42B 'part':22B 'parti':168B 'person':269B 'persuas':133B 'phrase':264B 'poem':210B 'power':50B 'practic':113B,199B 'practition':292B 'probabl':272B 'pull':229B 'quit':256B 'readi':184B 'research':195B 'resiz':287B 'right':92B 'rune':20B,66B,82B,96B,222B 'runesmith':1A 'runic':145B,174B 'scholar':23B,193B,299B 'script':236B 'small':263B 'social':104B 'spend':212B 'strengthen':71B 'studi':31B,150B,232B 'subt':143B 'suffic':257B 'support':136B 'surpris':118B 'symbol':35B 'take':170B 'teammat':140B 'templ':156B 'theori':110B 'think':288B 'time':171B 'toil':215B 'tongu':253B 'trace':64B 'translat':115B 'understand':220B 'use':240B 'wall':157B 'word':10B,243B 'yourself._':53B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=76",
+      "book": "Impossible Magic",
+      "page": "43"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    842
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_DEX",
+    "ancestry_957ee14b-c6dc-44eb-881b-e99a1b4e5118-0": "82",
+    "background_5502d43e-91ed-401d-998e-066990cb4052": "90548a74-be04-4fe8-994c-9f3b1ab527d1",
+    "background_3443a6a7-e4fb-4b4b-a543-332deaa463e7": "ATTRIBUTE_STR",
+    "background_6cf474b4-e11a-41e3-88a2-7c69dfdd5536": "SKILL_ATHLETICS",
+    "background_95b6d864-537b-4477-a01b-60b0df1699a3_dc582144-1fc5-4af9-b319-c1d310f28185": "454a9976-003d-4dbc-96e0-ff0e94794eef",
+    "class_ad35e3fb-ee79-4e0e-8833-4520861a8f9f": "963826c1-c89b-4400-8997-e5714975eb86",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_SOCIETY",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_INTIMIDATION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_DIPLOMACY",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20735",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20094",
+    "class-feature-57712_c0d5b75e-bd83-49f9-849c-915ad86e38e4": "ATTRIBUTE_STR",
+    "class-feature-57712_3966e801-9422-4c0a-822e-35992a0860d3": "ATTRIBUTE_CON",
+    "class-feature-57712_d9142830-8997-474b-bbcc-7b49b4bfe911": "ATTRIBUTE_DEX",
+    "class-feature-57712_ab225b86-c153-47bb-905a-c13b41ea07bc": "ATTRIBUTE_WIS",
+    "class-feature-57713_a2276708-3611-4013-a119-2d8d62b6d8b1": "57869",
+    "class-feature-57715_16372d8e-0a3c-4373-8296-dda225b502e2": "57928",
+    "class-feature-57715_21a0a85d-0fc2-4b13-a380-6541580dd822": "57924",
+    "class-feature-57715_6cf6419b-48bf-4450-9dca-941a463071a1": "57921",
+    "class-feature-57715_bd6a4ed5-263f-453b-b0e2-51cf98f32301": "57934",
+    "ancestry_957ee14b-c6dc-44eb-881b-e99a1b4e5118-1": "102",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-3": "SKILL_MEDICINE"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20534,
+     "operations": null,
+     "name": "Shield Block",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": "While you have your shield raised, you would take physical damage (bludgeoning, piercing, or slashing) from an attack.",
+     "requirements": null,
+     "access": null,
+     "description": "You snap your shield in place to ward off a blow. Your shield prevents you from taking an amount of damage up to the shield's Hardness. You and the shield each take any remaining damage, possibly breaking or destroying the shield.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4880963151232844,
+     "availability": null,
+     "search_tsv": "'amount':21B 'block':2A 'blow':13B 'break':40B 'damag':23B,38B 'destroy':42B 'hard':29B 'place':8B 'possibl':39B 'prevent':16B 'remain':37B 'shield':1A,6B,15B,27B,33B,44B 'snap':4B 'take':19B,35B 'ward':10B"
+    },
+    {
+     "id": 20570,
+     "operations": [
+      {
+       "id": "dc582144-1fc5-4af9-b319-c1d310f28185",
+       "type": "select",
+       "data": {
+        "title": "Select a Specialty",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "def014c9-df51-49be-b05f-f2601b9b5710",
+          "type": "CUSTOM",
+          "title": "Alchemy",
+          "description": "[Alchemical](link_trait_1529) items such as elixirs. Requires [Alchemical Crafting](link_feat_19894) to [Craft](link_action_19617).",
+          "operations": [
+           {
+            "id": "bebb8d1c-b209-4603-a246-0e3ed131d416",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "7e575cbb-4f59-4927-955f-2d109b485f20",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "c721f08e-89f1-43cb-9545-fccaad55d48b",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft alchemical items"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "383595ab-1e66-4f84-ae50-ef47c944fad2",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft alchemical items"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "d02ef81f-1f63-4bc1-a8e9-88e108830a5d",
+          "type": "CUSTOM",
+          "title": "Artistry",
+          "description": "Fine art, including jewelry",
+          "operations": [
+           {
+            "id": "93f6b9ea-bbc3-4b77-8396-503275b2fa9c",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "0e1ada89-a325-4aef-aa4d-abe136edeb68",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "760fef19-0841-4e29-803f-1dd299ff2db0",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft fine art, including jewelry"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "45f7d008-9ab3-4406-b1f0-bcd81010ac8e",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft fine art, including jewelry"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "454a9976-003d-4dbc-96e0-ff0e94794eef",
+          "type": "CUSTOM",
+          "title": "Blacksmithing",
+          "description": "Durable metal goods, including metal armor",
+          "operations": [
+           {
+            "id": "bdb22265-b088-4c53-80a3-7150f7f0f702",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "6f55f2f8-ca09-4b7f-b8ae-f279356937a9",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "b380fa13-f8bd-44a9-beb4-fc126766d686",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft durable metal goods, including metal armor"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "9cbf5a28-927c-472d-97e2-79ea2d77b84f",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft durable metal goods, including metal armor"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "e6278ba9-9fd4-4fcc-887c-2cd0226b350c",
+          "type": "CUSTOM",
+          "title": "Bookmaking",
+          "description": "Books and paper",
+          "operations": [
+           {
+            "id": "6a68fd8a-cf77-43b5-b347-cfc51aab24c7",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "c3f7f0c9-3724-44d8-9907-fe55c1a36883",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "645acd03-65fe-46a0-94c9-de2a9464734f",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft books and paper"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "6062fe66-f18a-4adc-bbe5-caebc6dbeddd",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft books and paper"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "090dd286-90b7-45e0-bd24-3213dd170546",
+          "type": "CUSTOM",
+          "title": "Glassmaking",
+          "description": "Glass, including glassware and windows",
+          "operations": [
+           {
+            "id": "bce520ff-91cb-4bba-b620-9af7e1586a75",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "6af425db-3237-4d9b-b51f-6483b473de6a",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "385113a3-1b68-4ae8-bffb-6b1e721380f6",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft glass, including glassware and windows"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "e9677c76-d09c-4281-a831-0d08c32e6d54",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft glass, including glassware and windows"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "fa46f11d-8ce1-41f9-aff3-d2706975f2c5",
+          "type": "CUSTOM",
+          "title": "Leatherworking",
+          "description": "Leather goods, including [leather armor](link_item_7068)",
+          "operations": [
+           {
+            "id": "80ca31cb-6385-4d02-b642-e25ce8c5a67f",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "c4145a1b-c684-4efa-b2cd-7278bcd07e95",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a1ba864d-7071-42b4-88dd-00e091eb1d8f",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft leather goods, including leather armor"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "5de46c47-1702-4835-83fd-28f310972eb3",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft leather goods, including leather armor"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "36adf734-307f-49bb-a728-a0758b6d93e1",
+          "type": "CUSTOM",
+          "title": "Pottery",
+          "description": "Ceramic goods",
+          "operations": [
+           {
+            "id": "325970ed-7df5-41e5-8900-7c58dbc0e3d7",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "81b547bd-45bd-40e1-9bd3-772efbf5dba1",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "51abfea0-b3b3-4340-98fa-f68b27e9e9bc",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft ceramic goods"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "26e843ff-0a52-4c27-862b-edca60761ab3",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft ceramic goods"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "89689dff-eb65-409e-bdf9-8ebc4d59af7e",
+          "type": "CUSTOM",
+          "title": "Shipbuilding",
+          "description": "Ships and boats",
+          "operations": [
+           {
+            "id": "4362739d-3bf7-482e-b5cd-8e490da51313",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "6e5c4cbc-5891-4a7e-9fc3-41a8e72993b0",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "058a633a-a0e3-4403-832d-6b2e47ba5889",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft ships and boats"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "c4f3a84c-284d-447e-8698-473ec148e815",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft ships and boats"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "f49eb1bf-b8e7-41c9-86aa-200fa0f18a7c",
+          "type": "CUSTOM",
+          "title": "Stonemasonry",
+          "description": "Stone goods and structures",
+          "operations": [
+           {
+            "id": "b17b7630-d03c-4360-bed4-fc349ccdd5b6",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "bab4ffc2-7eff-4499-908c-bc5a712345c7",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "e83eb612-eb78-486e-8b2c-40a11d8d3ed9",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft stone goods and structures"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "67038f56-396a-472a-b0a2-a59564a39515",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft stone goods and structures"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "990f3900-e36a-494d-94e6-fad539627d6c",
+          "type": "CUSTOM",
+          "title": "Tailoring",
+          "description": "Clothing",
+          "operations": [
+           {
+            "id": "5342707b-c626-4e18-88c6-1d6840dfe51e",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "59d21262-fe33-49a0-9169-edeb6cfff59b",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "9a5717ab-b9df-44ba-b29c-eba916aa5610",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft clothing"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "eef83d9d-a1e8-4c20-80c1-a89de0fd0a1b",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft clothing"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "3ef1fd8b-7ad0-4710-b1f1-875783eb63b4",
+          "type": "CUSTOM",
+          "title": "Weaving",
+          "description": "Textiles, baskets, and rugs",
+          "operations": [
+           {
+            "id": "b5258f33-9c38-4261-a6d9-bd7878e2b0da",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "ffa5044b-03e7-473c-a9c4-d8a8bc3d416a",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "25d0c8ec-14ee-4ebd-9446-b1e6c71fe218",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft textiles, baskets, and rugs"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "2e06443c-1bec-48e2-a085-eac72ef98ef1",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft textiles, baskets, and rugs"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": "3b3b3378-43c0-4490-bd2e-365ea9bc38de",
+          "type": "CUSTOM",
+          "title": "Woodworking",
+          "description": "Wooden goods and structures",
+          "operations": [
+           {
+            "id": "495e5fb9-9c71-48c6-bd13-e45b7cfcd192",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "83f3c6ca-5b3c-4985-bf34-95e95cd796ad",
+               "name": "SKILL_CRAFTING",
+               "data": {
+                "name": "SKILL_CRAFTING",
+                "type": "prof",
+                "value": {
+                 "value": "U",
+                 "attribute": "ATTRIBUTE_INT"
+                }
+               },
+               "type": "prof",
+               "operator": "LESS_THAN",
+               "value": "M"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "61024036-d9b6-4e67-8d74-211ee1ffe427",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 1,
+                "type": "circumstance",
+                "text": "to Craft wooden goods and structures"
+               }
+              }
+             ],
+             "falseOperations": [
+              {
+               "id": "367b0d17-29cb-431e-80da-c9a398867967",
+               "type": "addBonusToValue",
+               "data": {
+                "variable": "SKILL_CRAFTING",
+                "value": 2,
+                "type": "circumstance",
+                "text": "to Craft wooden goods and structures"
+               }
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Specialty Crafting",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Crafting"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your training focused on Crafting one particular kind of item. Select one of the specialties listed below; you gain a +1 circumstance bonus to Crafting checks to [Craft](link_action_19617) items of that type. If you are a master in Crafting, this bonus increases to +2. If it's unclear whether the specialty applies, the GM decides. Some specialties might apply only partially. For example, if you were making a [morningstar](link_item_7598) and had specialty in woodworking, the GM might give you half your bonus because the item requires both blacksmithing and woodworking.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5216",
+       "book": "Player Core",
+       "page": "262"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "specialtyCrafting",
+         "prompt": "PF2E.SpecificRule.SpecialtyCrafting.Prompt",
+         "choices": [
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Alchemy",
+           "value": "alchemy",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:alchemy"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Artistry",
+           "value": "artistry",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:artistry"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Blacksmithing",
+           "value": "blacksmithing",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:blacksmithing"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Bookmaking",
+           "value": "bookmaking",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:bookmaking"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Glassmaking",
+           "value": "glassmaking",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:glassmaking"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Leatherworking",
+           "value": "leatherworking",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:leatherworking"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Pottery",
+           "value": "pottery",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:pottery"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Shipbuilding",
+           "value": "shipbuilding",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:shipbuilding"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Stonemasonry",
+           "value": "stonemasonry",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:stonemasonry"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Tailoring",
+           "value": "tailoring",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:tailoring"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Weaving",
+           "value": "weaving",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:weaving"
+            }
+           ]
+          },
+          {
+           "label": "PF2E.SpecificRule.SpecialtyCrafting.Woodworking",
+           "value": "woodworking",
+           "predicate": [
+            {
+             "not": "feat:specialty-crafting:woodworking"
+            }
+           ]
+          }
+         ],
+         "rollOption": "feat:specialty-crafting"
+        },
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "value": {
+          "field": "actor|system.skills.cra.rank",
+          "brackets": [
+           {
+            "end": 4,
+            "start": 3,
+            "value": 2
+           },
+           {
+            "end": 2,
+            "start": 1,
+            "value": 1
+           }
+          ]
+         },
+         "selector": "crafting",
+         "predicate": [
+          "action:craft",
+          "{item|flags.pf2e.rulesSelections.specialtyCrafting}"
+         ]
+        }
+       ]
+      },
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4441727895269460,
+     "availability": null,
+     "search_tsv": "'+1':23B '+2':49B '19617':33B '7598':77B 'action':32B 'appli':57B,64B 'blacksmith':96B 'bonus':25B,46B,90B 'check':28B 'circumst':24B 'craft':2A,7B,27B,30B,44B 'decid':60B 'exampl':68B 'focus':5B 'gain':21B 'give':86B 'gm':59B,84B 'half':88B 'increas':47B 'item':12B,34B,76B,93B 'kind':10B 'link':31B,75B 'list':18B 'make':72B 'master':42B 'might':63B,85B 'morningstar':74B 'one':8B,14B 'partial':66B 'particular':9B 'requir':94B 'select':13B 'specialti':1A,17B,56B,62B,80B 'train':4B 'type':37B 'unclear':53B 'whether':54B 'woodwork':82B,98B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 57869,
+     "operations": [],
+     "name": "Engraving Strike",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "You are wielding a melee weapon."
+     ],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You draw a rune onto the surface of your weapon in reverse, the mark branding or bruising itself into your target at the moment of impact. Make a melee strike with the weapon. On a success, you [Trace a Rune](link_feat_57839) onto the target of the [Strike](link_action_19856).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=9169",
+       "book": "Impossible Magic",
+       "page": "47"
+      }
+     },
+     "traits": [
+      1462,
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 2889838850368026,
+     "availability": null,
+     "search_tsv": "'19856':54B '57839':45B 'action':53B 'brand':17B 'bruis':19B 'draw':4B 'engrav':1A 'feat':44B 'impact':28B 'link':43B,52B 'make':29B 'mark':16B 'mele':31B 'moment':26B 'onto':7B,46B 'revers':14B 'rune':6B,42B 'strike':2A,32B,51B 'success':38B 'surfac':9B 'target':23B,48B 'trace':40B 'weapon':12B,35B"
+    },
+    {
+     "id": 57840,
+     "operations": [],
+     "name": "Invoke Rune",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You utter the names of up to two of your [runes](link_trait_5137) within 30 feet, and each of which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task completed. Though you can invoke up to two runes with a single Invoke Rune action, creatures that would be affected by multiple copies of the same rune are affected only once, as normal for duplicate effects.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=4265",
+       "book": "Impossible Magic",
+       "page": "44"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      5138,
+      1504,
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 2011084043979232,
+     "availability": null,
+     "search_tsv": "'30':18B '5137':16B 'action':56B 'affect':61B,70B 'appli':27B 'away':39B 'blaze':24B 'complet':42B 'copi':64B 'creatur':57B 'duplic':76B 'effect':29B,77B 'entri':33B 'fade':38B 'feet':19B 'invoc':32B 'invok':1A,35B,46B,54B 'link':14B 'multipl':63B 'name':6B 'normal':74B 'power':26B 'rune':2A,13B,36B,50B,55B,68B 'singl':53B 'task':41B 'though':43B 'trait':15B 'two':10B,49B 'utter':4B 'within':17B 'would':59B"
+    },
+    {
+     "id": 57839,
+     "operations": [],
+     "name": "Trace Rune",
+     "actions": "ONE-TO-TWO-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your fingers dance, glowing light leaving behind the image of a rune. You apply one [rune](link_trait_5137) to an adjacent target matching the [rune's](link_trait_5137) Usage entry. You can have any number of runes traced at a time, but each rune remains only until the end of your next turn.\n\nIf you spend 2 actions to Trace a Rune, you draw the rune in the air, causing it to appear on a target within 30 feet.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=4264",
+       "book": "Impossible Magic",
+       "page": "44"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1432,
+      1504,
+      1433,
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 6875502421682395,
+     "availability": null,
+     "search_tsv": "'2':61B '30':82B '5137':21B,32B 'action':62B 'adjac':24B 'air':73B 'appear':77B 'appli':16B 'behind':9B 'caus':74B 'danc':5B 'draw':68B 'end':53B 'entri':34B 'feet':83B 'finger':4B 'glow':6B 'imag':11B 'leav':8B 'light':7B 'link':19B,30B 'match':26B 'next':56B 'number':39B 'one':17B 'remain':49B 'rune':2A,14B,18B,28B,41B,48B,66B,70B 'spend':60B 'target':25B,80B 'time':45B 'trace':1A,42B,64B 'trait':20B,31B 'turn':57B 'usag':33B 'within':81B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20094,
+     "operations": [
+      {
+       "id": "089d24f6-9341-4766-930f-102de6ed7365",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "1467"
+       }
+      },
+      {
+       "id": "1d4e4c89-ca64-4484-b745-fd6897c9b4c8",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "battle axe"
+       }
+      },
+      {
+       "id": "57ccacdd-d216-43c8-ba5a-5411bbb1c7ac",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "pick"
+       }
+      },
+      {
+       "id": "7e929dfe-8e85-4971-910b-ea25c286dce6",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "warhammer"
+       }
+      }
+     ],
+     "name": "Dwarven Weapon Familiarity",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your kin have instilled in you an affinity for hard-hitting weapons, and you prefer these to more elegant arms. You gain access to all uncommon weapons with the [dwarf](link_trait_1467) trait. You have familiarity with weapons with the [dwarf](link_trait_1467) trait plus the [battle axe](link_item_6737), [pick](link_item_7076), and [warhammer](link_item_7947)—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4389",
+       "book": "Player Core",
+       "page": "44"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "MartialProficiency",
+         "slug": "martial-dwarf-weapons",
+         "label": "PF2E.SpecificRule.MartialProficiency.MartialDwarfWeapons",
+         "sameAs": "simple",
+         "definition": [
+          {
+           "or": [
+            {
+             "and": [
+              "item:trait:dwarf",
+              "item:category:martial"
+             ]
+            },
+            "item:base:battle-axe",
+            "item:base:warhammer",
+            "item:base:pick"
+           ]
+          }
+         ]
+        },
+        {
+         "key": "MartialProficiency",
+         "slug": "advanced-dwarf-weapons",
+         "label": "PF2E.SpecificRule.MartialProficiency.AdvancedDwarfWeapons",
+         "sameAs": "martial",
+         "definition": [
+          "item:trait:dwarf",
+          "item:category:advanced"
+         ]
+        },
+        {
+         "key": "CriticalSpecialization",
+         "predicate": [
+          {
+           "gte": [
+            "self:level",
+            5
+           ]
+          },
+          {
+           "or": [
+            "item:trait:dwarf",
+            "item:base:battle-axe",
+            "item:base:pick",
+            "item:base:warhammer"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 2054611415368936,
+     "availability": null,
+     "search_tsv": "'1467':37B,49B '5th':94B '6737':57B '7076':61B '7947':66B 'access':27B 'advanc':88B 'affin':11B 'arm':24B 'axe':54B 'battl':53B 'critic':100B,110B 'dwarf':34B,46B 'dwarven':1A 'effect':112B 'eleg':23B 'familiar':3A,41B 'gain':26B 'get':98B,108B 'hard':14B 'hard-hit':13B 'hit':15B,101B 'instil':7B 'item':56B,60B,65B 'kin':5B 'level':95B 'link':35B,47B,55B,59B,64B 'martial':79B,91B 'one':103B 'pick':58B 'plus':51B 'prefer':19B 'profici':71B 'purpos':69B 'simpl':82B 'special':111B 'trait':36B,38B,48B,50B 'treat':73B 'uncommon':30B 'warhamm':63B 'weapon':2A,16B,31B,43B,80B,83B,89B,92B,106B 'whenev':96B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 57921,
+     "operations": [
+      {
+       "id": "56e16f91-fa10-41de-a930-fd50b482fc84",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57839,
+        "text": "*   [Atryl, Rune of Fire](link_feat_57921)"
+       }
+      },
+      {
+       "id": "4cddfaa6-95c9-4f4d-a1f0-e7f430b8f71d",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57840,
+        "text": "*   [Atryl, Rune of Fire](link_feat_57921)"
+       }
+      }
+     ],
+     "name": "Atryl, Rune of Fire",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** drawn on a creature or object\n\n* * *\n\nThis rune is often placed on a stone in a hearth, its power ensuring the stone remains warm through the night. The bearer's fire resistance, if any, is reduced by 5. Its immunities are unaffected.\n\n**Invocation** The bearer takes 1d8 fire damage with a basic Fortitude save. On a critical failure, it's also dazzled for 1 round.\n\n* * *\n\n**Level (+2)** The reduction in fire resistance increases by 1, and the damage of the invocation increases by 1d8.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=1",
+       "book": "Impossible Magic",
+       "page": "55"
+      }
+     },
+     "traits": [
+      1542,
+      1454,
+      5137
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 4366412093462170,
+     "availability": null,
+     "search_tsv": "'+2':72B '1':69B,80B '1d8':52B,89B '5':43B 'also':66B 'atryl':1A 'basic':57B 'bearer':34B,50B 'creatur':9B 'critic':62B 'damag':54B,83B 'dazzl':67B 'drawn':6B 'ensur':25B 'failur':63B 'fire':4A,36B,53B,76B 'fortitud':58B 'hearth':22B 'immun':45B 'increas':78B,87B 'invoc':48B,86B 'level':71B 'night':32B 'object':11B 'often':15B 'place':16B 'power':24B 'reduc':41B 'reduct':74B 'remain':28B 'resist':37B,77B 'round':70B 'rune':2A,13B 'save':59B 'stone':19B,27B 'take':51B 'unaffect':47B 'usag':5B 'warm':29B"
+    },
+    {
+     "id": 57924,
+     "operations": [
+      {
+       "id": "31c5a621-c4bb-4010-aba6-e84bb2df0c71",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57839,
+        "text": "*   [Esvadir, Rune of Whetstones](link_feat_57924)"
+       }
+      },
+      {
+       "id": "01d05b15-2c43-4de5-9fbb-5a6550f4899b",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57840,
+        "text": "*   [Esvadir, Rune of Whetstones](link_feat_57924)"
+       }
+      }
+     ],
+     "name": "Esvadir, Rune of Whetstones",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** drawn on a weapon or unarmed attack that deals piercing or slashing damage\n\n* * *\n\nThis cuspate rune, when placed on a blade, ensures it won't go dull. [Strikes](link_action_19856) with the weapon or unarmed attack deal an extra 2 persistent bleed damage per weapon damage die.\n\n**Invocation** A blast of cutting energy is released outward from the rune, dealing 1d8 slashing damage to a creature adjacent to the rune-bearer, with a basic Reflex save.\n\n* * *\n\n**Level (+2)** The damage of the invocation increases by 1d8.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=4",
+       "book": "Impossible Magic",
+       "page": "55"
+      }
+     },
+     "traits": [
+      1504,
+      5137
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 4631173636588719,
+     "availability": null,
+     "search_tsv": "'+2':85B '19856':36B '1d8':67B,93B '2':46B 'action':35B 'adjac':73B 'attack':12B,42B 'basic':81B 'bearer':78B 'blade':26B 'blast':56B 'bleed':48B 'creatur':72B 'cuspat':20B 'cut':58B 'damag':18B,49B,52B,69B,87B 'deal':14B,43B,66B 'die':53B 'drawn':6B 'dull':32B 'energi':59B 'ensur':27B 'esvadir':1A 'extra':45B 'go':31B 'increas':91B 'invoc':54B,90B 'level':84B 'link':34B 'outward':62B 'per':50B 'persist':47B 'pierc':15B 'place':23B 'reflex':82B 'releas':61B 'rune':2A,21B,65B,77B 'rune-bear':76B 'save':83B 'slash':17B,68B 'strike':33B 'unarm':11B,41B 'usag':5B 'weapon':9B,39B,51B 'whetston':4A 'won':29B"
+    },
+    {
+     "id": 57928,
+     "operations": [
+      {
+       "id": "2488726c-15b1-41b7-b12b-193135604b35",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57839,
+        "text": "*   [Marssyl, Rune of Impact](link_feat_57928)"
+       }
+      },
+      {
+       "id": "536fb9a2-3432-479a-b809-bed85b386e8d",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57840,
+        "text": "*   [Marssyl, Rune of Impact](link_feat_57928)"
+       }
+      }
+     ],
+     "name": "Marssyl, Rune of Impact",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** drawn on a weapon or unarmed attack that deals bludgeoning damage\n\n* * *\n\nThis rune magnifies force many times over as it passes through the rune's concentric rings. The weapon or unarmed attack deals 1 bludgeoning splash damage per weapon damage die. If the rune is on a melee weapon or melee unarmed attack, you and the rune-bearer are immune to this splash damage.\n\n**Invocation** The rune vibrates as power concentrates within it. The next successful Strike made with the weapon or unarmed attack before the end of its wielder's next turn deals an additional die of damage, and the target must succeed at a Fortitude save against your class DC or be pushed 10 feet away from the attacker (20 feet on a critical failure).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=8",
+       "book": "Impossible Magic",
+       "page": "56"
+      }
+     },
+     "traits": [
+      1504,
+      5137
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 5003986330389100,
+     "availability": null,
+     "search_tsv": "'1':39B '10':122B '20':128B 'addit':102B 'attack':12B,37B,58B,90B,127B 'away':124B 'bearer':64B 'bludgeon':15B,40B 'class':117B 'concentr':31B,77B 'critic':132B 'damag':16B,42B,45B,70B,105B 'dc':118B 'deal':14B,38B,100B 'die':46B,103B 'drawn':6B 'end':93B 'failur':133B 'feet':123B,129B 'forc':20B 'fortitud':113B 'immun':66B 'impact':4A 'invoc':71B 'made':84B 'magnifi':19B 'mani':21B 'marssyl':1A 'mele':53B,56B 'must':109B 'next':81B,98B 'pass':26B 'per':43B 'power':76B 'push':121B 'ring':32B 'rune':2A,18B,29B,49B,63B,73B 'rune-bear':62B 'save':114B 'splash':41B,69B 'strike':83B 'succeed':110B 'success':82B 'target':108B 'time':22B 'turn':99B 'unarm':11B,36B,57B,89B 'usag':5B 'vibrat':74B 'weapon':9B,34B,44B,54B,87B 'wielder':96B 'within':78B"
+    },
+    {
+     "id": 57934,
+     "operations": [
+      {
+       "id": "28a756fe-ce14-4443-b6ab-1db8e1ffca5f",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57839,
+        "text": "*   [Sertum, Rune of Preparedness](link_feat_57934)"
+       }
+      },
+      {
+       "id": "b8009e83-eabe-4dc5-bb6f-0aa745b1644f",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 57840,
+        "text": "*   [Sertum, Rune of Preparedness](link_feat_57934)"
+       }
+      }
+     ],
+     "name": "Sertum, Rune of Preparedness",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "**Usage** drawn on a creature\n\n* * *\n\nThe wavy lines of this rune evoke fields of reeds, the branches of trees blowing in the wind, or other natural phenomena. The rune-bearer gains a +1 status bonus to Survival checks and to Lore checks related to a type of terrain or specific natural location you choose as you draw the rune. The rune-bearer can use Survival to roll initiative, and the status bonus applies to this roll.\n\n**Invocation** The rune reaches out to the surrounding terrain, shifting it to the rune-bearer's advantage. The rune-bearer can [Step](link_action_19853) up to three times as a free action.\n\n* * *\n\n**Level (9th)** The bonus increases to +2.\n\n**Level (17th)** The bonus increases to +3.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=13",
+       "book": "Impossible Magic",
+       "page": "57"
+      }
+     },
+     "traits": [
+      1454,
+      5137
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 5808448647039428,
+     "availability": null,
+     "search_tsv": "'+1':38B '+2':124B '+3':131B '17th':126B '19853':109B '9th':119B 'action':108B,117B 'advantag':100B 'appli':79B 'bearer':35B,68B,98B,104B 'blow':24B 'bonus':40B,78B,121B,128B 'branch':21B 'check':43B,47B 'choos':59B 'creatur':9B 'draw':62B 'drawn':6B 'evok':16B 'field':17B 'free':116B 'gain':36B 'increas':122B,129B 'initi':74B 'invoc':83B 'level':118B,125B 'line':12B 'link':107B 'locat':57B 'lore':46B 'natur':30B,56B 'phenomena':31B 'prepared':4A 'reach':86B 'reed':19B 'relat':48B 'roll':73B,82B 'rune':2A,15B,34B,64B,67B,85B,97B,103B 'rune-bear':33B,66B,96B,102B 'sertum':1A 'shift':92B 'specif':55B 'status':39B,77B 'step':106B 'surround':90B 'surviv':42B,71B 'terrain':53B,91B 'three':112B 'time':113B 'tree':23B 'type':51B 'usag':5B 'use':70B 'wavi':11B 'wind':27B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 57716,
+     "operations": [
+      {
+       "id": "e284a8d6-6adf-4af8-911e-88b2fa2e89e3",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 57839
+       }
+      },
+      {
+       "id": "b4561db0-9c71-46e8-8976-c7e8d5032e6b",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 57840
+       }
+      }
+     ],
+     "name": "Runes",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Through meticulous study, you have carved the knowledge of secret runes into your mind and body. You can apply special **runesmith runes** onto objects and creatures, which grant the bearer magical effects. You must know a rune to use it, and you learn runes via the runic repertoire class feature.\n\n### Applying Runes\n\nAll runes can be applied in one of two ways: a rune can be **etched** on or merely **traced**. An etched rune is carved, inked, or branded in; this application doesn't damage the creature or item. Etching runes requires an artisan's toolkit. Your magic can sustain up to two etched runes at a time, and this maximum increases as you go up in level. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they are expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade.\n\nA traced rune is drawn lightly in dust, light, or a similar fleeting medium. You can trace a rune with the [Trace Rune](link_feat_57839) action.\n\n### Invoking Runes\n\nMagic on your lips, you can pronounce the trune name of a rune you have applied, calling it to power using invocation actions. You gain the [Invoke Rune](link_feat_57840) action.\n\n### Runic Magic\n\nRunes are magical effects. Some runes have specific tradition trait; for instance, the elemental ranshu, rune of thunder is a primal rune. If a rune has the magical trait, you can choose to replace the magical trait with a specific tradition trait, provided you're trained int he skill matching that tradition. For instance, you could create an arcane pluuna, rune of illumination if you were trained in Arcana.\n\nThough runes aren't spells, some things that affect spells also affect runes. Abilities that restrict you from casting spells (such as being polymorphed into a battle form) or protect against spells (such as a spell that protects against other spells or a creature's bonus to saves against spells) also apply to tracing or invoking runes, though you can continue to benefit from the effects of a rune that's already been applied.\n\nAny runes that require a saving throw use your runesmith class DC. Runes you etch or trace have the same level as you, even if this would increase the rune's initial level. For instance, if you're 5th level, your runes would be 5th level (and their counteract rank would be 3rd rank), even if you gained the rune at 1st level. Similar to spells, many runes get more powerful as you increase in level. In theses cases, the rune ends with one or more Level entries. This either lists the levels the rune gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level rune with a \"Level (+4)\" entry would get stronger at 5th, 9th, 13th, and 17th levels.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=76",
+       "book": "Impossible Magic",
+       "page": "43"
+      }
+     },
+     "traits": [
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 5799115609404677,
+     "availability": null,
+     "search_tsv": "'+4':502B '10':138B '13th':510B '17th':512B '1st':437B,496B '1st-level':495B '3rd':428B '57839':195B '57840':229B '5th':414B,420B,508B '9th':509B 'abil':315B 'action':196B,221B,230B 'affect':310B,313B 'alreadi':373B 'also':312B,352B 'appli':20B,52B,58B,214B,353B,375B 'applic':83B 'arcan':291B 'arcana':301B 'aren':304B 'artisan':95B 'basi':491B 'battl':328B 'bearer':31B 'benefit':364B,485B 'bodi':17B 'bonus':347B 'brand':80B 'call':215B 'carv':7B,77B 'case':454B 'cast':320B 'caus':164B 'choos':264B 'class':50B,386B 'continu':362B 'could':288B 'counteract':424B 'creat':289B 'creatur':27B,88B,345B 'daili':133B 'damag':86B 'dc':387B 'describ':483B 'doesn':84B 'drawn':174B 'dust':177B 'effect':33B,236B,367B 'either':465B 'element':246B 'end':457B 'entri':463B,477B,503B 'etch':68B,74B,91B,105B,122B,144B,157B,390B 'even':399B,430B 'expend':151B 'explor':141B 'fade':169B 'feat':194B,228B 'featur':51B 'fleet':182B 'form':329B 'gain':223B,433B 'get':444B,471B,505B 'go':116B 'grant':29B 'illumin':295B 'increas':113B,403B,449B,487B 'indefinit':147B 'initi':407B 'ink':78B 'instanc':244B,286B,410B,493B 'int':279B 'invoc':220B 'invok':197B,225B,357B 'item':90B 'know':36B 'knowledg':9B 'learn':44B 'level':119B,396B,408B,415B,421B,438B,451B,462B,468B,497B,501B,513B 'light':175B,178B 'link':193B,227B 'lip':202B 'list':466B 'magic':32B,99B,199B,232B,235B,260B,268B 'mani':442B 'match':282B 'maximum':112B,130B,162B 'medium':183B 'mere':71B 'meticul':3B 'mind':15B 'minut':139B 'mode':142B 'must':35B 'name':208B 'number':124B 'object':25B 'oldest':166B 'one':60B,459B 'onto':24B 'plus':480B 'pluuna':292B 'polymorph':325B 'power':218B,446B 'prepar':134B 'primal':253B 'pronounc':205B 'protect':331B,339B 'provid':275B 'rank':425B,429B 'ranshu':247B 're':277B,413B 'regular':490B 'remain':146B 'remov':153B 'repertoir':49B 'replac':266B 'requir':93B,379B 'restrict':317B 'rune':1A,12B,23B,38B,45B,53B,55B,65B,75B,92B,106B,126B,145B,159B,167B,172B,188B,192B,198B,211B,226B,233B,238B,248B,254B,257B,293B,303B,314B,358B,370B,377B,388B,405B,417B,435B,443B,456B,470B,498B 'runesmith':22B,385B 'runic':48B,231B 'save':349B,381B 'secret':11B 'sign':481B 'similar':181B,439B 'skill':281B 'special':21B 'specif':240B,272B 'spell':306B,311B,321B,333B,337B,342B,351B,441B 'spend':137B 'stronger':506B 'studi':4B 'sustain':101B 'these':453B 'thing':308B 'though':302B,359B 'throw':382B 'thunder':250B 'time':109B 'toolkit':97B 'trace':72B,171B,186B,191B,355B,392B 'tradit':241B,273B,284B 'train':278B,299B 'trait':242B,261B,269B,274B 'trune':207B 'two':62B,104B 'upgrad':473B 'use':40B,219B,383B 'via':46B 'way':63B 'would':402B,418B,426B,504B"
+    },
+    {
+     "id": 57715,
+     "operations": [
+      {
+       "id": "16372d8e-0a3c-4373-8296-dda225b502e2",
+       "data": {
+        "title": "Select a Rune",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsFilters": {
+         "id": "a6002d7b-d1cf-4794-963a-efb0f3f7138c",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          5137
+         ],
+         "abilityBlockType": "feat"
+        },
+        "optionsPredefined": []
+       },
+       "type": "select"
+      },
+      {
+       "id": "21a0a85d-0fc2-4b13-a380-6541580dd822",
+       "data": {
+        "title": "Select a Rune",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsFilters": {
+         "id": "a6002d7b-d1cf-4794-963a-efb0f3f7138c",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          5137
+         ],
+         "abilityBlockType": "feat"
+        },
+        "optionsPredefined": []
+       },
+       "type": "select"
+      },
+      {
+       "id": "6cf6419b-48bf-4450-9dca-941a463071a1",
+       "data": {
+        "title": "Select a Rune",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsFilters": {
+         "id": "a6002d7b-d1cf-4794-963a-efb0f3f7138c",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          5137
+         ],
+         "abilityBlockType": "feat"
+        },
+        "optionsPredefined": []
+       },
+       "type": "select"
+      },
+      {
+       "id": "bd6a4ed5-263f-453b-b0e2-51cf98f32301",
+       "data": {
+        "title": "Select a Rune",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsFilters": {
+         "id": "a6002d7b-d1cf-4794-963a-efb0f3f7138c",
+         "type": "ABILITY_BLOCK",
+         "level": {
+          "max": 1
+         },
+         "traits": [
+          5137
+         ],
+         "abilityBlockType": "feat"
+        },
+        "optionsPredefined": []
+       },
+       "type": "select"
+      }
+     ],
+     "name": "Runic Repertoire",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The collection of runes that you now is called your runic repertoire. At 1st level, you learn for 1st-level runes of your choice. You choose these from the common runes on the rune list as well as any uncommon or rarer runes you have access to.\n\nAs you increase in level, you add more runes to your repertoire. You can add any rune to your repertoire as long as it is common (or you have access to it) and its level is equal to or less than your own.\n\n| Your Level | Runic Repertoire | Maximum Etched Runes |\n\n| --- | --- | --- |\n\n| 1 | 4 | 2 |\n\n| 2 | 4 | 2 |\n\n|3 | 4 | 2 |\n\n|4 | 4 | 2|\n\n| 5 | 6 | 3 |\n\n| 6 | 6 | 3 |\n\n| 7 | 6 | 3 |\n\n| 8 | 6 | 3 |\n\n| 9 | 8 | 4 |\n\n| 10 | 8 | 4 |\n\n| 11 | 8 | 4 |\n\n| 12 | 8 | 4 |\n\n| 13 | 10 | 5 |\n\n| 14 | 10 | 5 |\n\n| 15 | 10 | 5 |\n\n| 16 | 10 | 5 |\n\n| 17 | 12 | 6 |\n\n| 18 | 12 | 6 |\n\n| 19 | 12 | 6 |\n\n| 20 | 12 | 6 |",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=76",
+       "book": "Impossible Magic",
+       "page": "43"
+      }
+     },
+     "traits": [
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 5099484406438460,
+     "availability": null,
+     "search_tsv": "'1':101B '10':128B,138B,141B,144B,147B '11':131B '12':134B,150B,153B,156B,159B '13':137B '14':140B '15':143B '16':146B '17':149B '18':152B '19':155B '1st':16B,22B '1st-level':21B '2':103B,104B,106B,109B,112B '20':158B '3':107B,115B,118B,121B,124B '4':102B,105B,108B,110B,111B,127B,130B,133B,136B '5':113B,139B,142B,145B,148B '6':114B,116B,117B,120B,123B,151B,154B,157B,160B '7':119B '8':122B,126B,129B,132B,135B '9':125B 'access':49B,80B 'add':57B,65B 'call':11B 'choic':27B 'choos':29B 'collect':4B 'common':33B,76B 'equal':87B 'etch':99B 'increas':53B 'learn':19B 'less':90B 'level':17B,23B,55B,85B,95B 'list':38B 'long':72B 'maximum':98B 'rarer':45B 'repertoir':2A,14B,62B,70B,97B 'rune':6B,24B,34B,37B,46B,59B,67B,100B 'runic':1A,13B,96B 'uncommon':43B 'well':40B"
+    },
+    {
+     "id": 57714,
+     "operations": [
+      {
+       "id": "c7a7fcf7-4d3b-4970-8712-d149177ad6ad",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20534
+       }
+      }
+     ],
+     "name": "Shield Block",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain the [Shield Block](link_feat_20534) general feat, a reaction that lets you reduce damage with your shield.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=76",
+       "book": "Impossible Magic",
+       "page": "43"
+      }
+     },
+     "traits": [
+      5134
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 1938317746250272,
+     "availability": null,
+     "search_tsv": "'20534':10B 'block':2A,7B 'damag':19B 'feat':9B,12B 'gain':4B 'general':11B 'let':16B 'link':8B 'reaction':14B 'reduc':18B 'shield':1A,6B,22B"
+    }
+   ],
+   "physicalFeatures": [
+    {
+     "id": 20771,
+     "operations": [
+      {
+       "id": "4a54cb82-df74-402f-bf79-7a361f0b9aaa",
+       "type": "giveItem",
+       "data": {
+        "itemId": 6796
+       }
+      }
+     ],
+     "name": "Clan Dagger",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You get one [clan dagger](link_item_6796) for free, as it was given to you at birth. Selling this clan dagger is a terrible taboo and earns you the disdain of other dwarves.",
+     "special": "",
+     "type": "physical-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=368",
+       "book": "Player Core",
+       "page": "277"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5509761219133077,
+     "availability": null,
+     "search_tsv": "'6796':10B 'birth':20B 'clan':1A,6B,23B 'dagger':2A,7B,24B 'disdain':33B 'dwarv':36B 'earn':30B 'free':12B 'get':4B 'given':16B 'item':9B 'link':8B 'one':5B 'sell':21B 'taboo':28B 'terribl':27B"
+    }
+   ],
+   "heritages": [
+    {
+     "id": 20735,
+     "operations": [
+      {
+       "id": "2f1710dd-1e55-4072-9791-234e78c7fbdc",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, {{level/2}}"
+       }
+      },
+      {
+       "id": "4fba7c1b-d407-4780-a532-1e016a95f9c0",
+       "type": "adjValue",
+       "data": {
+        "variable": "RESISTANCES",
+        "value": "fire, 1"
+       }
+      }
+     ],
+     "name": "Forge Dwarf",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You have a remarkable adaptation to hot environments. This grants you fire resistance equal to half your level (minimum 1), and you treat environmental heat effects as if they were one step less extreme (incredible heat becomes extreme, extreme heat becomes severe, and so on).",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=236",
+       "book": "Player Core",
+       "page": "43"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "Resistance",
+         "type": "fire",
+         "value": "max(1,floor(@actor.level/2))"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1467
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6102704002216412,
+     "availability": null,
+     "search_tsv": "'1':22B 'adapt':7B 'becom':39B,43B 'dwarf':2A 'effect':28B 'environ':10B 'environment':26B 'equal':16B 'extrem':36B,40B,41B 'fire':14B 'forg':1A 'grant':12B 'half':18B 'heat':27B,38B,42B 'hot':9B 'incred':37B 'less':35B 'level':20B 'minimum':21B 'one':33B 'remark':6B 'resist':15B 'sever':44B 'step':34B 'treat':25B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1467,
+    "name": "Dwarf",
+    "description": "This indicates content from the dwarf ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=584",
+      "book": "Player Core",
+      "page": "455"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 7327654871424708,
+    "search_tsv": "'ancestri':8B 'content':4B 'dwarf':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "DWARVEN",
+   "DRACONIC",
+   "PETRAN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [],
+   "innate": [],
+   "sources": []
+  },
+  "spell_sources": [],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 20,
+     "value": 20
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 20,
+  "ac": 15,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [
+    "Fire  1",
+    "Fire  1"
+   ],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+1 circumstance bonus to Craft durable metal goods, including metal armor",
+        "source": "Specialty Crafting (Lvl. 1)"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_GUILD": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "9",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": -1,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "RUNESMITH"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "DWARF"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "ARTISAN"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "FORGE DWARF"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "SPECIALTY CRAFTING",
+      "DWARVEN WEAPON FAMILIARITY",
+      "TRACE RUNE",
+      "INVOKE RUNE",
+      "ENGRAVING STRIKE",
+      "MARSSYL, RUNE OF IMPACT",
+      "ESVADIR, RUNE OF WHETSTONES",
+      "ATRYL, RUNE OF FIRE",
+      "SERTUM, RUNE OF PREPAREDNESS",
+      "SHIELD BLOCK"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "DWARVEN",
+      "DRACONIC",
+      "PETRAN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "RUNESMITH",
+      "HUMANOID",
+      "DWARF"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "RUNES",
+      "RUNESMITH FEAT",
+      "RUNIC REPERTOIRE",
+      "SHIELD BLOCK"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "CLAN DAGGER"
+     ]
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "CLAN DAGGER"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "336"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "4"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "728"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20735"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20570",
+      "20094",
+      "57839",
+      "57840",
+      "57869",
+      "57928",
+      "57924",
+      "57921",
+      "57934",
+      "20534"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "83",
+      "82",
+      "102"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "57712",
+      "57716",
+      "57713",
+      "57715",
+      "57714"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "20771"
+     ]
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "6796"
+     ]
+    },
+    "TRAIT_CLASS_RUNESMITH_IDS": {
+     "name": "TRAIT_CLASS_RUNESMITH_IDS",
+     "type": "num",
+     "value": 5134
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_DWARF_IDS": {
+     "name": "TRAIT_ANCESTRY_DWARF_IDS",
+     "type": "num",
+     "value": 1467
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

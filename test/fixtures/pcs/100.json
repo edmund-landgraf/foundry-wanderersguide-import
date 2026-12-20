@@ -1,0 +1,5245 @@
+{
+ "version": 4,
+ "character": {
+  "id": 100,
+  "name": "Mirelle Quietvoice",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 7,
+    "name": "Halfling",
+    "rarity": "COMMON",
+    "description": "> _Halflings are a short, resilient people who exhibit remarkable curiosity and humor._\n\nClaiming no place as their own, halflings control few settlements larger than villages. Instead, they frequently live among [humans](link_trait_1436) within larger cities, carving out small communities alongside taller folk. Optimistic, cheerful, and driven by powerful wanderlust, halflings make up for their short stature with an abundance of bravado. At once excitable and easygoing, halflings are the best kind of opportunists, and their passions favor joy over violence. While their curiosity sometimes drives them toward adventure, halflings also carry strong ties to house and home.\n\nIf you want to play a character who must contend with these opposing drives toward adventure and comfort, you should play a halfling.",
+    "trait_id": 1474,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-halfling-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 6
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "small"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_STR",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 87
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Dwarven\",\n  \"Elven\",\n  \"Gnomish\",\n  \"Goblin\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 21333
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_DEX",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "ef38d67c-fdb2-4bf6-aa2d-3e90502764f2",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 8172245851438367,
+    "deprecated": null,
+    "search_tsv": "'1436':35B 'abund':62B 'adventur':91B,116B 'alongsid':43B 'also':93B 'among':31B 'best':73B 'bravado':64B 'carri':94B 'carv':39B 'charact':107B 'cheer':47B 'citi':38B 'claim':14B 'comfort':118B 'communiti':42B 'contend':110B 'control':21B 'curios':11B,86B 'drive':88B,114B 'driven':49B 'easygo':69B 'excit':67B 'exhibit':9B 'favor':80B 'folk':45B 'frequent':29B 'halfl':1A,2B,20B,53B,70B,92B,123B 'home':100B 'hous':98B 'human':32B 'humor._':13B 'instead':27B 'joy':81B 'kind':74B 'larger':24B,37B 'link':33B 'live':30B 'make':54B 'must':109B 'opportunist':76B 'oppos':113B 'optimist':46B 'passion':79B 'peopl':7B 'place':16B 'play':105B,121B 'power':51B 'remark':10B 'resili':6B 'settlement':23B 'short':5B,58B 'small':41B 'sometim':87B 'statur':59B 'strong':95B 'taller':44B 'tie':96B 'toward':90B,115B 'trait':34B 'villag':26B 'violenc':83B 'wanderlust':52B 'want':103B 'within':36B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=63",
+      "book": "Player Core",
+      "page": "58"
+     }
+    }
+   },
+   "background": {
+    "id": 759,
+    "name": "Scholar",
+    "rarity": "COMMON",
+    "description": "> _You have a knack for learning and sequestered yourself from the outside world to learn all you could. You read about so many wondrous places and things in your books, always dreaming about one day seeing the real things. Eventually, that curiosity led you to leave your studies and become an adventurer._\n\nChoose two attribute boosts. One must be to Intelligence or Wisdom, and one is a free attribute boost.\n\nYou're trained in your choice of the Arcana, Nature, Occultism, or Religion skill, and gain the [Assurance](link_feat_19919) skill feat in your chosen skill. You're also trained in the Academia Lore skill.",
+    "operations": [
+     {
+      "id": "f16309dc-3607-4ea9-9e15-ca0cacdbe04b",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "57a7f0e2-ef9b-43fb-ac7d-199f1fddbe45",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "7a849b6e-2d1c-4d86-9b03-18d1a69d2336",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_INT",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "a4355a0c-6222-4ef9-b9a6-23ab0732202a",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "5ba3d7f4-154c-4524-8b8b-de42da79ff7b",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_WIS",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "e71c33cb-a745-4c01-b9a4-6cd304da6095",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "4d52d8ba-3cbd-4dc5-a6f6-792ed4eea0fd",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "6b7b3459-1deb-4e86-b5b6-d557b3f72882",
+      "type": "select",
+      "data": {
+       "title": "Select a Skill",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "07cb8ac0-09f3-468e-ac3b-2f066c9a0236",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "67ce8446-443f-427f-b835-e043c851dbf5",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_ARCANA",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "bc907460-15a1-453d-8944-dc9b0de01644",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "ab8e6eda-67e8-4438-91e8-6292387442ab",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_NATURE",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "33fe98a8-0316-4db8-ab57-b55588b8bb48",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "9b44aade-32b4-47bb-80de-1257e49f7cd2",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_OCCULTISM",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        },
+        {
+         "id": "f0920b5b-7b21-4735-abae-d5413e5be90e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "4778ca0f-1f43-4a0a-815e-d66a89b69c3f",
+          "type": "adjValue",
+          "data": {
+           "variable": "SKILL_RELIGION",
+           "value": {
+            "value": "T"
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "752986d7-fe27-41b6-9a6b-6e26d50d811b",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 19919
+      }
+     },
+     {
+      "id": "26e9546b-0192-4815-a616-e075100eb27a",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_ACADEMIA",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 255740338553190,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'19919':92B 'academia':105B 'adventurer._':53B 'also':101B 'alway':32B 'arcana':80B 'assur':89B 'attribut':56B,70B 'becom':51B 'book':31B 'boost':57B,71B 'choic':77B 'choos':54B 'chosen':97B 'could':19B 'curios':43B 'day':36B 'dream':33B 'eventu':41B 'feat':91B,94B 'free':69B 'gain':87B 'intellig':62B 'knack':5B 'learn':7B,16B 'leav':47B 'led':44B 'link':90B 'lore':106B 'mani':24B 'must':59B 'natur':81B 'occult':82B 'one':35B,58B,66B 'outsid':13B 'place':26B 're':73B,100B 'read':21B 'real':39B 'religion':84B 'scholar':1A 'see':37B 'sequest':9B 'skill':85B,93B,98B,107B 'studi':49B 'thing':28B,40B 'train':74B,102B 'two':55B 'wisdom':64B 'wondrous':25B 'world':14B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=440",
+      "book": "Player Core",
+      "page": "88"
+     }
+    }
+   },
+   "class": {
+    "id": 46,
+    "name": "Psychic",
+    "rarity": "COMMON",
+    "description": "> _The mind can perceive truths hidden to fine-tuned instruments, house more secrets than any tome, and move objects and hearts more deftly than any lever. By delving into both the conscious and subconscious aspects of your inner self, you have awoken to the might of psychic magic, allowing you to cast spells not through incantations or gestures but by the power of your will alone. While the thin line between your mind and reality means that a single errant thought could have unintended consequences for yourself and your companions, you know that anything is possible, if you can imagine it._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou rely on your collection of psychic cantrips as a mainstay, choosing where and when to amplify them for maximum effect. You weave your more conventional spells into the fray where more complex magic is needed, unleashing your mind's full potential in a blaze of power when the time is right.\n\n### **During Social Encounters…**\n\nYou navigate situations guided by the source of your subconscious power. If your power springs from your personality, you might maneuver with empathy and sociability; if it's more cerebral, you might provide a steady logical front.\n\n### **While Exploring…**\n\nYou keep your mind's eye open for the many paranormal threats that those who are less sensitive might not detect. Typically, you either scan for magic or investigate for psychic impressions, veiled thoughts, and wandering spirits.\n\n### **In Downtime…**\n\nYou strive to learn more about the depths of the mind, seeking out new spells and phenomena to uncover, knowing that as you gain a deeper understanding of yourself, you can access more of the power within. You test the limits of your adaptability by retraining to fit your evolving understanding of your potential.\n\n### **You Might…**\n\n*   Show a preference for learning, meditation, dreams, or other intangible manifestations of thought over the immediacy of the physical world.\n    \n*   Learn new things about yourself, just when you thought you knew it all.\n    \n*   Think of your psychic magic as so much a part of you that you use it even when normal methods suffice, perhaps preferring to communicate via mental messages or levitating an object to a companion at the opposite end of a table.\n    \n\n### **Others Probably…**\n\n*   Are awed by your mental abilities, especially when your psyche is unleashed.\n    \n*   Have difficulty understanding that the magic you perform with your mind comes from the same source as more conventional spellcasting\n    \n*   Wonder if you might be a monster in disguise, possessed by spirits, chosen by the gods, or have some other unusual reason for your strange powers.",
+    "operations": [
+     {
+      "id": "7f760dc4-61d4-4002-bed2-e0e6339a77a3",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "c28c91fa-5866-4ff6-a913-3ba30cff3972",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "69c46a30-9ee9-49f2-97be-8c2c43114dce",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "dfe2b853-cfb9-419d-8607-04f726c7df3f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "955c072f-c4bc-4894-9f95-d53a7b4d8eb3",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_OCCULTISM",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "4e7222c9-5d40-4054-bc34-cab5dfbb98af",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "fa5d7b48-234e-402c-b7f9-6e65f317065c",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "30f46789-b9ed-4edc-be33-8f7b51a4c7f1",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ce7d38c2-3998-4ac3-8165-87477b125d9f",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 6
+      }
+     },
+     {
+      "id": "45daa509-9395-44a2-add5-eac5ce4d8f32",
+      "type": "adjValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "25767e2f-f7aa-4cfc-8ffe-9768a8bbc91b",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_ATTACK",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "32c07b48-6208-468c-b43f-fc0b52c07e8f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     }
+    ],
+    "trait_id": 2951,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-psychic-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 12,
+    "version": "1.0",
+    "uuid": 618527107224740,
+    "skill_training_base": 3,
+    "deprecated": null,
+    "search_tsv": "'abil':378B 'access':271B 'adapt':283B 'allow':51B 'alon':68B 'amplifi':123B 'anyth':96B 'aspect':37B 'awe':374B 'awoken':44B 'blaze':151B 'cantrip':114B 'cast':54B 'cerebr':191B 'choos':118B 'chosen':417B 'collect':111B 'combat':105B 'come':396B 'communic':353B 'companion':92B,363B 'complex':139B 'conscious':34B 'consequ':87B 'convent':132B,403B 'could':84B 'deeper':265B 'deft':25B 'delv':30B 'depth':247B 'detect':221B 'difficulti':386B 'disguis':413B 'downtim':239B 'dream':302B 'effect':127B 'either':224B 'empathi':184B 'encount':106B,161B 'end':367B 'errant':82B 'especi':379B 'even':345B 'evolv':289B 'explor':200B 'eye':206B 'fine':10B 'fine-tun':9B 'fit':287B 'fray':136B 'front':198B 'full':147B 'gain':263B 'gestur':60B 'god':420B 'guid':165B 'heart':23B 'hidden':7B 'hous':13B 'imagin':102B 'immediaci':311B 'impress':232B 'incant':58B 'inner':40B 'instrument':12B 'intang':305B 'investig':229B 'it._':103B 'keep':202B 'knew':326B 'know':94B,259B 'learn':243B,300B,316B 'less':217B 'lever':28B 'levit':358B 'limit':280B 'line':72B 'logic':197B 'magic':50B,140B,227B,333B,390B 'mainstay':117B 'maneuv':182B 'mani':210B 'manifest':306B 'maximum':126B 'mean':78B 'medit':301B 'mental':355B,377B 'messag':356B 'method':348B 'might':47B,181B,193B,219B,295B,408B 'mind':3B,75B,145B,204B,250B,395B 'monster':411B 'move':20B 'much':336B 'navig':163B 'need':142B 'new':253B,317B 'normal':347B 'object':21B,360B 'open':207B 'opposit':366B 'other':371B 'paranorm':211B 'part':338B 'perceiv':5B 'perform':392B 'perhap':350B 'person':179B 'phenomena':256B 'physic':314B 'possess':414B 'possibl':98B 'potenti':148B,293B 'power':64B,153B,172B,175B,275B,430B 'prefer':298B,351B 'probabl':372B 'provid':194B 'psych':382B 'psychic':1A,49B,113B,231B,332B 'realiti':77B 'reason':426B 'reli':108B 'retrain':285B 'right':158B 'scan':225B 'secret':15B 'seek':251B 'self':41B 'sensit':218B 'show':296B 'singl':81B 'situat':164B 'sociabl':186B 'social':160B 'sourc':168B,400B 'spell':55B,133B,254B 'spellcast':404B 'spirit':237B,416B 'spring':176B 'steadi':196B 'strang':429B 'strive':241B 'subconsci':36B,171B 'suffic':349B 'tabl':370B 'test':278B 'thin':71B 'thing':318B 'think':329B 'thought':83B,234B,308B,324B 'threat':212B 'time':156B 'tome':18B 'truth':6B 'tune':11B 'typic':222B 'uncov':258B 'understand':266B,290B,387B 'unintend':86B 'unleash':143B,384B 'unusu':425B 'use':343B 'veil':233B 'via':354B 'wander':236B 'weav':129B 'within':276B 'wonder':405B 'world':315B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+      "book": "Dark Archive",
+      "page": "8"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    12
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_CHA",
+    "background_f16309dc-3607-4ea9-9e15-ca0cacdbe04b": "5ba3d7f4-154c-4524-8b8b-de42da79ff7b",
+    "background_e71c33cb-a745-4c01-b9a4-6cd304da6095": "ATTRIBUTE_CHA",
+    "background_6b7b3459-1deb-4e86-b5b6-d557b3f72882": "9b44aade-32b4-47bb-80de-1257e49f7cd2",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_DIPLOMACY",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_DECEPTION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_INTIMIDATION",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "21337",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20205",
+    "class-feature-25334_feb3edcb-bdda-4522-b139-340043676c70": "ATTRIBUTE_CHA",
+    "class-feature-25334_b7207962-2042-47a0-ab1b-2fc1d820596e": "ATTRIBUTE_DEX",
+    "class-feature-25334_0b542f19-0478-49df-a065-aeee55dd4cca": "ATTRIBUTE_CON",
+    "class-feature-25334_e33d4460-6156-4e99-91b1-55abdd0ddf03": "ATTRIBUTE_WIS",
+    "class-feature-24950_ebed88e8-a28d-484f-aa40-dbe8b4d42d54": "34161",
+    "class-feature-23281_50cc169b-2a89-4f15-9017-e3ff612b33af": "34343",
+    "background_752986d7-fe27-41b6-9a6b-6e26d50d811b_1e323240-f76f-42e9-bf07-7339bdab53a5": "ebdadff0-1dcc-4c37-a4a1-a7309a10debe"
+   }
+  },
+  "spells": {
+   "slots": [],
+   "list": [
+    {
+     "spell_id": 4554,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4720,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4616,
+     "rank": 1,
+     "source": "PSYCHIC"
+    }
+   ],
+   "focus_point_current": 0,
+   "innate_casts": []
+  },
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 19919,
+     "operations": [
+      {
+       "id": "1e323240-f76f-42e9-bf07-7339bdab53a5",
+       "type": "select",
+       "data": {
+        "title": "Select a Skill",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "99761770-29a1-4aa0-8f0d-40323ea438e5",
+          "type": "CUSTOM",
+          "title": "Acrobatics",
+          "description": "",
+          "operations": [
+           {
+            "id": "f509919e-7aa4-410c-a4c7-78bb0f70b144",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ACROBATICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "34bb4632-2f77-4a4e-8b38-99fa19386d0f",
+          "type": "CUSTOM",
+          "title": "Arcana",
+          "description": "",
+          "operations": [
+           {
+            "id": "77a34af3-d033-45e9-8281-062228a152b0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ARCANA",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "863dbb98-9411-41f0-82c2-5bb7dfcaf57d",
+          "type": "CUSTOM",
+          "title": "Athletics",
+          "description": "",
+          "operations": [
+           {
+            "id": "a9c48d22-c6d1-43e1-b8af-44a91092f4d6",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_ATHLETICS",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "4033d822-4e72-4740-aa40-62990513b1c5",
+          "type": "CUSTOM",
+          "title": "Crafting",
+          "description": "",
+          "operations": [
+           {
+            "id": "b4c113c4-2d6e-4897-8d89-1773e6a07fb5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_CRAFTING",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "86628e99-4646-414c-b082-b346f609637d",
+          "type": "CUSTOM",
+          "title": "Deception",
+          "description": "",
+          "operations": [
+           {
+            "id": "17677a1d-8791-41e3-b5cf-5e19e8168530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DECEPTION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "31259bc7-b137-4b5b-9193-07f96a3b3377",
+          "type": "CUSTOM",
+          "title": "Diplomacy",
+          "description": "",
+          "operations": [
+           {
+            "id": "9885abf6-e68b-45e9-a8ad-ea4a725c9b61",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_DIPLOMACY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "3b97e9d5-6276-491b-8b55-a962cab38024",
+          "type": "CUSTOM",
+          "title": "Intimidation",
+          "description": "",
+          "operations": [
+           {
+            "id": "4a6a3190-ba4d-4e6a-972a-b736fd16a018",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_INTIMIDATION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cb8cb834-52e7-45d3-9891-a623f1412aa0",
+          "type": "CUSTOM",
+          "title": "Medicine",
+          "description": "",
+          "operations": [
+           {
+            "id": "a323c65f-2122-42d1-ada3-ed7eb0821c5e",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_MEDICINE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "904b4089-5c8a-4d67-8467-680d849747bd",
+          "type": "CUSTOM",
+          "title": "Nature",
+          "description": "",
+          "operations": [
+           {
+            "id": "db4f3d09-c0f7-4728-ab5e-733c9edb1530",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_NATURE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "ebdadff0-1dcc-4c37-a4a1-a7309a10debe",
+          "type": "CUSTOM",
+          "title": "Occultism",
+          "description": "",
+          "operations": [
+           {
+            "id": "a710604a-4cca-48ac-bf4c-3c2ee49e510b",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_OCCULTISM",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "cc15e4f6-b604-4ae9-a678-86d97f86a879",
+          "type": "CUSTOM",
+          "title": "Performance",
+          "description": "",
+          "operations": [
+           {
+            "id": "d7583963-4229-4cad-8d3f-763b86cdd554",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_PERFORMANCE",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "2ef947d9-a5a6-4694-80da-597b32dfbd90",
+          "type": "CUSTOM",
+          "title": "Religion",
+          "description": "",
+          "operations": [
+           {
+            "id": "de8c2052-9948-488c-a349-0c95813382fe",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_RELIGION",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "055a403e-8fd3-4ac8-98e2-e0ebe3117ca8",
+          "type": "CUSTOM",
+          "title": "Society",
+          "description": "",
+          "operations": [
+           {
+            "id": "a84188f5-ae4a-4297-9d4e-184ddebf6128",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SOCIETY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "553d6796-7b71-4f2b-b938-9bb0ecac2258",
+          "type": "CUSTOM",
+          "title": "Stealth",
+          "description": "",
+          "operations": [
+           {
+            "id": "66e6c85e-a01a-4e52-bdbc-706b509c3e16",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_STEALTH",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "0f84226c-2133-4a27-8f93-3e5191241ce7",
+          "type": "CUSTOM",
+          "title": "Survival",
+          "description": "",
+          "operations": [
+           {
+            "id": "aefa8688-982f-4fd5-8c77-8721b37016f5",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_SURVIVAL",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "db3acf4c-3903-478d-a2ac-3ca7fa1e729b",
+          "type": "CUSTOM",
+          "title": "Thievery",
+          "description": "",
+          "operations": [
+           {
+            "id": "420820f4-44c4-40f2-9d8d-184a1fb9acf0",
+            "type": "addBonusToValue",
+            "data": {
+             "variable": "SKILL_THIEVERY",
+             "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)"
+            }
+           }
+          ]
+         },
+         {
+          "id": "dd462888-a8f8-4909-9e73-ffd6e329e751",
+          "type": "CUSTOM",
+          "title": "Lore",
+          "description": "",
+          "operations": []
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Assurance",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in at least one skill"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Even in the worst circumstances, you can perform basic tasks. Choose a skill you're trained in. You can forgo rolling a skill check for that skill to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers).\n\n(⇧Trained: {{12+level}})\n\n(⇧Expert: {{14+level}})\n\n(⇧Master: {{16+level}})\n\n(⇧Legendary: {{18+level}})",
+     "special": "You can select this feat multiple times. Each time, choose a different skill and gain the benefits for that skill.",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5121",
+       "book": "Player Core",
+       "page": "252"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ChoiceSet",
+         "flag": "assurance",
+         "prompt": "PF2E.SpecificRule.Prompt.Skill",
+         "choices": [
+          {
+           "label": "PF2E.SkillAcr",
+           "value": "acrobatics"
+          },
+          {
+           "label": "PF2E.SkillArc",
+           "value": "arcana"
+          },
+          {
+           "label": "PF2E.SkillAth",
+           "value": "athletics"
+          },
+          {
+           "label": "PF2E.SkillCra",
+           "value": "crafting"
+          },
+          {
+           "label": "PF2E.SkillDec",
+           "value": "deception"
+          },
+          {
+           "label": "PF2E.SkillDip",
+           "value": "diplomacy"
+          },
+          {
+           "label": "PF2E.SkillItm",
+           "value": "intimidation"
+          },
+          {
+           "label": "PF2E.SkillMed",
+           "value": "medicine"
+          },
+          {
+           "label": "PF2E.SkillNat",
+           "value": "nature"
+          },
+          {
+           "label": "PF2E.SkillOcc",
+           "value": "occultism"
+          },
+          {
+           "label": "PF2E.SkillPrf",
+           "value": "performance"
+          },
+          {
+           "label": "PF2E.SkillRel",
+           "value": "religion"
+          },
+          {
+           "label": "PF2E.SkillSoc",
+           "value": "society"
+          },
+          {
+           "label": "PF2E.SkillSte",
+           "value": "stealth"
+          },
+          {
+           "label": "PF2E.SkillSur",
+           "value": "survival"
+          },
+          {
+           "label": "PF2E.SkillThi",
+           "value": "thievery"
+          },
+          {
+           "label": "PF2E.SkillLore",
+           "value": "lore"
+          }
+         ]
+        },
+        {
+         "key": "SubstituteRoll",
+         "slug": "assurance",
+         "label": "PF2E.SpecificRule.SubstituteRoll.Assurance",
+         "value": 10,
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}"
+        },
+        {
+         "key": "AdjustModifier",
+         "selector": "{item|flags.pf2e.rulesSelections.assurance}",
+         "suppress": true,
+         "predicate": [
+          "substitute:assurance",
+          {
+           "not": "bonus:type:proficiency"
+          }
+         ]
+        }
+       ]
+      },
+      "canSelectMultipleTimes": true,
+      "can_select_multiple_times": true
+     },
+     "traits": [
+      1460,
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4918231942996785,
+     "availability": null,
+     "search_tsv": "'10':35B '12':49B '14':52B '16':55B '18':58B 'appli':41B 'assur':1A 'basic':10B 'bonus':38B,44B 'check':25B 'choos':12B 'circumst':6B 'even':2B 'expert':51B 'forgo':21B 'instead':30B 'legendari':57B 'level':50B,53B,56B,59B 'master':54B 'modifi':47B 'penalti':45B 'perform':9B 'profici':37B 're':16B 'receiv':31B 'result':33B 'roll':22B 'skill':14B,24B,28B 'task':11B 'train':17B,48B 'worst':5B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 23039,
+     "operations": [],
+     "name": "Restore the Mind",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your unleashed psyche gives you closer connections to the emotions of your allies, letting you project reassurance and strength that replenishes their mind and body. Choose one of the two benefits to grant one ally within 30 feet that you can see. That ally is then temporarily immune for 10 minutes.\n\n*   The ally gains a +1 status bonus to saving throws against [mental](link_trait_1448) effects until your psyche ends.\n    \n*   The ally regains Hit Points equal to 2 + double your level.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Actions.aspx?ID=1223",
+       "book": "Dark Archive",
+       "page": "15"
+      },
+      "unselectable": true
+     },
+     "traits": [
+      1486,
+      1442,
+      1448,
+      2950,
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 1509957563877829,
+     "availability": null,
+     "search_tsv": "'+1':59B '10':53B '1448':69B '2':82B '30':40B 'alli':16B,38B,47B,56B,76B 'benefit':34B 'bodi':28B 'bonus':61B 'choos':29B 'closer':9B 'connect':10B 'doubl':83B 'effect':70B 'emot':13B 'end':74B 'equal':80B 'feet':41B 'gain':57B 'give':7B 'grant':36B 'hit':78B 'immun':51B 'let':17B 'level':85B 'link':67B 'mental':66B 'mind':3A,26B 'minut':54B 'one':30B,37B 'point':79B 'project':19B 'psych':6B,73B 'reassur':20B 'regain':77B 'replenish':24B 'restor':1A 'save':63B 'see':45B 'status':60B 'strength':22B 'temporarili':50B 'throw':64B 'trait':68B 'two':33B 'unleash':5B 'within':39B"
+    },
+    {
+     "id": 23183,
+     "operations": [],
+     "name": "Unleash Psyche",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "Your turn begins.",
+     "requirements": "You're in an encounter, you Cast a Spell on your previous turn, and you aren't stupefied.",
+     "access": "",
+     "description": "You call on the depths of your mind and let psychic power flood through. Your Psyche remains Unleashed for 2 rounds or until your fall unconscious, whichever comes first. You can't voluntarily quell your unleashed psyche. While your Psyche is Unleashed, the following effects occur.\n\n*   You're constantly surrounded by the visual manifestation of your psychic magic.\n    \n*   When you [cast](link_action_19611) a damaging spell using your [psychic spellcasting](link_class-feature_23283), you gain a status bonus to its damage equal to double the spell’s rank. This applies only to the initial damage the spell deals when cast, and an individual creature takes this damage only once per spell, even if the spell would damage that creature multiple times.\n    \n*   You can use actions that have the [psyche](link_trait_2950) trait.\n    \n\nAfter your unleashed psyche subsides, your mind must recover from the strain of channeling its full power. You can't use Unleash Psyche again for 2 rounds, and you're stupefied 1 for 2 rounds.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 8428358689339130,
+     "availability": null,
+     "search_tsv": "'1':170B '19611':66B '2':22B,164B,172B '23283':78B '2950':137B 'action':65B,130B 'appli':95B 'bonus':83B 'call':4B 'cast':63B,105B 'channel':152B 'class':76B 'class-featur':75B 'come':30B 'constant':51B 'creatur':109B,124B 'damag':68B,86B,100B,112B,122B 'deal':103B 'depth':7B 'doubl':89B 'effect':47B 'equal':87B 'even':117B 'fall':27B 'featur':77B 'first':31B 'flood':15B 'follow':46B 'full':154B 'gain':80B 'individu':108B 'initi':99B 'let':12B 'link':64B,74B,135B 'magic':60B 'manifest':56B 'mind':10B,145B 'multipl':125B 'must':146B 'occur':48B 'per':115B 'power':14B,155B 'psych':2A,18B,39B,42B,134B,142B,161B 'psychic':13B,59B,72B 'quell':36B 'rank':93B 're':50B,168B 'recov':147B 'remain':19B 'round':23B,165B,173B 'spell':69B,91B,102B,116B,120B 'spellcast':73B 'status':82B 'strain':150B 'stupefi':169B 'subsid':143B 'surround':52B 'take':110B 'time':126B 'trait':136B,138B 'unconsci':28B 'unleash':1A,20B,38B,44B,141B,160B 'use':70B,129B,159B 'visual':55B 'voluntarili':35B 'whichev':29B 'would':121B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20205,
+     "operations": [],
+     "name": "Halfling Luck",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per day",
+     "cost": null,
+     "trigger": "You fail a skill check or saving throw.",
+     "requirements": null,
+     "access": null,
+     "description": "Your happy-go-lucky nature makes it seem like misfortune avoids you, and to an extent, that might even be true. You can reroll the triggering check, but you must use the new result, even if it's worse.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4458",
+       "book": "Player Core",
+       "page": "60"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1460,
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 849602522077222,
+     "availability": null,
+     "search_tsv": "'avoid':14B 'check':30B 'even':22B,38B 'extent':19B 'go':6B 'halfl':1A 'happi':5B 'happy-go-lucki':4B 'like':12B 'luck':2A 'lucki':7B 'make':9B 'might':21B 'misfortun':13B 'must':33B 'natur':8B 'new':36B 'rerol':27B 'result':37B 'seem':11B 'trigger':29B 'true':24B 'use':34B 'wors':42B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 34343,
+     "operations": [
+      {
+       "id": "c8e58b9c-1e35-433d-a40f-1bf71de0efcb",
+       "type": "setValue",
+       "data": {
+        "variable": "CLASS_DC",
+        "value": {
+         "value": "T",
+         "attribute": "ATTRIBUTE_CHA"
+        }
+       }
+      },
+      {
+       "id": "9db8512d-4945-4745-ab1c-50e6baf3e937",
+       "type": "adjValue",
+       "data": {
+        "variable": "ATTRIBUTE_CHA",
+        "value": {
+         "value": 1
+        }
+       }
+      },
+      {
+       "id": "90c2d629-cfbb-45c0-8595-0590e5b6d99f",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 23039
+       }
+      },
+      {
+       "id": "5e8fd8e7-5196-446a-87ba-9ed403698c60",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "PSYCHIC:::SPONTANEOUS-REPERTOIRE:::OCCULT:::ATTRIBUTE_CHA"
+       }
+      }
+     ],
+     "name": "Emotional Acceptance",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The mind's truths come not in learned words or mathematical formulas but in deeper feelings and sensations. Emotions unlock the door to your power—you might consider your heart the source of your strength, or you might find that the infinite complexity felt in a moment expresses your power more efficiently than any string of mystic words ever could.\n\nYour thought components are emotions. You might summon the sense of freedom to buoy you through the air or let fear grip your heart even as you plant it in another's mind. Emotion components tend to impart abstract or vivid effects to your visual and auditory spell manifestations as well as more intangible flashes of emotion, such as swirls of joyous color or a sense of growing melancholy.\n\n**Key Attribute** Your key attribute is Charisma.\n\n**Psyche Action** [Restore the Mind](link_feat_23039)",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/SubconsciousMinds.aspx?ID=1",
+       "book": "Dark Archive",
+       "page": "15"
+      }
+     },
+     "traits": [
+      3866
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 6491062258263940,
+     "availability": null,
+     "search_tsv": "'23039':146B 'abstract':101B 'accept':2A 'action':140B 'air':80B 'anoth':93B 'attribut':133B,136B 'auditori':109B 'buoy':76B 'charisma':138B 'color':125B 'come':7B 'complex':45B 'compon':65B,97B 'consid':30B 'could':62B 'deeper':17B 'door':24B 'effect':104B 'effici':54B 'emot':1A,21B,67B,96B,119B 'even':87B 'ever':61B 'express':50B 'fear':83B 'feat':145B 'feel':18B 'felt':46B 'find':41B 'flash':117B 'formula':14B 'freedom':74B 'grip':84B 'grow':130B 'heart':32B,86B 'impart':100B 'infinit':44B 'intang':116B 'joyous':124B 'key':132B,135B 'learn':10B 'let':82B 'link':144B 'manifest':111B 'mathemat':13B 'melancholi':131B 'might':29B,40B,69B 'mind':4B,95B,143B 'moment':49B 'mystic':59B 'plant':90B 'power':27B,52B 'psych':139B 'restor':141B 'sens':72B,128B 'sensat':20B 'sourc':34B 'spell':110B 'strength':37B 'string':57B 'summon':70B 'swirl':122B 'tend':98B 'thought':64B 'truth':6B 'unlock':22B 'visual':107B 'vivid':103B 'well':113B 'word':11B,60B"
+    },
+    {
+     "id": 34161,
+     "operations": [
+      {
+       "id": "1db90536-69e5-439e-8af0-95a5bf99588f",
+       "type": "giveSpell",
+       "data": {
+        "type": "FOCUS",
+        "castingSource": "PSYCHIC",
+        "rank": 0,
+        "spellId": 5756
+       }
+      },
+      {
+       "id": "6c94e144-051d-459d-aa30-207a4963e788",
+       "type": "giveSpell",
+       "data": {
+        "type": "FOCUS",
+        "castingSource": "PSYCHIC",
+        "rank": 0,
+        "spellId": 5757
+       }
+      },
+      {
+       "id": "7a2a9c16-ccf0-4d90-8478-d07d8769e359",
+       "type": "giveSpell",
+       "data": {
+        "type": "FOCUS",
+        "castingSource": "PSYCHIC",
+        "rank": 0,
+        "spellId": 5716
+       }
+      },
+      {
+       "id": "11603a2c-1f08-4e81-8540-59446951f47c",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "aadc2d06-db12-4ec1-aad9-4b2428e7fd5f",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "6"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "642348c7-2b05-4fc5-8dac-20a2b34b5c24",
+          "type": "giveSpell",
+          "data": {
+           "type": "FOCUS",
+           "castingSource": "PSYCHIC",
+           "rank": 0,
+           "spellId": 5717
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "07cb0f60-8af4-451d-a683-5d5e688c1f19",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "9097644b-277a-4eb3-98de-1e178b579aa5",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "10"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "f825c535-ed85-40f1-8bd1-1abf83696dfb",
+          "type": "giveSpell",
+          "data": {
+           "type": "FOCUS",
+           "castingSource": "PSYCHIC",
+           "rank": 0,
+           "spellId": 5718
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "1c13048f-3aa7-4748-8baf-62b423648853",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "f5bebb98-f850-4c10-ac9f-c5156df18823",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "3"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "1ff64bf6-fb24-4093-8eae-6bad61c6325a",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 2,
+           "spellId": 4892
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "2de59e79-236f-47e4-99f4-1bcf69a36def",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "b93ba673-7b1c-4117-b907-87711d50cbd6",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "5"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "defca90f-de85-4170-9f68-8fc08f9c4d85",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 3,
+           "spellId": 4697
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "6d5355eb-18c2-4af2-ab6c-c7fc6d1490d6",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "5126e55c-4b90-41a1-b524-eeac79b6fd1d",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "7"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "8cb8e277-89f6-4715-9bcb-b1f1c98f15ba",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 4,
+           "spellId": 4628
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "e1983687-8efb-4c98-bb10-c367a2a79bc9",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "4cfe34f3-296c-41fb-826b-5569ec2d8b06",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "9"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "2f59fa3c-6ca8-4be9-9d05-4983f0b115b8",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 5,
+           "spellId": 4891
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "b4c578d1-7316-4999-8a62-97119954ca9f",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "796e80b3-6a48-4c2a-89d9-28cdbb3967e2",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "11"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "7b03b458-a106-4799-b671-5d7589376cb0",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 6,
+           "spellId": 5172
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "2ee9bf4f-feb0-4cca-984f-1e30de6d88cf",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "e959634e-1272-4e44-9842-78a0d3933180",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "13"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "3be4cd80-4654-4ba2-8452-2e14624d0dac",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 7,
+           "spellId": 5175
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "6bcfcc3c-6c1c-413e-a2d5-5c0c95153953",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "4a418a60-0152-4cee-bdef-48f762fd9b69",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "15"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "79f0959e-3bc8-487f-bbf8-5eae028a744d",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 8,
+           "spellId": 5176
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "9d0675a2-b4b5-4ce8-b9fa-28ff310bbe67",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "f54872ae-baf2-4c76-b77a-8a38d917154c",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "17"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "387f71d9-c67c-4378-a109-2451a31533a0",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "PSYCHIC",
+           "rank": 9,
+           "spellId": 4682
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "af239ab3-0495-4ad0-8ab5-a48a14281aea",
+       "type": "giveSpell",
+       "data": {
+        "type": "NORMAL",
+        "castingSource": "PSYCHIC",
+        "rank": 1,
+        "spellId": 5133
+       }
+      }
+     ],
+     "name": "The Distant Grasp",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Motion characterizes the physical—a boulder falls, creatures move, the world turns. You believe the truest form of mind over matter is therefore to move things as well, wielding telekinesis as an arm that can grasp the furthest and finest of objects.  \n1st: [kinetic ram](link_spell_5133); 2nd: [telekinetic maneuver](link_spell_4892); 3rd: [gravity well](link_spell_6745); 4th: [fly](link_spell_4628); 5th: [telekinetic haul](link_spell_4891); 6th: [poltergeist's fury](link_spell_5172); 7th: [telekinetic bombardment](link_spell_5175); 8th: [falling sky](link_spell_5176); 9th: [implosion](link_spell_4682)\n\n**Standard Psi Cantrips** [telekinetic hand](link_spell_5756) and [telekinetic projectile](link_spell_5757)\n\n**Unique Psi Cantrips** surface: [telekinetic rend](link_spell_5716); deeper: [vector screen](link_spell_5717); deepest: [dancing blade](link_spell_5718)",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=1",
+       "book": "Dark Archive",
+       "page": "16"
+      }
+     },
+     "traits": [
+      3865
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 4106976264874783,
+     "availability": null,
+     "search_tsv": "'1st':46B '2nd':52B '3rd':58B '4628':68B '4682':98B '4891':74B '4892':57B '4th':64B '5133':51B '5172':81B '5175':87B '5176':93B '5716':121B '5717':127B '5718':133B '5756':106B '5757':112B '5th':69B '6745':63B '6th':75B '7th':82B '8th':88B '9th':94B 'arm':36B 'believ':17B 'blade':130B 'bombard':84B 'boulder':9B 'cantrip':101B,115B 'character':5B 'creatur':11B 'danc':129B 'deeper':122B 'deepest':128B 'distant':2A 'fall':10B,89B 'finest':43B 'fli':65B 'form':20B 'furi':78B 'furthest':41B 'grasp':3A,39B 'graviti':59B 'hand':103B 'haul':71B 'implos':95B 'kinet':47B 'link':49B,55B,61B,66B,72B,79B,85B,91B,96B,104B,110B,119B,125B,131B 'maneuv':54B 'matter':24B 'mind':22B 'motion':4B 'move':12B,28B 'object':45B 'physic':7B 'poltergeist':76B 'projectil':109B 'psi':100B,114B 'ram':48B 'rend':118B 'screen':124B 'sky':90B 'spell':50B,56B,62B,67B,73B,80B,86B,92B,97B,105B,111B,120B,126B,132B 'standard':99B 'surfac':116B 'telekinesi':33B 'telekinet':53B,70B,83B,102B,108B,117B 'therefor':26B 'thing':29B 'truest':19B 'turn':15B 'uniqu':113B 'vector':123B 'well':31B,60B 'wield':32B 'world':14B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 24950,
+     "operations": [
+      {
+       "id": "ebed88e8-a28d-484f-aa40-dbe8b4d42d54",
+       "type": "select",
+       "data": {
+        "title": "Select a Conscious Mind",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "555e5e77-d2e0-49f9-b01e-69f745aa3bc3",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Psychic Conscious Mind"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Conscious Mind",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Specific spells you learn come from your conscious mind, which shapes the raw psychic power from your subconscious into the forms and phenomena that you intentionally cast. You select your conscious mind at 1st level, and it determines the following.\n\n**Granted Spells** You automatically add the spells listed here to your spell repertoire, in addition to those you gain through [psychic spellcasting](link_class-feature_23283). At 1st level, you gain a 1st-rank spell, and you learn the other spells on the list as soon as you gain the ability to cast [psychic](link_trait_2951) spells of that level, learning the 2nd-rank spell at 3rd level, the 3rd-rank spell at 5th level, and so on.\n\n**Standard Psi Cantrips** These are two common cantrips you automatically gain at 1st level. While these are the same cantrips used by other spellcasters, you cast them as psi cantrips, enabling you to [amp](link_trait_2955) them for greater effect. Your mastery of psychic magic also grants you a passive benefit that applies every time you cast these cantrips, even when you haven't amped them. These benefits apply only with cantrips you gain from your conscious mind; you would cast a cantrip you gained with your [psychic spellcasting](link_class-feature_23283) class feature, for example, as normal even if it appears in a different conscious mind.\n\n**Unique Psi Cantrips** These psi cantrips are unique to your conscious mind. You automatically gain the surface psi cantrip at 1st level, automatically gain the deeper psi cantrip at 6th level, and automatically gain the deepest psi cantrip at 10th level.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+       "book": "Dark Archive",
+       "page": "8"
+      }
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 3405101365799679,
+     "availability": null,
+     "search_tsv": "'10th':275B '1st':36B,71B,77B,138B,256B '1st-rank':76B '23283':69B,220B '2951':101B '2955':162B '2nd':109B '2nd-rank':108B '3rd':113B,117B '3rd-rank':116B '5th':121B '6th':265B 'abil':95B 'add':47B 'addit':57B 'also':172B 'amp':159B,191B 'appear':230B 'appli':179B,195B 'automat':46B,135B,249B,258B,268B 'benefit':177B,194B 'cantrip':128B,133B,145B,155B,185B,198B,209B,238B,241B,254B,263B,273B 'cast':29B,97B,151B,183B,207B 'class':67B,218B,221B 'class-featur':66B,217B 'come':7B 'common':132B 'conscious':1A,10B,33B,203B,234B,246B 'deeper':261B 'deepest':271B 'determin':40B 'differ':233B 'effect':166B 'enabl':156B 'even':186B,227B 'everi':180B 'exampl':224B 'featur':68B,219B,222B 'follow':42B 'form':23B 'gain':61B,74B,93B,136B,200B,211B,250B,259B,269B 'grant':43B,173B 'greater':165B 'haven':189B 'intent':28B 'learn':6B,82B,106B 'level':37B,72B,105B,114B,122B,139B,257B,266B,276B 'link':65B,99B,160B,216B 'list':50B,88B 'magic':171B 'masteri':168B 'mind':2A,11B,34B,204B,235B,247B 'normal':226B 'passiv':176B 'phenomena':25B 'power':17B 'psi':127B,154B,237B,240B,253B,262B,272B 'psychic':16B,63B,98B,170B,214B 'rank':78B,110B,118B 'raw':15B 'repertoir':55B 'select':31B 'shape':13B 'soon':90B 'specif':3B 'spell':4B,44B,49B,54B,79B,85B,102B,111B,119B 'spellcast':64B,149B,215B 'standard':126B 'subconsci':20B 'surfac':252B 'time':181B 'trait':100B,161B 'two':131B 'uniqu':236B,243B 'use':146B 'would':206B"
+    },
+    {
+     "id": 24727,
+     "operations": [
+      {
+       "id": "007c55e7-3779-43fa-b395-da18cfe1bce8",
+       "type": "adjValue",
+       "data": {
+        "variable": "FOCUS_POINT_BONUS",
+        "value": 2
+       }
+      }
+     ],
+     "name": "Psi Cantrips and Amps",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The magic of your mind manifests as psi cantrips, which you can modify by spending Focus Points. Like other cantrips, you can cast psi cantrips as often as you like, and they are automatically heightened to half your level rounded up. Your psi cantrips are in addition to the cantrips you choose from the occult list as part of your psychic spellcasting. Generally, only feats can give you more psi cantrips. Unlike other cantrips, you can't swap out psi cantrips gained from psychic feats at a later level, unless you swap out the specific feat via retraining.\n\nAt 1st level, you learn three psi cantrips determined by your choice of conscious mind; one is a unique psi cantrip and two are common cantrips, typically from the occult spellcasting tradition, that you always cast as psi cantrips. You automatically gain more psi cantrips as you progress in your career as a psychic.\n\nYou start with a focus pool of 2 Focus Points. However, unlike other spellcasters, you don't gain focus spells that cost Focus Points to cast. Instead, you use your Focus Points to boost or modify your psi cantrips by applying amps—specialized thoughtforms that alter the expression of your psychic power. Each of your psi cantrips has a special amp heading. Whenever you cast a psi cantrip, you can amp it by spending 1 Focus Point as a free action. If the next action you take is to cast the psi cantrip, you add the amp effect. If the spell is a reaction or triggered free action, instead spend the Focus Point as part of that action to add the amped effect. You can also gain additional amps through feats, allowing you to substitute a psi cantrip's normal amp effect for another one. You choose which amp to use, if you choose to use any, each time you cast a psi cantrip. Unless otherwise noted, you can apply only one amp to a given psi cantrip.\n\nYou refill your focus pool during your daily preparations, and you can regain Focus Points by spending 10 minutes using the Refocus activity to explore your mind, whether via meditation, practicing a craft or activity that gives you the mental space to self-reflect, or talking through your thoughts and feelings with yourself or another. If you’ve spent Focus Points only to amp psi cantrips or fuel psychic abilities since the last time you Refocused, you regain 2 Focus Points instead of 1. If you've spent Focus Points on focus spells or abilities other than those from the psychic class (for instance, to cast a focus spell you gained from an archetype), you regain only 1 Focus Point.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+       "book": "Dark Archive",
+       "page": "8"
+      }
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 7369075130610236,
+     "availability": null,
+     "search_tsv": "'1':231B,419B,453B '10':352B '1st':104B '2':164B,414B 'abil':405B,430B 'action':237B,241B,264B,274B 'activ':357B,369B 'add':251B,276B 'addit':51B,284B 'allow':288B 'also':282B 'alter':202B 'alway':137B 'amp':4A,198B,217B,227B,253B,278B,285B,297B,305B,329B,399B 'anoth':300B,390B 'appli':197B,326B 'archetyp':449B 'automat':38B,143B 'boost':190B 'cantrip':2A,13B,24B,29B,48B,54B,75B,78B,85B,110B,123B,128B,141B,147B,195B,213B,224B,249B,294B,320B,334B,401B 'career':153B 'cast':27B,138B,182B,221B,246B,317B,441B 'choic':114B 'choos':56B,303B,310B 'class':437B 'common':127B 'conscious':116B 'cost':178B 'craft':367B 'daili':342B 'determin':111B 'effect':254B,279B,298B 'explor':359B 'express':204B 'feat':69B,89B,100B,287B 'feel':386B 'focus':20B,161B,165B,175B,179B,187B,232B,268B,338B,348B,395B,415B,424B,427B,443B,454B 'free':236B,263B 'fuel':403B 'gain':86B,144B,174B,283B,446B 'general':67B 'give':71B,371B 'given':332B 'half':41B 'head':218B 'heighten':39B 'howev':167B 'instanc':439B 'instead':183B,265B,417B 'last':408B 'later':92B 'learn':107B 'level':43B,93B,105B 'like':22B,34B 'list':60B 'magic':6B 'manifest':10B 'medit':364B 'mental':374B 'mind':9B,117B,361B 'minut':353B 'modifi':17B,192B 'next':240B 'normal':296B 'note':323B 'occult':59B,132B 'often':31B 'one':118B,301B,328B 'otherwis':322B 'part':62B,271B 'point':21B,166B,180B,188B,233B,269B,349B,396B,416B,425B,455B 'pool':162B,339B 'power':208B 'practic':365B 'prepar':343B 'progress':150B 'psi':1A,12B,28B,47B,74B,84B,109B,122B,140B,146B,194B,212B,223B,248B,293B,319B,333B,400B 'psychic':65B,88B,156B,207B,404B,436B 'reaction':260B 'refil':336B 'reflect':379B 'refocus':356B,411B 'regain':347B,413B,451B 'retrain':102B 'round':44B 'self':378B 'self-reflect':377B 'sinc':406B 'space':375B 'special':199B,216B 'specif':99B 'spell':176B,257B,428B,444B 'spellcast':66B,133B,170B 'spend':19B,230B,266B,351B 'spent':394B,423B 'start':158B 'substitut':291B 'swap':82B,96B 'take':243B 'talk':381B 'thought':384B 'thoughtform':200B 'three':108B 'time':315B,409B 'tradit':134B 'trigger':262B 'two':125B 'typic':129B 'uniqu':121B 'unless':94B,321B 'unlik':76B,168B 'use':185B,307B,312B,354B 've':393B,422B 'via':101B,363B 'whenev':219B 'whether':362B"
+    },
+    {
+     "id": 23283,
+     "operations": [
+      {
+       "id": "76e98d5a-e3e4-429f-a7f9-675d3590fa04",
+       "type": "giveSpellSlot",
+       "data": {
+        "castingSource": "PSYCHIC",
+        "slots": [
+         {
+          "lvl": 1,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 2,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 3,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 4,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 5,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 6,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 8,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 10,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 12,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 14,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 16,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 18,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 20,
+          "rank": 0,
+          "amt": 3
+         },
+         {
+          "lvl": 1,
+          "rank": 1,
+          "amt": 1
+         },
+         {
+          "lvl": 2,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 3,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 4,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 6,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 3,
+          "rank": 2,
+          "amt": 1
+         },
+         {
+          "lvl": 5,
+          "rank": 3,
+          "amt": 1
+         },
+         {
+          "lvl": 6,
+          "rank": 4,
+          "amt": null
+         },
+         {
+          "lvl": 8,
+          "rank": 5,
+          "amt": null
+         },
+         {
+          "lvl": 10,
+          "rank": 6,
+          "amt": null
+         },
+         {
+          "lvl": 12,
+          "rank": 7,
+          "amt": null
+         },
+         {
+          "lvl": 14,
+          "rank": 8,
+          "amt": null
+         },
+         {
+          "lvl": 7,
+          "rank": 4,
+          "amt": 1
+         },
+         {
+          "lvl": 9,
+          "rank": 5,
+          "amt": 1
+         },
+         {
+          "lvl": 11,
+          "rank": 6,
+          "amt": 1
+         },
+         {
+          "lvl": 13,
+          "rank": 7,
+          "amt": 1
+         },
+         {
+          "lvl": 15,
+          "rank": 8,
+          "amt": 1
+         },
+         {
+          "lvl": 17,
+          "rank": 9,
+          "amt": 1
+         },
+         {
+          "lvl": 19,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 20,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 4,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 6,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 6,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 9,
+          "amt": 2
+         }
+        ]
+       }
+      },
+      {
+       "id": "24b04880-acf3-43fd-9049-1f1959082aca",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      }
+     ],
+     "name": "Psychic Spellcasting",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You access the vast well of power that resides within your own mind, calling forth psychic magic with nothing but thought and will. You are a spellcaster and can cast [occult](link_trait_1514) spells using the [Cast a Spell](link_action_19611) activity. You don’t need to utter incantations to cast your spells, instead exerting your mind toward your intended effect as described in your subconscious mind class feature. Your spells still have clear and noticeable visual and auditory manifestations, as normal for a spellcaster.\n\nEach day, you can cast one 1st-rank spell. You must know spells to cast them, and you learn them via the [spell repertoire](link_class-feature_23282) class feature. The number of spells you can cast each day is called your spell slots.\n\nAs you increase in level as a psychic, your number of spells per day increases, as does the highest rank of spells you can cast, as shown on the Psychic Spells per Day table.\n\n| Lvl | Can. | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |\n\n|---|---|---|---|---|---|---|---|---|---|---|---|\n\n| 1 | 3\\* | 1 | — | — | — | — | — | — | — | — | — |\n\n| 2 | 3\\* | 2 | — | — | — | — | — | — | — | — | — |\n\n| 3 | 3\\* | 2 | 1 | — | — | — | — | — | — | — | — |\n\n| 4 | 3\\* | 2 | 2 | — | — | — | — | — | — | — | — |\n\n| 5 | 3\\* | 2 | 2 | 1 | — | — | — | — | — | — | — |\n\n| 6 | 3\\* | 2 | 2 | 2 | — | — | — | — | — | — | — |\n\n| 7 | 3\\* | 2 | 2 | 2 | 1 | — | — | — | — | — | — |\n\n| 8 | 3\\* | 2 | 2 | 2 | 2 | — | — | — | — | — | — |\n\n| 9 | 3\\* | 2 | 2 | 2 | 2 | 1 | — | — | — | — | — |\n\n| 10 | 3\\* | 2 | 2 | 2 | 2 | 2 | — | — | — | — | — |\n\n| 11 | 3\\* | 2 | 2 | 2 | 2 | 2 | 1 | — | — | — | — |\n\n| 12 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | — | — | — | — |\n\n| 13 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 1 | — | — | — |\n\n| 14 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | — | — | — |\n\n| 15 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | — | — |\n\n| 16 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | — | — |\n\n| 17 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | — |\n\n| 18 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | — |\n\n| 19 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1\\*\\* |\n\n| 20 | 3\\* | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1\\*\\* |\n\n\\*Your [conscious mind](link_class-feature_24950) gives you three additional cantrips with amps. One cantrip is unique to your conscious mind.\n\n\\*\\*The [infinite mind](link_class-feature_25010) class feature gives you a 10th-level spell slot that works a bit differently from other spell slots.\n\nSome of your spells require you to attempt a spell attack roll to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is determined by your subconscious mind, your spell attack rolls and spell DCs use the modifier for the attribute stated in your subconscious mind.\n\n#### Heightening Spells\n\nWhen you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast in order to heighten it to that rank. Many spells have specific improvements when they are heightened to certain ranks. The signature spells class feature lets you heighten certain spells freely.\n\n#### Cantrips\n\nSome of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is automatically heightened to half your level rounded up— this is usually equal to the highest rank of psychic spell slot you have. For example, as a 1st-level psychic, your cantrips are 1st-rank spells, and as a 5th-level psychic, your cantrips are 3rd-rank spells.\n\nAs a psychic, you get the ability to improve some of your cantrips with special benefits and [psi amps](link_class-feature_24727). Over the course of your career, your choice of [conscious mind](link_class-feature_24950) class feature gives you extra cantrips, benefits and psi amps for cantrips, and a collection of unique psi cantrips.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+       "book": "Dark Archive",
+       "page": "8"
+      }
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 6114609342770178,
+     "availability": null,
+     "search_tsv": "'1':182B,184B,191B,200B,211B,224B,239B,256B,275B,296B,319B,331B '10':225B '10th':181B,369B '10th-level':368B '11':232B '12':240B '13':248B '14':257B '15':266B '1514':36B '16':276B '17':286B '18':297B '19':308B '19611':45B '1st':97B,172B,592B,599B '1st-level':591B '1st-rank':96B,598B '2':185B,187B,190B,194B,195B,198B,199B,203B,204B,205B,208B,209B,210B,214B,215B,216B,217B,220B,221B,222B,223B,227B,228B,229B,230B,231B,234B,235B,236B,237B,238B,242B,243B,244B,245B,246B,247B,250B,251B,252B,253B,254B,255B,259B,260B,261B,262B,263B,264B,265B,268B,269B,270B,271B,272B,273B,274B,278B,279B,280B,281B,282B,283B,284B,285B,288B,289B,290B,291B,292B,293B,294B,295B,299B,300B,301B,302B,303B,304B,305B,306B,307B,310B,311B,312B,313B,314B,315B,316B,317B,318B,322B,323B,324B,325B,326B,327B,328B,329B,330B '20':320B '23282':119B '24727':639B '24950':339B,655B '25010':362B '2nd':173B,451B '3':183B,186B,188B,189B,193B,197B,202B,207B,213B,219B,226B,233B,241B,249B,258B,267B,277B,287B,298B,309B,321B '3rd':174B,613B '3rd-rank':612B '4':192B '4th':175B '5':196B '5th':176B,606B '5th-level':605B '6':201B '6th':177B '7':206B '7th':178B '8':212B '8th':179B '9':218B '9th':180B 'abil':622B 'access':4B 'action':44B 'activ':46B 'addit':343B 'amp':346B,634B,665B 'attack':392B,427B 'attempt':389B,411B 'attribut':418B,437B 'auditori':83B 'automat':565B 'benefit':631B,662B 'bit':376B 'call':16B,132B 'cantrip':344B,348B,528B,534B,536B,553B,563B,596B,610B,628B,661B,667B,674B 'career':645B 'cast':32B,40B,55B,94B,105B,128B,160B,496B,551B 'certain':515B,525B 'choic':647B 'class':72B,117B,120B,337B,360B,363B,520B,637B,653B,656B 'class-featur':116B,336B,359B,636B,652B 'clear':78B 'collect':670B 'conscious':333B,353B,649B 'cours':642B 'day':91B,130B,149B,168B,561B 'dc':408B 'dcs':431B 'describ':67B 'determin':420B 'differ':377B 'doesn':544B 'effect':65B,397B 'enemi':403B 'equal':576B 'exampl':588B 'exert':59B 'extra':660B 'featur':73B,118B,121B,338B,361B,364B,521B,638B,654B,657B 'fill':457B 'forth':17B 'freeli':527B 'get':447B,620B 'give':340B,365B,658B 'half':568B 'heighten':443B,474B,500B,513B,524B,566B 'higher':454B 'highest':154B,579B 'improv':509B,624B 'incant':53B 'increas':138B,150B,469B 'infinit':356B 'instead':58B 'intend':64B 'key':417B 'know':102B 'learn':109B 'let':522B 'level':140B,370B,570B,593B,607B 'link':34B,43B,115B,335B,358B,635B,651B 'lower':465B 'lower-rank':464B 'lvl':170B 'magic':19B 'mani':505B 'manifest':84B 'match':477B 'mind':15B,61B,71B,334B,354B,357B,424B,442B,650B 'modifi':434B 'must':101B,482B 'need':50B 'normal':86B 'noth':21B 'notic':80B 'number':123B,145B,557B 'occult':33B 'one':95B,347B 'order':498B 'per':148B,167B,560B 'power':9B 'psi':633B,664B,673B 'psychic':1A,18B,143B,165B,582B,594B,608B,618B 'rank':98B,155B,452B,466B,473B,492B,504B,516B,580B,600B,614B 'repertoir':114B,489B 'requir':386B 'resid':11B 'roll':393B,404B,428B 'round':571B 'save':413B 'see':395B 'shown':162B 'signatur':518B 'sinc':415B 'slot':135B,372B,381B,449B,459B,480B,548B,584B 'special':539B,630B 'specif':508B 'spell':37B,42B,57B,75B,99B,103B,113B,125B,134B,147B,157B,166B,371B,380B,385B,391B,407B,426B,430B,444B,448B,467B,471B,479B,485B,488B,506B,519B,526B,532B,542B,547B,583B,601B,615B 'spellcast':2A,29B,89B 'state':438B 'still':76B 'stronger':461B 'subconsci':70B,423B,441B 'tabl':169B 'thought':23B 'three':342B 'throw':414B 'time':559B 'toward':62B 'trait':35B 'type':540B 'typic':409B 'uniqu':350B,672B 'use':38B,432B,546B 'usual':575B 'utter':52B 'vast':6B 'version':462B 'via':111B 'visual':81B 'want':494B 'well':7B 'within':12B 'work':374B"
+    },
+    {
+     "id": 23282,
+     "operations": [],
+     "name": "Spell Repertoire",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The collection of spells you can cast is called your spell repertoire. At 1st level, you learn one 1st-rank occult spells of your choice and three occult cantrips of your choice. You choose these from the common spells from the occult list or from other occult spells to which you have access. You can cast any spell in your spell repertoire by using a spell slot of an appropriate spell rank. Your choice of [conscious mind](link_class-feature_24950) also grants you additional spells in your repertoire, starting with an additional 1st-rank spell and two cantrips listed in your conscious mind, which you cast as [psi cantrips](link_class-feature_24727).\n\nYou add to this spell repertoire as you increase in level. Each time you get a spell slot (see the Psychic Spells per Day table), you add a spell to your spell repertoire of the same rank. At 2nd level, you select another 1st-rank spell; at 3rd level, you select one 2nd-rank spells, and so on. When you add spells, you might add a higher-rank version of a spell you already have, so you can cast a heightened version of that spell.\n\nThough you gain them at the same rate, your spell slots and the spells in your spell repertoire are separate. If a feat or other ability adds a spell to your spell repertoire, it wouldn't give you another spell slot, and vice versa.\n\n#### Swapping Spells In Your Repertoire\n\nAs you gain new spells in your repertoire, you might want to replace some of the spells you previously learned. Each time you gain a level and learn new spells, you can swap out one of your old spells for a different spell of the same rank. This spell can be a cantrip. You can also swap out spells by retraining during downtime.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+       "book": "Dark Archive",
+       "page": "8"
+      }
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 2174599867850921,
+     "availability": null,
+     "search_tsv": "'1st':16B,22B,99B,165B '1st-rank':21B,98B,164B '24727':120B '24950':85B '2nd':159B,175B '2nd-rank':174B '3rd':169B 'abil':234B 'access':56B 'add':122B,147B,183B,187B,235B 'addit':89B,97B 'alreadi':197B 'also':86B,313B 'anoth':163B,247B 'appropri':73B 'call':11B 'cantrip':32B,104B,115B,310B 'cast':9B,59B,112B,202B 'choic':28B,35B,77B 'choos':37B 'class':83B,118B 'class-featur':82B,117B 'collect':4B 'common':41B 'conscious':79B,108B 'day':144B 'differ':299B 'downtim':320B 'feat':231B 'featur':84B,119B 'gain':211B,260B,281B 'get':135B 'give':245B 'grant':87B 'heighten':204B 'higher':190B 'higher-rank':189B 'increas':129B 'learn':19B,277B,285B 'level':17B,131B,160B,170B,283B 'link':81B,116B 'list':46B,105B 'might':186B,267B 'mind':80B,109B 'new':261B,286B 'occult':24B,31B,45B,50B 'old':295B 'one':20B,173B,292B 'per':143B 'previous':276B 'psi':114B 'psychic':141B 'rank':23B,75B,100B,157B,166B,176B,191B,304B 'rate':216B 'repertoir':2A,14B,65B,93B,126B,153B,226B,241B,257B,265B 'replac':270B 'retrain':318B 'see':139B 'select':162B,172B 'separ':228B 'slot':70B,138B,219B,249B 'spell':1A,6B,13B,25B,42B,51B,61B,64B,69B,74B,90B,101B,125B,137B,142B,149B,152B,167B,177B,184B,195B,208B,218B,222B,225B,237B,240B,248B,254B,262B,274B,287B,296B,300B,306B,316B 'start':94B 'swap':253B,290B,314B 'tabl':145B 'though':209B 'three':30B 'time':133B,279B 'two':103B 'use':67B 'versa':252B 'version':192B,205B 'vice':251B 'want':268B 'wouldn':243B"
+    },
+    {
+     "id": 23281,
+     "operations": [
+      {
+       "id": "50cc169b-2a89-4f15-9017-e3ff612b33af",
+       "type": "select",
+       "data": {
+        "title": "Select a Subconscious Mind",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "f2647fd4-63d6-4bf1-b712-7bdffffc4cc3",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Psychic Subconscious Mind"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Subconscious Mind",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The core of how you cast spells comes from the subconscious portions of your mind. Because you cast spells using the power of your subconscious mind, you form particular thoughtforms instead of needing to utter incantations for your spells. These replace the normal need to utter incantations when casting a spell and alter the visual and audible manifestation of your magic, but do not otherwise affect the spell’s traits. Details of each subconscious mind’s thoughtforms appear in its entry. You select your subconscious mind at 1st level, and it determines the following.\n\n**Key Attribute** You gain an attribute boost to your key attribute and use this attribute modifier to determine your spell attack rolls and spell DCs.\n\n**Psyche Action** This is a unique ability you can use while your Psyche is Unleashed.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=21",
+       "book": "Dark Archive",
+       "page": "8"
+      }
+     },
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 7211699085790960,
+     "availability": null,
+     "search_tsv": "'1st':90B 'abil':128B 'action':123B 'affect':68B 'alter':55B 'appear':80B 'attack':117B 'attribut':98B,102B,107B,111B 'audibl':59B 'boost':103B 'cast':8B,20B,51B 'come':10B 'core':4B 'dcs':121B 'detail':73B 'determin':94B,114B 'entri':83B 'follow':96B 'form':30B 'gain':100B 'incant':38B,49B 'instead':33B 'key':97B,106B 'level':91B 'magic':63B 'manifest':60B 'mind':2A,17B,28B,77B,88B 'modifi':112B 'need':35B,46B 'normal':45B 'otherwis':67B 'particular':31B 'portion':14B 'power':24B 'psych':122B,134B 'replac':43B 'roll':118B 'select':85B 'spell':9B,21B,41B,53B,70B,116B,120B 'subconsci':1A,13B,27B,76B,87B 'thoughtform':32B,79B 'trait':72B 'uniqu':127B 'unleash':136B 'use':22B,109B,131B 'utter':37B,48B 'visual':57B"
+    },
+    {
+     "id": 23214,
+     "operations": [
+      {
+       "id": "d0fe0834-ffcf-447c-8278-1b69559ccdfa",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 23183
+       }
+      },
+      {
+       "id": "d7de3072-b0fd-47ec-a2a5-162a0dd4df0c",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "mode",
+        "abilityBlockId": 30025
+       }
+      }
+     ],
+     "name": "Unleash Psyche",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "When one thins the barrier between their inner mind and the outer world, one can unleash true psychic power. However, the mind wasn't meant to tap its full strength for long, leading to backlash once your unleashed psyche ends. You gain the [Unleash Psyche](link_feat_23183) action.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      2951
+     ],
+     "content_source_id": 12,
+     "version": null,
+     "uuid": 680986188820177,
+     "availability": null,
+     "search_tsv": "'23183':50B 'action':51B 'backlash':37B 'barrier':7B 'end':42B 'feat':49B 'full':31B 'gain':44B 'howev':22B 'inner':10B 'lead':35B 'link':48B 'long':34B 'meant':27B 'mind':11B,24B 'one':4B,16B 'outer':14B 'power':21B 'psych':2A,41B,47B 'psychic':20B 'strength':32B 'tap':29B 'thin':5B 'true':19B 'unleash':1A,18B,40B,46B 'wasn':25B 'world':15B"
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 21337,
+     "operations": [
+      {
+       "id": "1cb746f3-ddda-42ba-a118-eb5c4d3d05e5",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "sense",
+        "abilityBlockId": 19330
+       }
+      }
+     ],
+     "name": "Twilight Halfling",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your ancestors performed many secret acts under the concealing cover of dusk, whether for good or ill, and over time they developed the ability to see in twilight beyond even the usual keen sight of halflings. You gain [low-light vision](link_sense_19330).",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=259",
+       "book": "Player Core",
+       "page": "59"
+      }
+     },
+     "traits": [
+      1474
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 4113323861206002,
+     "availability": null,
+     "search_tsv": "'19330':47B 'abil':26B 'act':8B 'ancestor':4B 'beyond':31B 'conceal':11B 'cover':12B 'develop':24B 'dusk':14B 'even':32B 'gain':40B 'good':17B 'halfl':2A,38B 'ill':19B 'keen':35B 'light':43B 'link':45B 'low':42B 'low-light':41B 'mani':6B 'perform':5B 'secret':7B 'see':28B 'sens':46B 'sight':36B 'time':22B 'twilight':1A,30B 'usual':34B 'vision':44B 'whether':15B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1474,
+    "name": "Halfling",
+    "description": "This indicates content from the halfling ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=621",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 1814241673844771,
+    "search_tsv": "'ancestri':8B 'content':4B 'halfl':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "HALFLING"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 19330,
+      "operations": [
+       {
+        "id": "a53b5ac3-0df4-49d2-b924-14e8f6e221e2",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "low-light vision"
+        }
+       }
+      ],
+      "name": "Low-Light Vision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "You can see in dim light as though it were bright light, so you ignore the concealed condition due to dim light.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 8382024518549176,
+      "availability": null,
+      "search_tsv": "'bright':15B 'conceal':21B 'condit':22B 'dim':9B,25B 'due':23B 'ignor':19B 'light':3A,10B,16B,26B 'low':2A 'low-light':1A 'see':7B 'though':12B 'vision':4A"
+     },
+     "senseName": "Low-Light Vision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [
+    {
+     "id": "CHARACTER-spell-slot-0",
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "id": "CHARACTER-spell-slot-1",
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "id": "CHARACTER-spell-slot-2",
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "id": "CHARACTER-spell-slot-3",
+     "rank": 1,
+     "source": "PSYCHIC"
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4554,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4720,
+     "rank": 0,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 4616,
+     "rank": 1,
+     "source": "PSYCHIC"
+    },
+    {
+     "spell_id": 5133,
+     "rank": 1,
+     "source": "PSYCHIC"
+    }
+   ],
+   "focus": [
+    {
+     "spell_id": 5756,
+     "source": "PSYCHIC",
+     "rank": 0
+    },
+    {
+     "spell_id": 5757,
+     "source": "PSYCHIC",
+     "rank": 0
+    },
+    {
+     "spell_id": 5716,
+     "source": "PSYCHIC",
+     "rank": 0
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "PSYCHIC",
+     "type": "SPONTANEOUS-REPERTOIRE",
+     "tradition": "OCCULT",
+     "attribute": "ATTRIBUTE_CHA"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "PSYCHIC",
+     "type": "SPONTANEOUS-REPERTOIRE",
+     "tradition": "OCCULT",
+     "attribute": "ATTRIBUTE_CHA"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       7,
+       2,
+       -3
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 17,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [
+   {
+    "id": "CHARACTER-spell-slot-0",
+    "rank": 0,
+    "source": "PSYCHIC"
+   },
+   {
+    "id": "CHARACTER-spell-slot-1",
+    "rank": 0,
+    "source": "PSYCHIC"
+   },
+   {
+    "id": "CHARACTER-spell-slot-2",
+    "rank": 0,
+    "source": "PSYCHIC"
+   },
+   {
+    "id": "CHARACTER-spell-slot-3",
+    "rank": 1,
+    "source": "PSYCHIC"
+   }
+  ],
+  "spells": {
+   "all": [
+    {
+     "id": 4554,
+     "name": "Daze",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1433,
+      1448,
+      1571
+     ],
+     "defense": "basic Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "1 round",
+     "description": "You push into the target's mind and daze it with a mental jolt. The jolt deals 1d6 (⬆️{{ceil(level/4)}}d6) mental damage, with a basic Will save. If the target critically fails the save, it is also stunned 1.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1482",
+       "book": "Player Core",
+       "page": "322"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2984024364456703,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 2,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':41B '1d6':19B 'also':39B 'basic':27B 'ceil':20B 'critic':33B 'd6':22B 'damag':24B 'daze':1A,10B 'deal':18B 'fail':34B 'jolt':15B,17B 'level/4':21B 'mental':14B,23B 'mind':8B 'push':3B 'save':29B,36B 'stun':40B 'target':6B,32B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4720,
+     "name": "Message",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1469,
+      1858,
+      1432,
+      1447,
+      1458,
+      1448,
+      1899
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "see below",
+     "description": "You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you. The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1598",
+       "book": "Player Core",
+       "page": "343"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7549769104150674,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "The spell's range increases to 500 feet."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "range": {
+          "value": "500 feet"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'abl':79B 'action':67B 'better':32B 'brief':58B 'come':9B 'deliv':96B 'direct':17B,97B 'ear':20B,100B 'free':66B 'give':56B 'hear':28B,42B 'instead':7B 'like':102B 'messag':1A,105B 'mouth':3B,13B,37B 'must':77B 'next':50B,70B 'normal':36B 'origin':104B 'other':25B 'quiet':5B 'rang':86B 're':15B 'reaction':62B 'respond':92B 'respons':59B,94B 'see':81B 'stand':49B 'target':23B,40B,54B 'transfer':16B 'turn':71B 'wish':74B 'within':85B 'word':4B,30B,44B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4616,
+     "name": "Fear",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1486,
+      1487,
+      1433,
+      1448
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "varies",
+     "description": "You plant fear in the target; it must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is frightened 1.\n\n**Failure** The target is frightened 2.\n\n**Critical Failure** The target is frightened 3 and fleeing for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1524",
+       "book": "Player Core",
+       "page": "331"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8944503412485645,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You can target up to five creatures."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "target": {
+          "value": "5 creatures"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':25B,42B '2':31B '3':38B 'attempt':10B 'critic':14B,32B 'failur':26B,33B 'fear':1A,4B 'flee':40B 'frighten':24B,30B,37B 'must':9B 'plant':3B 'round':43B 'save':13B 'success':15B,20B 'target':7B,17B,22B,28B,35B 'unaffect':19B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 5133,
+     "name": "Kinetic Ram",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560
+     ],
+     "defense": "Fortitude",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "range": "varies",
+     "area": "",
+     "targets": "1 or more creatures",
+     "duration": "",
+     "description": "Gathering kinetic energy, you either focus it in a straight line or disperse it as an encircling ripple. Any creature targeted by this spell must succeed at a Fortitude saving throw or be pushed 10 feet away from you (or 20 feet on a critical failure). The spell's area or range and how many creatures it affects is based on how many actions you spend when [Casting the Spell](link_action_19611).\n\n*   <abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell targets one creature within 15 feet.\n    \n*   <abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> The spell targets one creature within 30 feet. The distance the target is pushed if it fails is doubled, and on a critical failure, the target is also knocked prone and takes 1d6 bludgeoning damage.\n    \n*   <abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> The spell targets all creatures in a 5-foot emanation.",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1156",
+       "book": "Dark Archive",
+       "page": "105"
+      }
+     },
+     "content_source_id": 12,
+     "version": "1.0",
+     "uuid": 8798288954501960,
+     "heightened": {
+      "text": [],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1':76B '10':37B '15':83B '19611':75B '1d6':118B '2':85B '20':43B '3':121B '30':92B '5':129B 'action':66B,74B 'affect':60B 'also':113B 'area':52B 'away':39B 'base':62B 'bludgeon':119B 'cast':70B 'creatur':22B,58B,81B,90B,126B 'critic':47B,108B 'damag':120B 'dispers':15B 'distanc':95B 'doubl':104B 'either':7B 'eman':131B 'encircl':19B 'energi':5B 'fail':102B 'failur':48B,109B 'feet':38B,44B,84B,93B 'focus':8B 'foot':130B 'fortitud':31B 'gather':3B 'kinet':1A,4B 'knock':114B 'line':13B 'link':73B 'mani':57B,65B 'must':27B 'one':80B,89B 'prone':115B 'push':36B,99B 'ram':2A 'rang':54B 'rippl':20B 'save':32B 'spell':26B,50B,72B,78B,87B,123B 'spend':68B 'straight':12B 'succeed':28B 'take':117B 'target':23B,79B,88B,97B,111B,124B 'throw':33B 'within':82B,91B",
+     "casting_source": "PSYCHIC"
+    }
+   ],
+   "cantrips": [
+    {
+     "id": 4554,
+     "name": "Daze",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1433,
+      1448,
+      1571
+     ],
+     "defense": "basic Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "1 round",
+     "description": "You push into the target's mind and daze it with a mental jolt. The jolt deals 1d6 (⬆️{{ceil(level/4)}}d6) mental damage, with a basic Will save. If the target critically fails the save, it is also stunned 1.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1482",
+       "book": "Player Core",
+       "page": "322"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2984024364456703,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 2,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':41B '1d6':19B 'also':39B 'basic':27B 'ceil':20B 'critic':33B 'd6':22B 'damag':24B 'daze':1A,10B 'deal':18B 'fail':34B 'jolt':15B,17B 'level/4':21B 'mental':14B,23B 'mind':8B 'push':3B 'save':29B,36B 'stun':40B 'target':6B,32B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4720,
+     "name": "Message",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1469,
+      1858,
+      1432,
+      1447,
+      1458,
+      1448,
+      1899
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "see below",
+     "description": "You mouth words quietly, but instead of coming out of your mouth, they're transferred directly to the ears of the target. While others can't hear your words any better than if you normally mouthed them, the target can hear your words as if they were standing next to you. The target can give a brief response as a reaction, or as a free action on their next turn if they wish, but they must be able to see you and be within range to do so. If they respond, their response is delivered directly to your ear, just like the original message.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1598",
+       "book": "Player Core",
+       "page": "343"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7549769104150674,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "The spell's range increases to 500 feet."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "range": {
+          "value": "500 feet"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'abl':79B 'action':67B 'better':32B 'brief':58B 'come':9B 'deliv':96B 'direct':17B,97B 'ear':20B,100B 'free':66B 'give':56B 'hear':28B,42B 'instead':7B 'like':102B 'messag':1A,105B 'mouth':3B,13B,37B 'must':77B 'next':50B,70B 'normal':36B 'origin':104B 'other':25B 'quiet':5B 'rang':86B 're':15B 'reaction':62B 'respond':92B 'respons':59B,94B 'see':81B 'stand':49B 'target':23B,40B,54B 'transfer':16B 'turn':71B 'wish':74B 'within':85B 'word':4B,30B,44B",
+     "casting_source": "PSYCHIC"
+    }
+   ],
+   "normal": [
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 4616,
+     "name": "Fear",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1486,
+      1487,
+      1433,
+      1448
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "varies",
+     "description": "You plant fear in the target; it must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is frightened 1.\n\n**Failure** The target is frightened 2.\n\n**Critical Failure** The target is frightened 3 and fleeing for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1524",
+       "book": "Player Core",
+       "page": "331"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8944503412485645,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You can target up to five creatures."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "target": {
+          "value": "5 creatures"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':25B,42B '2':31B '3':38B 'attempt':10B 'critic':14B,32B 'failur':26B,33B 'fear':1A,4B 'flee':40B 'frighten':24B,30B,37B 'must':9B 'plant':3B 'round':43B 'save':13B 'success':15B,20B 'target':7B,17B,22B,28B,35B 'unaffect':19B",
+     "casting_source": "PSYCHIC"
+    },
+    {
+     "id": 5133,
+     "name": "Kinetic Ram",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560
+     ],
+     "defense": "Fortitude",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "range": "varies",
+     "area": "",
+     "targets": "1 or more creatures",
+     "duration": "",
+     "description": "Gathering kinetic energy, you either focus it in a straight line or disperse it as an encircling ripple. Any creature targeted by this spell must succeed at a Fortitude saving throw or be pushed 10 feet away from you (or 20 feet on a critical failure). The spell's area or range and how many creatures it affects is based on how many actions you spend when [Casting the Spell](link_action_19611).\n\n*   <abbr cost=\"ONE-ACTION\" class=\"action-symbol\">1</abbr> The spell targets one creature within 15 feet.\n    \n*   <abbr cost=\"TWO-ACTIONS\" class=\"action-symbol\">2</abbr> The spell targets one creature within 30 feet. The distance the target is pushed if it fails is doubled, and on a critical failure, the target is also knocked prone and takes 1d6 bludgeoning damage.\n    \n*   <abbr cost=\"THREE-ACTIONS\" class=\"action-symbol\">3</abbr> The spell targets all creatures in a 5-foot emanation.",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1156",
+       "book": "Dark Archive",
+       "page": "105"
+      }
+     },
+     "content_source_id": 12,
+     "version": "1.0",
+     "uuid": 8798288954501960,
+     "heightened": {
+      "text": [],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1':76B '10':37B '15':83B '19611':75B '1d6':118B '2':85B '20':43B '3':121B '30':92B '5':129B 'action':66B,74B 'affect':60B 'also':113B 'area':52B 'away':39B 'base':62B 'bludgeon':119B 'cast':70B 'creatur':22B,58B,81B,90B,126B 'critic':47B,108B 'damag':120B 'dispers':15B 'distanc':95B 'doubl':104B 'either':7B 'eman':131B 'encircl':19B 'energi':5B 'fail':102B 'failur':48B,109B 'feet':38B,44B,84B,93B 'focus':8B 'foot':130B 'fortitud':31B 'gather':3B 'kinet':1A,4B 'knock':114B 'line':13B 'link':73B 'mani':57B,65B 'must':27B 'one':80B,89B 'prone':115B 'push':36B,99B 'ram':2A 'rang':54B 'rippl':20B 'save':32B 'spell':26B,50B,72B,78B,87B,123B 'spend':68B 'straight':12B 'succeed':28B 'take':117B 'target':23B,79B,88B,97B,111B,124B 'throw':33B 'within':82B,91B",
+     "casting_source": "PSYCHIC"
+    }
+   ],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 5756,
+    "name": "Telekinetic Hand (Psi)",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "TWO-ACTIONS",
+    "traits": [
+     1858,
+     1433,
+     1432
+    ],
+    "defense": "",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 unattended object of 1 Bulk or less",
+    "duration": "sustained",
+    "description": "You create a floating, magical hand, either invisible or ghostlike, that grasps the target object and levitates it slowly up to 20 feet in any direction. When you [Sustain](link_action_19858) the spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.\n\n* * *\n\n**Amp** You create a multitude of telekinetic hands that grip onto a creature and move it about. Target a creature of Medium size or smaller with the amped spell instead of an object. You attempt to [Shove](link_action_19849) the target in a direction of your choice, rolling a spell attack roll against its Fortitude DC instead of an Athletics check. The creature takes a –10-foot circumstance penalty to its Speeds until the spell ends. Starting the round after you [Cast the Spell](link_action_19611), the first time each round you [Sustain](link_action_19858) the spell, you can attempt to [Shove](link_action_19849) the creature again.\n\n**Amp Heightened (4th)** You can attempt to [Disarm](link_action_19626) the creature instead of attempting to [Shove](link_action_19849) it. If you knock an item out of the creature's grasp in this way, the _telekinetic hand_ immediately grabs it. Any effect of the _telekinetic hand_ on the creature ends, and the spell now carries the item, just like you had picked it up with an unamped _telekinetic hand_.",
+    "meta_data": {
+     "focus": true,
+     "ritual": false
+    },
+    "content_source_id": 12,
+    "version": "1.0",
+    "uuid": 3332175677086095,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(3rd)",
+       "text": "You can target an unattended object with a Bulk of 2 or less."
+      },
+      {
+       "amount": "(5th)",
+       "text": "The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less."
+      },
+      {
+       "amount": "(7th)",
+       "text": "The range increases to 60 feet, and you can target an unattended object with a Bulk of 3 or less."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'10':127B '19611':148B '19626':182B '19849':100B,168B,192B '19858':35B,158B '20':25B,45B '4th':174B 'action':34B,99B,147B,157B,167B,181B,191B 'addit':44B 'air':53B 'amp':61B,88B,172B 'athlet':121B 'attack':112B 'attempt':95B,163B,177B,187B 'carri':228B 'cast':143B 'check':122B 'choic':108B 'circumst':129B 'creat':5B,63B 'creatur':73B,80B,124B,170B,184B,202B,222B 'dc':117B 'direct':29B,105B 'disarm':179B 'effect':215B 'either':10B 'end':57B,137B,223B 'fall':60B 'feet':26B,46B 'first':150B 'float':7B 'foot':128B 'fortitud':116B 'ghostlik':13B 'grab':212B 'grasp':15B,204B 'grip':70B 'hand':2A,9B,68B,210B,219B,242B 'heighten':173B 'immedi':211B 'instead':90B,118B,185B 'invis':11B 'item':198B,230B 'knock':196B 'levit':20B 'like':232B 'link':33B,98B,146B,156B,166B,180B,190B 'magic':8B 'medium':82B 'move':40B,75B 'multitud':65B 'object':18B,42B,49B,59B,93B 'onto':71B 'penalti':130B 'pick':235B 'psi':3A 'roll':109B,113B 'round':140B,153B 'shove':97B,165B,189B 'size':83B 'slowli':22B 'smaller':85B 'speed':133B 'spell':37B,56B,89B,111B,136B,145B,160B,226B 'start':138B 'sustain':32B,155B 'take':125B 'target':17B,78B,102B 'telekinet':1A,67B,209B,218B,241B 'time':151B 'unamp':240B 'way':207B",
+    "casting_source": "PSYCHIC"
+   },
+   {
+    "id": 5757,
+    "name": "Telekinetic Projectile (Psi)",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "TWO-ACTIONS",
+    "traits": [
+     1520,
+     1858,
+     1432,
+     1433
+    ],
+    "defense": "AC",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "description": "You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target's AC. If you hit, you deal 2d6 bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.\n\n**Critical Success** You deal double damage.\n\n**Success** You deal full damage.\n\n* * *\n\n**Amp** You fling objects with even more force, driving your opponents backwards in a hail of objects. On a success, you push the target 5 feet away from you, and on a critical success, you push the target 10 feet away from you in addition to dealing double damage.\n\n**Amp Heightened (+1)** The damage increases by 2d6 instead of by 1d6.",
+    "meta_data": {
+     "focus": true
+    },
+    "content_source_id": 12,
+    "version": "1.0",
+    "uuid": 5139703856411152,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(+1)",
+       "text": "The damage increases by 1d6."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'+1':130B '1':17B '10':117B '1d6':139B '2d6':39B,135B '5':103B 'ac':33B 'addit':123B 'affect':62B 'amp':79B,128B 'appropri':46B 'attack':27B,64B 'away':105B,119B 'backward':90B 'bludgeon':40B 'bulk':18B 'critic':68B,111B 'damag':44B,67B,73B,78B,127B,132B 'deal':38B,71B,76B,125B 'doubl':72B,126B 'drive':87B 'even':84B 'feet':104B,118B 'fling':81B 'forc':86B 'full':77B 'hail':93B 'heighten':129B 'hit':36B 'hurl':5B,51B,60B 'increas':133B 'instead':136B 'item':61B 'less':20B 'loos':7B 'magic':56B 'make':24B 'object':9B,49B,82B,95B 'oppon':89B 'pierc':41B 'projectil':2A 'properti':57B 'psi':3A 'push':100B,114B 'rang':13B 'roll':28B 'slash':43B 'specif':53B 'spell':26B 'success':69B,74B,98B,112B 'target':23B,31B,102B,116B 'telekinet':1A 'trait':54B 'unattend':8B 'within':12B",
+    "casting_source": "PSYCHIC"
+   },
+   {
+    "id": 5716,
+    "name": "Telekinetic Rend",
+    "rank": 0,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "TWO-ACTIONS",
+    "traits": [
+     1858,
+     1432,
+     1433,
+     2951
+    ],
+    "defense": "basic Fortitude",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "60 feet",
+    "area": "2 non-overlapping 5-foot bursts",
+    "targets": "",
+    "duration": "",
+    "description": "Your mind creates a violent axis of motion in a nearby space. You deal your choice of 1d6 bludgeoning or 1d6 slashing damage to all creatures in the area, with a basic Fortitude save. A creature large enough to be in more than one of the bursts takes damage only once.\n\n* * *\n\n**Amp** Your thoughts expand in scope and power. The bursts deal 1d6 bludgeoning damage and 1d6 slashing damage, instead of the usual damage. A creature that critically fails its save is also stunned 1.\n\n**Amp Heightened (+2)** Both types of damage increase by 1d6 instead of just one. Add a third non-overlapping 5-foot burst to the area.",
+    "meta_data": {
+     "focus": true,
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=1130",
+      "book": "Dark Archive",
+      "page": "17"
+     }
+    },
+    "content_source_id": 12,
+    "version": "1.0",
+    "uuid": 1507198644619688,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(+2)",
+       "text": "The damage increases by 1d6."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'+2':90B '1':87B '1d6':20B,23B,65B,69B,97B '5':108B 'add':102B 'also':85B 'amp':54B,88B 'area':31B,113B 'axi':8B 'basic':34B 'bludgeon':21B,66B 'burst':49B,63B,110B 'choic':18B 'creat':5B 'creatur':28B,38B,78B 'critic':80B 'damag':25B,51B,67B,71B,76B,94B 'deal':16B,64B 'enough':40B 'expand':57B 'fail':81B 'foot':109B 'fortitud':35B 'heighten':89B 'increas':95B 'instead':72B,98B 'larg':39B 'mind':4B 'motion':10B 'nearbi':13B 'non':106B 'non-overlap':105B 'one':46B,101B 'overlap':107B 'power':61B 'rend':2A 'save':36B,83B 'scope':59B 'slash':24B,70B 'space':14B 'stun':86B 'take':50B 'telekinet':1A 'third':104B 'thought':56B 'type':92B 'usual':75B 'violent':7B",
+    "casting_source": "PSYCHIC"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Small",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 25,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 13,
+  "ac": 15,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+8",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "You can forgo rolling a skill check to instead receive a result of 10 + your proficiency bonus (do not apply any other bonuses, penalties, or modifiers)",
+        "source": "Assurance (Lvl. 1)"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus when using the Seek action to find hidden or undetected creatures within 30 feet of you",
+        "source": "Keen Eyes"
+       }
+      ]
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_ACADEMIA": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "17",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": -1,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 4,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "KEEN EYES",
+      "LOW-LIGHT VISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": [
+      "UNLEASH PSYCHE"
+     ]
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "PSYCHIC"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "HALFLING"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "SCHOLAR"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "TWILIGHT HALFLING"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "ASSURANCE",
+      "HALFLING LUCK",
+      "THE DISTANT GRASP",
+      "EMOTIONAL ACCEPTANCE",
+      "RESTORE THE MIND",
+      "UNLEASH PSYCHE"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "TELEKINETIC HAND (PSI)",
+      "TELEKINETIC PROJECTILE (PSI)",
+      "TELEKINETIC REND",
+      "KINETIC RAM"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "HALFLING"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "PSYCHIC",
+      "HUMANOID",
+      "HALFLING"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "CONSCIOUS MIND",
+      "PSI CANTRIPS AND AMPS",
+      "PSYCHIC SPELLCASTING",
+      "SPELL REPERTOIRE",
+      "SUBCONSCIOUS MIND",
+      "UNLEASH PSYCHE"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "21333",
+      "19330"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": [
+      "30025"
+     ]
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "46"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "7"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "759"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "21337"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "19919",
+      "20205",
+      "34161",
+      "34343",
+      "23039",
+      "23183"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "5756",
+      "5757",
+      "5716",
+      "5133"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "87"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "25334",
+      "24950",
+      "24727",
+      "23283",
+      "23282",
+      "23281",
+      "23214"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "TRAIT_CLASS_PSYCHIC_IDS": {
+     "name": "TRAIT_CLASS_PSYCHIC_IDS",
+     "type": "num",
+     "value": 2951
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_HALFLING_IDS": {
+     "name": "TRAIT_ANCESTRY_HALFLING_IDS",
+     "type": "num",
+     "value": 1474
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

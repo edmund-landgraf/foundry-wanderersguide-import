@@ -5,7 +5,7 @@ Imports Pathfinder 2e player characters from Wanderer's Guide (WGUI) into the cu
 | | |
 |---|---|
 | Module id | `foundry-wanderersguide-import` |
-| Version | 0.1.9 |
+| Version | 0.2.0 |
 | Foundry | minimum 12, verified 14 (build 371) |
 | System | `pf2e`, minimum 8.7.2, verified 8.7.2 |
 | Tests | `npm test` (Node built-in test runner, 94 tests passing as of 2026-11-01) |
@@ -112,8 +112,9 @@ See [Databases and row counts](#databases-and-row-counts) below and [db/README.m
 
 ```
 npm install   # no runtime dependencies; Node 20+ recommended
-npm test
-npm run golden:update   # regenerate golden PC outputs after an intended mapping change
+npm test                    # gap-fixture plan/coverage contracts included
+npm run fixtures:ingest-gap # refresh test/fixtures/pcs from local WGUI exports
+npm run golden:update       # regenerate golden PC outputs after an intended mapping change
 ```
 
 Tests cover mapping, golden PC fixtures (`test/fixtures/pcs`, `test/golden`), safe apply/rollback, selections, spells, formulas and custom items. Design notes live in [docs/](docs/) (plan, AMBA reuse plan, class rule registry, compendium match registry, import gaps, resolved/unresolved choices, per-class test notes).

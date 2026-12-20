@@ -1,0 +1,5090 @@
+{
+ "version": 4,
+ "character": {
+  "id": 96,
+  "name": "Ysolde Emberveil",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": []
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 6,
+    "name": "Goblin",
+    "rarity": "COMMON",
+    "description": "> _Goblins are a short, scrappy, energetic people who have spent millennia maligned and feared._\n\nThe convoluted histories other people cling to don't interest goblins. These small folk live in the moment, and they prefer tall tales over factual records. Goblin virtues are about being present, creative, and honest. They strive to lead fulfilled lives, rather than worrying about how their journeys will end. To tell stories, not nitpick the facts. To be small, but dream big. Many goblins enjoy simpler delights like songs, fire, and eating, and hate reading, dogs, and horses. Other goblins might have more complex pursuits, though, such as tinkering with scraps or concocting snacks and explosives from most anything.\n\nIf you want a character who is eccentric, enthusiastic, and fun-loving, you should play a goblin.",
+    "trait_id": 1468,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-goblin-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 6
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "small"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "ca332abb-d0ae-43d6-915b-bb85688cf91e",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_WIS",
+       "value": {
+        "value": -1
+       }
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 86
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Dwarven\",\n  \"Draconic\",\n  \"Gnomish\",\n  \"Halfling\",\n  \"Orcish\",\n  \"Kholo\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "6849b687-67e5-4e8c-a232-7726c61a63f8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_DEX",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "6e1941cd-a202-4d1c-a117-e3fc8ac9c1e3",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "b2c01cdb-3d57-4309-98a1-1837b9ef3771",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     }
+    ],
+    "uuid": 5310427347615682,
+    "deprecated": null,
+    "search_tsv": "'anyth':115B 'big':78B 'charact':120B 'cling':21B 'complex':100B 'concoct':109B 'convolut':17B 'creativ':48B 'delight':83B 'dog':92B 'dream':77B 'eat':88B 'eccentr':123B 'end':65B 'energet':7B 'enjoy':81B 'enthusiast':124B 'explos':112B 'fact':72B 'factual':40B 'feared._':15B 'fire':86B 'folk':29B 'fulfil':55B 'fun':127B 'fun-lov':126B 'goblin':1A,2B,26B,42B,80B,96B,133B 'hate':90B 'histori':18B 'honest':50B 'hors':94B 'interest':25B 'journey':63B 'lead':54B 'like':84B 'live':30B,56B 'love':128B 'malign':13B 'mani':79B 'might':97B 'millennia':12B 'moment':33B 'nitpick':70B 'peopl':8B,20B 'play':131B 'prefer':36B 'present':47B 'pursuit':101B 'rather':57B 'read':91B 'record':41B 'scrap':107B 'scrappi':6B 'short':5B 'simpler':82B 'small':28B,75B 'snack':110B 'song':85B 'spent':11B 'stori':68B 'strive':52B 'tale':38B 'tall':37B 'tell':67B 'though':102B 'tinker':105B 'virtu':43B 'want':118B 'worri':59B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=62",
+      "book": "Player Core",
+      "page": "54"
+     }
+    }
+   },
+   "class": {
+    "id": 113,
+    "name": "Sorcerer",
+    "rarity": "COMMON",
+    "description": "> _You didn't choose to become a spellcaster—you were born one. There's magic in your blood. Perhaps a divine influence blessed one of your ancestors, a forebear communed with an ancient, primordial entity, or a powerful occult ritual performed long ago influenced your lineage. Self-reflection and study allow you to refine your inherent magical skills and unlock new, more powerful abilities. The power in your blood carries a risk, however, and you constantly face the choice of whether you'll rise to become a master spellcaster or fall into destruction._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou use spells to injure your enemies, influence their minds, and hamper their movements. You might be too vulnerable to leap directly into melee combat, or your bloodline might give you abilities that help you hold your own in a brawl. While your magic is strong, you also rely on cantrips in order to conserve your more powerful spells for the right moment (or after you've used such spells up).\n\n### **During Social Encounters…**\n\nYour natural charisma makes you good at interacting with people.\n\n### **While Exploring…**\n\nYou detect the magic around you, finding treasures and warning your adventuring group of magical traps. When the group encounters mysteries or problems related to your bloodline, you try to solve them.\n\n### **In Downtime…**\n\nYou craft magic items or scribe scrolls. Your bloodline might drive you to research your ancestry or associate with affiliated people or creatures.\n\n### **You Might…**\n\n*   Have a strong independent streak, and whether you embrace or reject your magical heritage, you long to distinguish yourself both as a spellcaster and as an individual.\n    \n*   View your lineage with fascination, fear, or something in between—anything from wholehearted acceptance to vehement rejection.\n    \n*   Rely on magic items, such as scrolls and wands, to supplement your limited selection of spells.\n    \n\n### **Others Probably…**\n\n*   Marvel at your ability to create magic from thin air and view your abilities with equal parts admiration and mistrust.\n    \n*   Consider you less dedicated than studious wizards, devoted clerics, and other practitioners of magic, since power comes to you naturally.\n    \n*   Assume you're as unpredictable as the magic you bring forth, even if your personality proves otherwise.",
+    "operations": [
+     {
+      "id": "741d2257-cd84-448d-82b7-21b38b44a6e8",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_CHA",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "791aa6a1-4131-40ce-be00-7bfbf316ea61",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 6
+      }
+     },
+     {
+      "id": "8d0a4956-7505-47d8-8614-12b0f075e395",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "bd395aaa-6879-4ead-98ec-af732d96f326",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "d55f6903-b3eb-4668-8a61-8b2e178b0a02",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "ce28d5bb-c842-4408-b4ca-3960e0b7c2e4",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "9e858f81-cb8b-412f-839e-874a1d7e341e",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "3f8741e3-f0fc-45ec-b1de-f409d4d831e8",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "7bc486c6-3848-44e2-a904-b28b82ccec39",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "464c9e13-b5c8-4563-957e-c543c278e251",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_ATTACK",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "cf7f1321-d534-417c-a1ef-07f1be8436aa",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "db503b25-cffa-4694-bd0a-87264c7c35ba",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_CHA"
+       }
+      }
+     }
+    ],
+    "trait_id": 3632,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-sorcerer-rm-detail-2.png?format=webp&quality=90&width=1920",
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 6330228965834688,
+    "skill_training_base": 2,
+    "deprecated": null,
+    "search_tsv": "'abil':66B,130B,309B,319B 'accept':284B 'admir':323B 'adventur':196B 'affili':238B 'ago':44B 'air':315B 'allow':53B 'also':146B 'ancestor':28B 'ancestri':234B 'ancient':34B 'anyth':281B 'around':189B 'associ':236B 'assum':346B 'becom':7B,88B 'bless':24B 'blood':19B,71B 'bloodlin':126B,211B,227B 'born':12B 'brawl':139B 'bring':355B 'cantrip':149B 'carri':72B 'charisma':175B 'choic':81B 'choos':5B 'cleric':334B 'combat':97B,123B 'come':342B 'commune':31B 'conserv':153B 'consid':326B 'constant':78B 'craft':220B 'creat':311B 'creatur':241B 'dedic':329B 'destruction._':95B 'detect':186B 'devot':333B 'didn':3B 'direct':120B 'distinguish':261B 'divin':22B 'downtim':218B 'drive':229B 'embrac':252B 'encount':98B,172B,204B 'enemi':105B 'entiti':36B 'equal':321B 'even':357B 'explor':184B 'face':79B 'fall':93B 'fascin':275B 'fear':276B 'find':191B 'forebear':30B 'forth':356B 'give':128B 'good':178B 'group':197B,203B 'hamper':110B 'help':132B 'heritag':257B 'hold':134B 'howev':75B 'independ':247B 'individu':270B 'influenc':23B,45B,106B 'inher':58B 'injur':103B 'interact':180B 'item':222B,291B 'leap':119B 'less':328B 'limit':300B 'lineag':47B,273B 'll':85B 'long':43B,259B 'magic':16B,59B,142B,188B,199B,221B,256B,290B,312B,339B,353B 'make':176B 'marvel':306B 'master':90B 'mele':122B 'might':114B,127B,228B,243B 'mind':108B 'mistrust':325B 'moment':161B 'movement':112B 'mysteri':205B 'natur':174B,345B 'new':63B 'occult':40B 'one':13B,25B 'order':151B 'other':304B 'otherwis':362B 'part':322B 'peopl':182B,239B 'perform':42B 'perhap':20B 'person':360B 'power':39B,65B,68B,156B,341B 'practition':337B 'primordi':35B 'probabl':305B 'problem':207B 'prove':361B 're':348B 'refin':56B 'reflect':50B 'reject':254B,287B 'relat':208B 'reli':147B,288B 'research':232B 'right':160B 'rise':86B 'risk':74B 'ritual':41B 'scribe':224B 'scroll':225B,294B 'select':301B 'self':49B 'self-reflect':48B 'sinc':340B 'skill':60B 'social':171B 'solv':215B 'someth':278B 'sorcer':1A 'spell':101B,157B,168B,303B 'spellcast':9B,91B,266B 'streak':248B 'strong':144B,246B 'studi':52B 'studious':331B 'supplement':298B 'thin':314B 'trap':200B 'treasur':192B 'tri':213B 'unlock':62B 'unpredict':350B 'use':100B,166B 've':165B 'vehement':286B 'view':271B,317B 'vulner':117B 'wand':296B 'warn':194B 'whether':83B,250B 'wholeheart':283B 'wizard':332B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=62",
+      "book": "Player Core 2",
+      "page": "144"
+     }
+    }
+   },
+   "background": {
+    "id": 754,
+    "name": "Noble",
+    "rarity": "COMMON",
+    "description": "> _To the common folk, the life of a noble seems one of idyllic luxury, but growing up as a noble or member of the aspiring gentry, you know the reality: a noble's lot is obligation and intrigue. Whether you seek to escape your duties by adventuring or to better your station, you have traded silks and pageantry for an adventurer's life._\n\nChoose two attribute boosts. One must be to Intelligence or Charisma, and one is a free attribute boost.\n\nYou're trained in the Society skill and the Genealogy Lore or Heraldry Lore skill. You gain the [Courtly Graces](link_feat_20024) skill feat.",
+    "operations": [
+     {
+      "id": "b4632542-37c8-49c3-b71c-cea75b109eca",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "fe8126b6-47b9-4776-adb4-41c60be76f5f",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "a2ed0d0d-ab3e-4440-acea-973ccc9ae301",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_INT",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "b7535d35-a5d3-4c21-8c14-41971f714f44",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "a0fd5c46-0e0c-4dda-a93d-f8cc4e5d0974",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_CHA",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "09d8081a-2400-4980-a973-4c328dea04e1",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "c7f1c3ac-35b0-4227-9960-c0d10aa871a1",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "1f93b170-21e5-4472-b47f-413cfc00d67f",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "7849f64c-0313-46d5-9c39-eed8f90689d5",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_SOCIETY",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "6f1e8139-3030-42f4-969a-45bd5e389413",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20024
+      }
+     },
+     {
+      "id": "01f8221e-da72-4db2-982e-37ad9e70ec67",
+      "type": "select",
+      "data": {
+       "title": "Select a Lore",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "86fd872f-7941-4d36-99b2-32f11f4097ce",
+         "type": "CUSTOM",
+         "title": "Genealogy Lore",
+         "description": "You're trained in Genealogy Lore.",
+         "operations": [
+          {
+           "id": "fd18519b-4c17-4d90-9005-76ec54f9532b",
+           "type": "createValue",
+           "data": {
+            "variable": "SKILL_LORE_GENEALOGY",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_INT"
+            },
+            "type": "prof"
+           }
+          }
+         ]
+        },
+        {
+         "id": "38faba0a-e9c2-4333-a846-7bf1431029df",
+         "type": "CUSTOM",
+         "title": "Heraldry Lore",
+         "description": "You're trained in Heraldry Lore.",
+         "operations": [
+          {
+           "id": "e5b48fce-0984-4f08-a484-1f931352a46b",
+           "type": "createValue",
+           "data": {
+            "variable": "SKILL_LORE_HERALDRY",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_INT"
+            },
+            "type": "prof"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1624840059856154,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'20024':105B 'adventur':48B,62B 'aspir':26B 'attribut':67B,81B 'better':51B 'boost':68B,82B 'charisma':75B 'choos':65B 'common':4B 'court':101B 'duti':46B 'escap':44B 'feat':104B,107B 'folk':5B 'free':80B 'gain':99B 'genealog':92B 'gentri':27B 'grace':102B 'grow':17B 'heraldri':95B 'idyl':14B 'intellig':73B 'intrigu':39B 'know':29B 'life':7B 'life._':64B 'link':103B 'lore':93B,96B 'lot':35B 'luxuri':15B 'member':23B 'must':70B 'nobl':1A,10B,21B,33B 'oblig':37B 'one':12B,69B,77B 'pageantri':59B 're':84B 'realiti':31B 'seek':42B 'seem':11B 'silk':57B 'skill':89B,97B,106B 'societi':88B 'station':53B 'trade':56B 'train':85B 'two':66B 'whether':40B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=435",
+      "book": "Player Core",
+      "page": "87"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    256
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_CON",
+    "background_b4632542-37c8-49c3-b71c-cea75b109eca": "a0fd5c46-0e0c-4dda-a93d-f8cc4e5d0974",
+    "background_c7f1c3ac-35b0-4227-9960-c0d10aa871a1": "ATTRIBUTE_DEX",
+    "background_01f8221e-da72-4db2-982e-37ad9e70ec67": "38faba0a-e9c2-4333-a846-7bf1431029df",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_DECEPTION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_INTIMIDATION",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20757",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "19970",
+    "class-feature-30965_d900cf62-993b-4f6b-a497-33345c8419f6": "ATTRIBUTE_CHA",
+    "class-feature-30965_4a800419-f7d5-43a3-8f4a-b03a8e76eb37": "ATTRIBUTE_DEX",
+    "class-feature-30965_ff531ab1-3d9a-43a0-b9c4-d7c29af9e830": "ATTRIBUTE_CON",
+    "class-feature-30965_18fee4ba-a9a5-4f9c-85f4-fad3f73e0480": "ATTRIBUTE_STR",
+    "class-feature-30959_0aa21132-5766-4c71-a877-92d843a6b035": "33783",
+    "class-feature-30959_0aa21132-5766-4c71-a877-92d843a6b035_33783_974fa1b3-cdeb-4057-8a2f-5abc29023fc3": "SKILL_ARCANA"
+   }
+  },
+  "spells": {
+   "slots": [],
+   "list": [
+    {
+     "spell_id": 4554,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4592,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4831,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4893,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4616,
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4837,
+     "rank": 1,
+     "source": "SORCERER"
+    }
+   ],
+   "focus_point_current": 0,
+   "innate_casts": []
+  },
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20024,
+     "operations": [
+      {
+       "id": "9e32989d-8641-48bf-b3dc-57c70463ff2e",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SKILL_DIPLOMACY",
+        "value": 1,
+        "type": "circumstance",
+        "text": "to Make an Impression on a noble"
+       }
+      },
+      {
+       "id": "ef585fcc-d902-46ff-8b89-73e877299a90",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "SKILL_DECEPTION",
+        "value": 1,
+        "type": "circumstance",
+        "text": "to Impersonate being a noble"
+       }
+      }
+     ],
+     "name": "Courtly Graces",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Society"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You were raised among the nobility or have learned proper etiquette and bearing, allowing you to present yourself as a noble and play games of influence and politics. Unless you are intentionally presenting yourself differently, anyone who speaks with you will assume you are a noble or closely associated with the nobility (such as a prominent servant). You can use Society to [Make an Impression](link_action_19739) on a noble, as well as with [Impersonate](link_action_19731) to pretend to be a type of noble or a specific individual noble. If you use the normal skills in those situations, you receive a +1 circumstance bonus to the check instead.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5138",
+       "book": "Player Core",
+       "page": "254"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 108376771109994,
+     "availability": null,
+     "search_tsv": "'+1':107B '19731':81B '19739':70B 'action':69B,80B 'allow':16B 'among':6B 'anyon':38B 'associ':51B 'assum':44B 'bear':15B 'bonus':109B 'check':112B 'circumst':108B 'close':50B 'court':1A 'differ':37B 'etiquett':13B 'game':26B 'grace':2A 'imperson':78B 'impress':67B 'individu':93B 'influenc':28B 'instead':113B 'intent':34B 'learn':11B 'link':68B,79B 'make':65B 'nobil':8B,54B 'nobl':23B,48B,73B,89B,94B 'normal':99B 'play':25B 'polit':30B 'present':19B,35B 'pretend':83B 'promin':58B 'proper':12B 'rais':5B 'receiv':105B 'servant':59B 'situat':103B 'skill':100B 'societi':63B 'speak':40B 'specif':92B 'type':87B 'unless':31B 'use':62B,97B 'well':75B"
+    }
+   ],
+   "classFeats": [],
+   "ancestryFeats": [
+    {
+     "id": 19970,
+     "operations": [],
+     "name": "Burn It!",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Fire fascinates you. Your spells and alchemical items that deal fire damage gain a status bonus to damage equal to half the spell's rank or one-quarter the item's level (minimum bonus +1). You also gain a +1 status bonus to any persistent fire damage you deal.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4438",
+       "book": "Player Core",
+       "page": "56"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "slug": "burn-it-strike",
+         "type": "status",
+         "value": "max(floor(@weapon.level/4), 1)",
+         "selector": "strike-damage",
+         "predicate": [
+          "item:trait:alchemical"
+         ],
+         "damageType": "fire"
+        },
+        {
+         "key": "FlatModifier",
+         "slug": "burn-it-spell",
+         "type": "status",
+         "value": "max(floor(@spell.level/2), 1)",
+         "selector": "spell-damage",
+         "damageType": "fire"
+        },
+        {
+         "key": "FlatModifier",
+         "slug": "burn-it-persistent",
+         "type": "status",
+         "value": 1,
+         "selector": "damage",
+         "predicate": [
+          {
+           "or": [
+            "item:trait:alchemical",
+            "item:type:spell"
+           ]
+          }
+         ],
+         "damageType": "fire",
+         "damageCategory": "persistent"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1468
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1515026147606021,
+     "availability": null,
+     "search_tsv": "'+1':37B,42B 'alchem':8B 'also':39B 'bonus':17B,36B,44B 'burn':1A 'damag':13B,19B,49B 'deal':11B,51B 'equal':20B 'fascin':3B 'fire':2B,12B,48B 'gain':14B,40B 'half':22B 'item':9B,32B 'level':34B 'minimum':35B 'one':29B 'one-quart':28B 'persist':47B 'quarter':30B 'rank':26B 'spell':6B,24B 'status':16B,43B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 33783,
+     "operations": [
+      {
+       "id": "e1ecad24-f368-4c8b-9fce-0ecee27a7b75",
+       "type": "adjValue",
+       "data": {
+        "variable": "SKILL_ARCANA",
+        "value": {
+         "value": "T"
+        }
+       }
+      },
+      {
+       "id": "974fa1b3-cdeb-4057-8a2f-5abc29023fc3",
+       "type": "adjValue",
+       "data": {
+        "variable": "SKILL_SOCIETY",
+        "value": {
+         "value": "T"
+        }
+       }
+      },
+      {
+       "id": "a5794de1-68a4-45ac-9a7e-475da2b4e23f",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "SORCERER:::SPONTANEOUS-REPERTOIRE:::ARCANE:::ATTRIBUTE_CHA"
+       }
+      },
+      {
+       "id": "06759696-7ad7-43fa-9d70-9d31065ffeb8",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "73407176-6105-4576-8c17-a44fae33cabb",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "dd0b5472-1154-4a11-a249-a86b1d0224c5",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 0,
+           "spellId": 4562
+          }
+         },
+         {
+          "id": "08144547-b0ef-495c-9fd5-32c8b0f19fd6",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 1,
+           "spellId": 4630
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "d483da56-8b03-4710-89d4-0ffec975e330",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "2fc0f86c-0ca6-4c24-9c16-4f3601c1404f",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "ad49f293-3f88-4259-95ed-8551e83d812c",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "3"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "e6405e68-bcc2-4c8f-a1fe-4a4317bf527d",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 2,
+           "spellId": 4572
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "8340d825-e3d6-4689-b471-90e71c0e51a5",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "abbf1fe3-30a0-454b-b6d0-be7f147e3564",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "7378262c-a4d4-4f19-a928-298626451be0",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "5"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "214cfe08-7cb3-4d27-8c3f-fd517ba2f901",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 3,
+           "spellId": 4654
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "5ee4d131-fab2-49bd-9e5d-302590782c83",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "f9d493c7-c63c-4934-a3e4-1fca5ccab8de",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "ca1bd36c-8c5a-4b05-b7ff-fcb653cfaafc",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "7"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "8e621a3d-fad3-48cd-8b81-dd68329e8c55",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 4,
+           "spellId": 4906
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "3d6cf2bc-cff7-4d6b-b1ec-6ae3020fa6aa",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "74faa2fa-941e-4bb2-aaf7-51bdc39f8a5c",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "341bb7e5-c0f5-4c14-8005-d931dc3d8728",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "9"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "f396ffd1-ddce-4a99-9625-1bd4f2c8df41",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 5,
+           "spellId": 4819
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "2b513526-2cfb-42dd-8618-f70f02a897da",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "13838b97-66e3-4fe3-aec9-a9d92b95c38c",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "faf96551-730b-48d0-b42d-81e98a0997da",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "11"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "e8ac8b1c-2395-45e3-9292-6d46b0aa421a",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 6,
+           "spellId": 4571
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "055e4376-7edf-4f27-b0d0-1d9a43939b42",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "bedbe407-3945-4de7-9c5f-1b44f8bf16d0",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "2c3dc848-56de-49b6-b6d7-04286ac3a6a4",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "13"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "e1257f95-f329-4c66-b350-b813854b6525",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 7,
+           "spellId": 4805
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "bf57e7e3-bca5-40f5-9974-a015d5540c98",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "9354a9d4-6ae4-4196-92a4-5f4c01ad9268",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "4f6ca709-dead-4e80-bb18-4515e0f79891",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "15"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "aeecef37-997a-431f-bea6-7bb9d025d406",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 8,
+           "spellId": 4790
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "d663fd4b-9cac-4960-b286-10e211745e49",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "32df2499-f926-423d-ab26-eb4a89318b36",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ATTRIBUTE BOOSTS",
+            "BLOODLINE",
+            "SORCERER SPELLCASTING",
+            "SORCEROUS POTENCY",
+            "SPELL REPERTOIRE (SORCERER)"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "6e969140-1cb6-476f-8804-fcb82690f5ae",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 1
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "17"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "02c9634b-56c6-4a4b-ac0c-d9c968bf9bf4",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "SORCERER",
+           "rank": 9,
+           "spellId": 4682
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "dcba7575-d8d7-4042-a5bc-09711e612604",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "4c08a5c3-5516-4487-a19c-59e15352485c",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": [
+            "ALCHEMIST FEAT",
+            "ALCHEMY",
+            "ATTRIBUTE BOOSTS",
+            "RESEARCH FIELD",
+            "SKILL FEAT",
+            "GENERAL FEAT",
+            "SKILL INCREASE"
+           ]
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "bloodline"
+         },
+         {
+          "id": "193ae726-9740-4b73-827d-1018f5747d90",
+          "name": "FEAT_NAMES",
+          "data": {
+           "name": "FEAT_NAMES",
+           "type": "list-str",
+           "value": [
+            "NATURAL MEDICINE",
+            "FIRST WORLD MAGIC",
+            "IMPERIAL BLOODLINE"
+           ]
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "basic bloodline spell"
+         }
+        ],
+        "trueOperations": [],
+        "falseOperations": [
+         {
+          "id": "bfa17e8d-23a6-48f4-abe5-c21b2aafd5ac",
+          "type": "giveSpell",
+          "data": {
+           "type": "FOCUS",
+           "castingSource": "SORCERER",
+           "rank": 1,
+           "spellId": 6446
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "9f91e7b6-562b-42a4-987e-d9e0424d02b4",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "a9c73a99-2282-4b3f-a8fd-7276aeceffca",
+          "name": "FEAT_NAMES",
+          "data": {
+           "name": "FEAT_NAMES",
+           "type": "list-str",
+           "value": [
+            "NATURAL MEDICINE",
+            "FIRST WORLD MAGIC",
+            "IMPERIAL BLOODLINE"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "advanced bloodline"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "11d57654-1ae0-4fe7-96de-8e608cd936e9",
+          "type": "giveSpell",
+          "data": {
+           "type": "FOCUS",
+           "castingSource": "SORCERER",
+           "rank": 3,
+           "spellId": 6447
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "3c8f4d3e-4385-41d6-a27b-6a7b9e8cd416",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "248b4535-74cd-4e64-a333-2f1c55a915c4",
+          "name": "FEAT_NAMES",
+          "data": {
+           "name": "FEAT_NAMES",
+           "type": "list-str",
+           "value": [
+            "NATURAL MEDICINE",
+            "FIRST WORLD MAGIC",
+            "IMPERIAL BLOODLINE"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "greater bloodline"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "bdab8b11-b498-4b43-ad59-03edbba98125",
+          "type": "giveSpell",
+          "data": {
+           "type": "FOCUS",
+           "castingSource": "SORCERER",
+           "rank": 5,
+           "spellId": 6448
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Imperial Bloodline",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "One of your ancestors was a mortal who mastered magic.\n\n**Tradition** arcane; **Bloodline Skills** Arcana, Society\n\n**Sorcerous Gifts** cantrip: [detect magic](link_spell_4562); 1st: [force barrage](link_spell_4630); 2nd: [dispel magic](link_spell_4572); 3rd: [haste](link_spell_4654); 4th: [translocate](link_spell_4906); 5th: [scouting eye](link_spell_4819); 6th: [disintegrate](link_spell_4571); 7th: [retrocognition](link_spell_4805); 8th: [quandary](link_spell_4790); 9th: [implosion](link_spell_4682)\n\n**Bloodline Spells** initial: [ancestral memories](link_spell_6446); advanced: [extend blood magic](link_spell_6447); greater: [arcane countermeasure](link_spell_6448)\n\n**Blood Magic—Imperious Defense** Raw magic emanates from every cell in your body, protecting you. Until the start of your next turn, you gain your choice of either a +1 status bonus to AC or a +1 status bonus to saving throws.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": false
+     },
+     "traits": [
+      3859
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4478027764376885,
+     "availability": null,
+     "search_tsv": "'+1':125B,132B '1st':27B '2nd':33B '3rd':39B '4562':26B '4571':59B '4572':38B '4630':32B '4654':43B '4682':74B '4790':69B '4805':64B '4819':54B '4906':48B '4th':44B '5th':49B '6446':82B '6447':89B '6448':95B '6th':55B '7th':60B '8th':65B '9th':70B 'ac':129B 'advanc':83B 'ancestor':6B 'ancestr':78B 'arcan':14B,91B 'arcana':17B 'barrag':29B 'blood':85B,96B 'bloodlin':2A,15B,75B 'bodi':108B 'bonus':127B,134B 'cantrip':21B 'cell':105B 'choic':121B 'countermeasur':92B 'defens':99B 'detect':22B 'disintegr':56B 'dispel':34B 'either':123B 'eman':102B 'everi':104B 'extend':84B 'eye':51B 'forc':28B 'gain':119B 'gift':20B 'greater':90B 'hast':40B 'imperi':1A,98B 'implos':71B 'initi':77B 'link':24B,30B,36B,41B,46B,52B,57B,62B,67B,72B,80B,87B,93B 'magic':12B,23B,35B,86B,97B,101B 'master':11B 'memori':79B 'mortal':9B 'next':116B 'one':3B 'protect':109B 'quandari':66B 'raw':100B 'retrocognit':61B 'save':136B 'scout':50B 'skill':16B 'societi':18B 'sorcer':19B 'spell':25B,31B,37B,42B,47B,53B,58B,63B,68B,73B,76B,81B,88B,94B 'start':113B 'status':126B,133B 'throw':137B 'tradit':13B 'transloc':45B 'turn':117B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 30959,
+     "operations": [
+      {
+       "id": "0aa21132-5766-4c71-a877-92d843a6b035",
+       "type": "select",
+       "data": {
+        "title": "Select a Bloodline",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "93987f1f-b65d-47bf-80fb-6b3077f6053a",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "sorcerer bloodline"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Bloodline",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your bloodline determines your spell list, the tradition of spells you cast, and grants you access to two trained skills.\n\n#### Bloodline Spells\n\nYour bloodline grants you bloodline spells, special spells unique to your lineage. Bloodline spells are a type of [focus](link_trait_1856) spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the [Refocus](link_action_19754) activity. Unlike other characters, you don’t need to do anything specific to Refocus, as the power flowing through your veins naturally replenishes your focus pool.\n\nYou learn the initial bloodline spell, which is unique to your bloodline.\n\n#### Reading a Bloodline Entry\n\nA bloodline entry contains the following information.\n\n**Tradition** You use this magical tradition and spell list; **Bloodline Skills** You become trained in the listed skills.\n\n**Sorcerous Gifts** You automatically add the spells listed here to your spell repertoire, as described in the [Spell Repertoire](link_class-feature_33970) feature. At 1st level, you gain a cantrip and a 1st-rank spell. You learn the other spells on the list as soon as you gain the ability to cast sorcerer spells of that rank.\n\n**Bloodline Spells** You automatically gain the initial bloodline spell at 1st level and can gain more by selecting the [Advanced Bloodline](link_feat_31959) and [Greater Bloodline](link_feat_32424) feats.\n\n**Blood Magic** Whenever you cast a bloodline spell using a Focus Point or a sorcerous gift spell using a spell slot, you choose one blood magic effect you know to benefit from. You begin play with the benefit listed in your bloodline and can gain others through sorcerer feats.\n\nIf the blood magic effect offers a choice, make it before resolving the spell. The blood magic effect occurs after resolving any checks for the spell’s initial effects and, against a foe, applies only if the spell is a successful attack or the foe fails its saving throw. If the spell has an area, you must designate yourself or one target in the area when you cast the spell to be the target of the blood magic effect. All references to spell rank refer to the rank of the spell you cast.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=62",
+       "book": "Player Core 2",
+       "page": "144"
+      }
+     },
+     "traits": [
+      3632
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5019696716945925,
+     "availability": null,
+     "search_tsv": "'1':49B,65B,81B '10':86B '1856':45B '19754':93B '1st':187B,196B,231B '1st-rank':195B '31959':244B '32424':250B '33970':184B 'abil':213B 'access':17B 'action':92B 'activ':94B 'add':165B 'advanc':240B 'anyth':104B 'appli':334B 'area':355B,365B 'attack':342B 'automat':164B,224B 'becom':155B 'begin':285B 'benefit':282B,289B 'blood':252B,276B,303B,316B,377B 'bloodlin':1A,3B,22B,25B,28B,36B,124B,131B,134B,137B,152B,221B,228B,241B,247B,258B,293B 'cantrip':192B 'cast':13B,53B,215B,256B,368B,393B 'charact':97B 'check':323B 'choic':308B 'choos':274B 'class':182B 'class-featur':181B 'contain':139B 'cost':48B 'daili':75B 'describ':175B 'design':358B 'determin':4B 'effect':278B,305B,318B,329B,379B 'entri':135B,138B 'fail':346B 'feat':243B,249B,251B,300B 'featur':183B,185B 'flow':111B 'focus':42B,50B,55B,62B,66B,71B,82B,118B,262B 'foe':333B,345B 'follow':141B 'gain':190B,211B,225B,235B,296B 'gift':162B,267B 'grant':15B,26B 'greater':246B 'inform':142B 'initi':123B,227B,328B 'know':280B 'learn':121B,200B 'level':188B,232B 'lineag':35B 'link':43B,91B,180B,242B,248B 'list':7B,151B,159B,168B,206B,290B 'magic':147B,253B,277B,304B,317B,378B 'make':309B 'minut':87B 'must':357B 'natur':115B 'need':101B 'occur':319B 'offer':306B 'one':275B,361B 'other':297B 'play':286B 'point':51B,67B,83B,263B 'pool':63B,72B,119B 'power':110B 'prepar':76B 'rank':197B,220B,384B,388B 'read':132B 'refer':381B,385B 'refil':69B 'refocus':90B,107B 'regain':80B 'repertoir':173B,179B 'replenish':116B 'resolv':312B,321B 'save':348B 'select':238B 'skill':21B,153B,160B 'slot':272B 'soon':208B 'sorcer':161B,216B,266B,299B 'special':30B 'specif':105B 'spell':6B,11B,23B,29B,31B,37B,46B,56B,125B,150B,167B,172B,178B,198B,203B,217B,222B,229B,259B,268B,271B,314B,326B,338B,352B,370B,383B,391B 'spend':85B 'start':59B 'success':341B 'target':362B,374B 'throw':349B 'tradit':9B,143B,148B 'train':20B,156B 'trait':44B 'two':19B 'type':40B 'uniqu':32B,128B 'unlik':95B 'use':88B,145B,260B,269B 'vein':114B 'whenev':254B"
+    },
+    {
+     "id": 33025,
+     "operations": [
+      {
+       "id": "8a3cb81c-790d-43e9-8fbc-f724438db663",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      },
+      {
+       "id": "ff0fe290-b0fa-418b-be40-f495536cd3ed",
+       "type": "giveSpellSlot",
+       "data": {
+        "castingSource": "SORCERER",
+        "slots": [
+         {
+          "lvl": 1,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 1,
+          "rank": 1,
+          "amt": 3
+         },
+         {
+          "lvl": 2,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 3,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 4,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 5,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 6,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 7,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 8,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 9,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 10,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 11,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 12,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 13,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 14,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 15,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 16,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 17,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 18,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 19,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 20,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 2,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 3,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 4,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 5,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 6,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 7,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 8,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 9,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 10,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 11,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 1,
+          "amt": 4
+         },
+         {
+          "lvl": 3,
+          "rank": 2,
+          "amt": 3
+         },
+         {
+          "lvl": 5,
+          "rank": 3,
+          "amt": 3
+         },
+         {
+          "lvl": 7,
+          "rank": 4,
+          "amt": 3
+         },
+         {
+          "lvl": 9,
+          "rank": 5,
+          "amt": 3
+         },
+         {
+          "lvl": 11,
+          "rank": 6,
+          "amt": 3
+         },
+         {
+          "lvl": 13,
+          "rank": 7,
+          "amt": 3
+         },
+         {
+          "lvl": 15,
+          "rank": 8,
+          "amt": 3
+         },
+         {
+          "lvl": 17,
+          "rank": 9,
+          "amt": 3
+         },
+         {
+          "lvl": 19,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 20,
+          "rank": 10,
+          "amt": 1
+         },
+         {
+          "lvl": 4,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 5,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 6,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 7,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 8,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 9,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 10,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 11,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 2,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 11,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 10,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 9,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 8,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 7,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 6,
+          "rank": 3,
+          "amt": 4
+         },
+         {
+          "lvl": 8,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 9,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 10,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 11,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 4,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 11,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 10,
+          "rank": 5,
+          "amt": 4
+         },
+         {
+          "lvl": 12,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 13,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 6,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 15,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 14,
+          "rank": 7,
+          "amt": 4
+         },
+         {
+          "lvl": 16,
+          "rank": 8,
+          "amt": 4
+         },
+         {
+          "lvl": 17,
+          "rank": 8,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 8,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 8,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 8,
+          "amt": 4
+         },
+         {
+          "lvl": 18,
+          "rank": 9,
+          "amt": 4
+         },
+         {
+          "lvl": 19,
+          "rank": 9,
+          "amt": 4
+         },
+         {
+          "lvl": 20,
+          "rank": 9,
+          "amt": 4
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Sorcerer Spellcasting",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your bloodline provides you with incredible magical power. You are a spellcaster and can cast spells using the [Cast a Spell](link_action_19611) activity. The tradition from which your spells come is determined by your bloodline. As a sorcerer, you draw your power from within, and the gestures and incantations you use to shape your power might evoke the nature of your bloodline. For instance, a sorcerer with a demonic bloodline might chant guttural fiendish phrases or make brief curt gestures to cast a spell.\n\nEach day, you can cast up to three 1st-rank spells. You must know spells to cast them, and you learn them via the spell repertoire class feature. The number of spells you can cast each day is called your spell slots. As you increase in level as a sorcerer, your number of spells per day increases, as does the highest rank of spells you can cast, as shown on the table below.\n\nSome of your spells require you to attempt a spell attack to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Charisma, your spell attack modifier and spell DC use your Charisma modifier.\n\n#### Heightening Spells\n\nWhen you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell’s rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast it in order to heighten it to that rank. Many spells have specific improvements when they are heightened to certain ranks. The signature spells class feature lets you heighten certain spells freely.\n\n#### Cantrips\n\nSome of your spells are cantrips. A cantrip is a special type of spell that doesn’t use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of sorcerer spell slot you have. For example, as a 1st-level sorcerer, your cantrips are 1st-rank spells, and as a 5th-level sorcerer, your cantrips are 3rd-rank spells.\n\n#### Sorcerer Spells per Day\n\n| Lvl | Can. | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |\n\n|---|---|---|---|---|---|---|---|---|---|---|---|\n\n| 1 | 5 | 3 | — | — | — | — | — | — | — | — | — |\n\n| 2 | 5 | 4 | — | — | — | — | — | — | — | — | — |\n\n| 3 | 5 | 4 | 3 | — | — | — | — | — | — | — | — |\n\n| 4 | 5 | 4 | 4 | — | — | — | — | — | — | — | — |\n\n| 5 | 5 | 4 | 4 | 3 | — | — | — | — | — | — | — |\n\n| 6 | 5 | 4 | 4 | 4 | — | — | — | — | — | — | — |\n\n| 7 | 5 | 4 | 4 | 4 | 3 | — | — | — | — | — | — |\n\n| 8 | 5 | 4 | 4 | 4 | 4 | — | — | — | — | — | — |\n\n| 9 | 5 | 4 | 4 | 4 | 4 | 3 | — | — | — | — | — |\n\n| 10 | 5 | 4 | 4 | 4 | 4 | 4 | — | — | — | — | — |\n\n| 11 | 5 | 4 | 4 | 4 | 4 | 4 | 3 | — | — | — | — |\n\n| 12 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | — | — | — | — |\n\n| 13 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | — | — | — |\n\n| 14 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | — | — | — |\n\n| 15 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | — | — |\n\n| 16 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | — | — |\n\n| 17 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | — |\n\n| 18 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | — |\n\n| 19 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 1\\* |\n\n| 20 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 1\\* |",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=62",
+       "book": "Player Core 2",
+       "page": "144"
+      }
+     },
+     "traits": [
+      3632
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 3467361943711123,
+     "availability": null,
+     "search_tsv": "'1':403B,540B,552B '10':446B '10th':402B '11':453B '12':461B '13':469B '14':478B '15':487B '16':497B '17':507B '18':518B '19':529B '19611':26B '1st':98B,363B,370B,393B '1st-level':362B '1st-rank':97B,369B '2':406B '20':541B '2nd':220B,394B '3':405B,409B,412B,421B,432B,445B,460B,477B,496B,517B '3rd':384B,395B '3rd-rank':383B '4':408B,411B,413B,415B,416B,419B,420B,424B,425B,426B,429B,430B,431B,435B,436B,437B,438B,441B,442B,443B,444B,448B,449B,450B,451B,452B,455B,456B,457B,458B,459B,463B,464B,465B,466B,467B,468B,471B,472B,473B,474B,475B,476B,480B,481B,482B,483B,484B,485B,486B,489B,490B,491B,492B,493B,494B,495B,499B,500B,501B,502B,503B,504B,505B,506B,509B,510B,511B,512B,513B,514B,515B,516B,520B,521B,522B,523B,524B,525B,526B,527B,528B,531B,532B,533B,534B,535B,536B,537B,538B,539B,543B,544B,545B,546B,547B,548B,549B,550B,551B '4th':396B '5':404B,407B,410B,414B,417B,418B,423B,428B,434B,440B,447B,454B,462B,470B,479B,488B,498B,508B,519B,530B,542B '5th':377B,397B '5th-level':376B '6':422B '6th':398B '7':427B '7th':399B '8':433B '8th':400B '9':439B '9th':401B 'action':25B 'activ':27B 'alway':335B 'attack':173B,203B 'attempt':170B,191B 'attribut':198B 'automat':336B 'bloodlin':4B,39B,66B,74B 'brief':82B 'call':128B 'cantrip':298B,304B,306B,323B,333B,367B,381B 'cast':17B,21B,86B,93B,106B,124B,156B,265B,321B 'certain':285B,295B 'chant':76B 'charisma':200B,210B 'class':116B,290B 'come':34B 'curt':83B 'day':90B,126B,145B,331B,390B 'dc':188B,207B 'demon':73B 'determin':36B 'doesn':314B 'draw':44B 'effect':177B 'enemi':183B 'equal':347B 'evok':61B 'exampl':359B 'featur':117B,291B 'fiendish':78B 'fill':226B 'freeli':297B 'gestur':51B,84B 'get':216B 'guttur':77B 'half':339B 'heighten':212B,243B,270B,283B,294B,337B 'higher':223B 'highest':150B,350B 'improv':279B 'incant':53B 'increas':134B,146B,238B 'incred':8B 'instanc':68B 'key':197B 'know':103B 'learn':110B 'let':292B 'level':136B,341B,364B,378B 'link':24B 'lower':234B 'lower-rank':233B 'lvl':391B 'magic':9B 'make':81B 'mani':275B 'match':246B 'might':60B,75B 'modifi':204B,211B 'must':102B,251B 'natur':63B 'number':119B,141B,327B 'order':268B 'per':144B,330B,389B 'phrase':79B 'power':10B,46B,59B 'provid':5B 'rank':99B,151B,221B,235B,242B,261B,274B,286B,351B,371B,385B 'repertoir':115B,258B 'requir':167B 'roll':184B 'round':342B 'save':193B 'see':175B 'shape':57B 'shown':158B 'signatur':288B 'sinc':195B 'slot':131B,218B,228B,249B,318B,355B 'sorcer':1A,42B,70B,139B,353B,365B,379B,387B 'special':309B 'specif':278B 'spell':18B,23B,33B,88B,100B,104B,114B,121B,130B,143B,153B,166B,172B,187B,202B,206B,213B,217B,236B,240B,248B,254B,257B,276B,289B,296B,302B,312B,317B,354B,372B,386B,388B 'spellcast':2A,14B 'stronger':230B 'tabl':161B 'three':96B 'throw':194B 'time':329B 'tradit':29B 'type':310B 'typic':189B 'use':19B,55B,208B,316B 'usual':346B 'version':231B 'via':112B 'want':263B 'within':48B"
+    },
+    {
+     "id": 31211,
+     "operations": [],
+     "name": "Sorcerous Potency",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Because of the magical power inherent in your blood, your spells that hurt or cure are stronger than those of other spellcasters. When you [Cast a Spell](link_action_19611) from your spell slots that either deals damage or restores Hit Points, you gain a status bonus to that spell’s damage or healing equal to the spell’s rank. This applies only to the initial damage or healing the spell deals when cast. An individual creature takes this damage or benefits from this healing only once per spell, even if the spell would damage or heal that creature multiple times.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=62",
+       "book": "Player Core 2",
+       "page": "144"
+      }
+     },
+     "traits": [
+      3632
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 6854806321647530,
+     "availability": null,
+     "search_tsv": "'19611':32B 'action':31B 'appli':64B 'benefit':84B 'blood':11B 'bonus':49B 'cast':27B,76B 'creatur':79B,101B 'cure':17B 'damag':40B,54B,69B,82B,97B 'deal':39B,74B 'either':38B 'equal':57B 'even':92B 'gain':46B 'heal':56B,71B,87B,99B 'hit':43B 'hurt':15B 'individu':78B 'inher':8B 'initi':68B 'link':30B 'magic':6B 'multipl':102B 'per':90B 'point':44B 'potenc':2A 'power':7B 'rank':62B 'restor':42B 'slot':36B 'sorcer':1A 'spell':13B,29B,35B,52B,60B,73B,91B,95B 'spellcast':24B 'status':48B 'stronger':19B 'take':80B 'time':103B 'would':96B"
+    },
+    {
+     "id": 33970,
+     "operations": [],
+     "name": "Spell Repertoire (Sorcerer)",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The collection of spells you can cast is called your spell repertoire. At 1st level, you learn two 1st-rank spells of your choice and four cantrips of your choice, as well as an additional spell and cantrip from your [bloodline](link_class-feature_30959). You choose these from the common spells from the tradition corresponding to your [bloodline](link_class-feature_30959), or from other spells from that tradition to which you have access. You can cast any spell in your spell repertoire by using a spell slot of an appropriate spell rank.\n\nYou add to this spell repertoire as you increase in level. Each time you get a spell slot (see the [Sorcerer Spells per Day table](link_class-feature_33025)), you add a spell to your spell repertoire of the same rank. When you gain a new rank of spells, your first new spell is always the sorcerous gift spell for that rank that’s listed in your [bloodline](link_class-feature_30959), but you can choose the other spells. At 2nd level, you select another 1st-rank spell; at 3rd level, you gain a new spell from your [bloodline](link_class-feature_30959) and two other 2nd-rank spells, and so on. When you add spells, you might select a higher-rank version of a spell you already know so that you can cast a heightened version of that spell.\n\nThough you gain them at the same rate, your spell slots and the spells in your spell repertoire are separate. If a feat or other ability adds a spell to your spell repertoire, it wouldn’t give you another spell slot or vice versa.\n\n#### Swapping Spells in Your Repertoire\n\nAs you gain new spells in your spell repertoire, you might want to replace some of the spells you previously learned. Each time you gain a level and learn new spells, you can swap out one of your old spells for a different spell of the same rank. This spell can be a cantrip, but you can’t swap out [bloodline](link_class-feature_30959) spells. You can also swap out spells by [retraining](link_action_21203) during downtime.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3632
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8580398826350852,
+     "availability": null,
+     "search_tsv": "'1st':17B,23B,189B '1st-rank':22B,188B '21203':373B '2nd':183B,212B '2nd-rank':211B '30959':50B,69B,174B,207B,361B '33025':130B '3rd':193B 'abil':272B 'access':81B 'action':372B 'add':102B,132B,220B,273B 'addit':39B 'alreadi':234B 'also':365B 'alway':156B 'anoth':187B,285B 'appropri':98B 'bloodlin':45B,64B,169B,202B,356B 'call':12B 'cantrip':31B,42B,349B 'cast':10B,84B,240B 'choic':28B,34B 'choos':52B,178B 'class':48B,67B,128B,172B,205B,359B 'class-featur':47B,66B,127B,171B,204B,358B 'collect':5B 'common':56B 'correspond':61B 'day':124B 'differ':338B 'downtim':375B 'feat':269B 'featur':49B,68B,129B,173B,206B,360B 'first':152B 'four':30B 'gain':145B,196B,249B,298B,320B 'get':115B 'gift':159B 'give':283B 'heighten':242B 'higher':227B 'higher-rank':226B 'increas':109B 'know':235B 'learn':20B,316B,324B 'level':18B,111B,184B,194B,322B 'link':46B,65B,126B,170B,203B,357B,371B 'list':166B 'might':223B,306B 'new':147B,153B,198B,299B,325B 'old':334B 'one':331B 'per':123B 'previous':315B 'rank':24B,100B,142B,148B,163B,190B,213B,228B,343B 'rate':254B 'repertoir':2A,15B,90B,106B,138B,264B,279B,295B,304B 'replac':309B 'retrain':370B 'see':119B 'select':186B,224B 'separ':266B 'slot':95B,118B,257B,287B 'sorcer':3A,121B,158B 'spell':1A,7B,14B,25B,40B,57B,73B,86B,89B,94B,99B,105B,117B,122B,134B,137B,150B,154B,160B,181B,191B,199B,214B,221B,232B,246B,256B,260B,263B,275B,278B,286B,292B,300B,303B,313B,326B,335B,339B,345B,362B,368B 'swap':291B,329B,354B,366B 'tabl':125B 'though':247B 'time':113B,318B 'tradit':60B,76B 'two':21B,209B 'use':92B 'versa':290B 'version':229B,243B 'vice':289B 'want':307B 'well':36B 'wouldn':281B"
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 20757,
+     "operations": [
+      {
+       "id": "d30dadee-3f16-4461-a6f0-30de339f72e3",
+       "type": "setValue",
+       "data": {
+        "variable": "MAX_HEALTH_ANCESTRY",
+        "value": 10
+       }
+      }
+     ],
+     "name": "Unbreakable Goblin",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You're able to bounce back from injuries easily due to an exceptionally thick skull, cartilaginous bones, or some other mixed blessing. You gain 10 Hit Points from your ancestry instead of 6. When you fall, reduce the falling damage you take as though you had fallen half the distance.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=254",
+       "book": "Player Core",
+       "page": "55"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ActiveEffectLike",
+         "mode": "override",
+         "path": "system.attributes.ancestryhp",
+         "value": 10
+        }
+       ]
+      }
+     },
+     "traits": [
+      1468
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1443703707577242,
+     "availability": null,
+     "search_tsv": "'10':27B '6':35B 'abl':5B 'ancestri':32B 'back':8B 'bless':24B 'bone':19B 'bounc':7B 'cartilagin':18B 'damag':42B 'distanc':52B 'due':12B 'easili':11B 'except':15B 'fall':38B,41B 'fallen':49B 'gain':26B 'goblin':2A 'half':50B 'hit':28B 'injuri':10B 'instead':33B 'mix':23B 'point':29B 're':4B 'reduc':39B 'skull':17B 'take':44B 'thick':16B 'though':46B 'unbreak':1A"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1468,
+    "name": "Goblin",
+    "description": "This indicates content from the goblin ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=618",
+      "book": "Player Core",
+      "page": "456"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 8937305273372612,
+    "search_tsv": "'ancestri':8B 'content':4B 'goblin':1A,7B 'indic':3B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "GOBLIN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [],
+  "total_bulk": "0",
+  "spell_raw_data": {
+   "slots": [
+    {
+     "id": "CHARACTER-spell-slot-0",
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-1",
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-2",
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-3",
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-4",
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-5",
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-6",
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "id": "CHARACTER-spell-slot-7",
+     "rank": 1,
+     "source": "SORCERER"
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4554,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4592,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4831,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4893,
+     "rank": 0,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4616,
+     "rank": 1,
+     "source": "SORCERER"
+    },
+    {
+     "spell_id": 4837,
+     "rank": 1,
+     "source": "SORCERER"
+    }
+   ],
+   "focus": [
+    {
+     "spell_id": 6446,
+     "source": "SORCERER",
+     "rank": 1
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "SORCERER",
+     "type": "SPONTANEOUS-REPERTOIRE",
+     "tradition": "ARCANE",
+     "attribute": "ATTRIBUTE_CHA"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "SORCERER",
+     "type": "SPONTANEOUS-REPERTOIRE",
+     "tradition": "ARCANE",
+     "attribute": "ATTRIBUTE_CHA"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       7,
+       2,
+       -3
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 17,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [
+   {
+    "id": "CHARACTER-spell-slot-0",
+    "rank": 0,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-1",
+    "rank": 0,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-2",
+    "rank": 0,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-3",
+    "rank": 0,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-4",
+    "rank": 0,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-5",
+    "rank": 1,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-6",
+    "rank": 1,
+    "source": "SORCERER"
+   },
+   {
+    "id": "CHARACTER-spell-slot-7",
+    "rank": 1,
+    "source": "SORCERER"
+   }
+  ],
+  "spells": {
+   "all": [
+    {
+     "id": 4554,
+     "name": "Daze",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1433,
+      1448,
+      1571
+     ],
+     "defense": "basic Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "1 round",
+     "description": "You push into the target's mind and daze it with a mental jolt. The jolt deals 1d6 (⬆️{{ceil(level/4)}}d6) mental damage, with a basic Will save. If the target critically fails the save, it is also stunned 1.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1482",
+       "book": "Player Core",
+       "page": "322"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2984024364456703,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 2,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':41B '1d6':19B 'also':39B 'basic':27B 'ceil':20B 'critic':33B 'd6':22B 'damag':24B 'daze':1A,10B 'deal':18B 'fail':34B 'jolt':15B,17B 'level/4':21B 'mental':14B,23B 'mind':8B 'push':3B 'save':29B,36B 'stun':40B 'target':6B,32B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4592,
+     "name": "Electric Arc",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1576,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 or 2 creatures",
+     "duration": "",
+     "description": "An arc of lightning leaps from one target to another. Each target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) electricity damage with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1509",
+       "book": "Player Core",
+       "page": "328"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2461892246724637,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':19B '2d4':16B 'anoth':12B 'arc':2A,4B 'basic':25B 'ceil':17B 'd4':20B 'damag':22B 'electr':1A,21B 'leap':7B 'level/2':18B 'lightn':6B 'one':9B 'reflex':26B 'save':27B 'take':15B 'target':10B,14B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4893,
+     "name": "Telekinetic Projectile",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target's AC. If you hit, you deal 2d6 (⬆️{{ceil(level/2)+1}}d6) bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.\n\n**Critical Success** You deal double damage.\n\n**Success** You deal full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1718",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8520120037902368,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':41B '1':16B '2d6':38B 'ac':32B 'affect':65B 'appropri':49B 'attack':26B,67B 'bludgeon':43B 'bulk':17B 'ceil':39B 'critic':71B 'd6':42B 'damag':47B,70B,76B,81B 'deal':37B,74B,79B 'doubl':75B 'full':80B 'hit':35B 'hurl':4B,54B,63B 'item':64B 'less':19B 'level/2':40B 'loos':6B 'magic':59B 'make':23B 'object':8B,52B 'pierc':44B 'projectil':2A 'properti':60B 'rang':12B 'roll':27B 'slash':46B 'specif':56B 'spell':25B 'success':72B,77B 'target':22B,30B 'telekinet':1A 'trait':57B 'unattend':7B 'within':11B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4616,
+     "name": "Fear",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1486,
+      1487,
+      1433,
+      1448
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "varies",
+     "description": "You plant fear in the target; it must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is frightened 1.\n\n**Failure** The target is frightened 2.\n\n**Critical Failure** The target is frightened 3 and fleeing for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1524",
+       "book": "Player Core",
+       "page": "331"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8944503412485645,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You can target up to five creatures."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "target": {
+          "value": "5 creatures"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':25B,42B '2':31B '3':38B 'attempt':10B 'critic':14B,32B 'failur':26B,33B 'fear':1A,4B 'flee':40B 'frighten':24B,30B,37B 'must':9B 'plant':3B 'round':43B 'save':13B 'success':15B,20B 'target':7B,17B,22B,28B,35B 'unaffect':19B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4837,
+     "name": "Sleep",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1481,
+      1433,
+      1448,
+      1650
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": "5-foot burst",
+     "targets": "",
+     "duration": "",
+     "description": "Each creature in the area becomes drowsy and might fall asleep. A creature that falls unconscious from this spell doesn't fall prone or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –1 status penalty to Perception checks for 1 round.\n\n**Failure** The creature falls unconscious. If it's still unconscious after 1 minute, it wakes up automatically.\n\n**Critical Failure** The creature falls unconscious. If it's still unconscious after 1 hour, it wakes up automatically.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1675",
+       "book": "Player Core",
+       "page": "357"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8957165275518678,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "The creatures fall unconscious for 1 round on a failure or 1 minute on a critical failure. They fall prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1':62B,69B,82B,100B 'area':6B 'asleep':12B 'automat':87B,105B 'becom':7B 'check':45B,67B 'combat':50B 'creatur':3B,14B,36B,54B,59B,73B,91B 'critic':51B,88B 'doesn':21B,33B 'drowsi':8B 'due':40B 'failur':71B,89B 'fall':11B,16B,23B,74B,92B 'hold':30B 'hour':101B 'limit':46B 'might':10B 'minut':83B 'penalti':64B 'percept':44B,66B 'prevent':35B 'prone':24B 'releas':26B 'round':70B 'sleep':1A 'spell':20B,32B 'status':63B 'still':79B,97B 'success':43B,52B,57B 'take':60B 'unaffect':56B 'unconsci':17B,75B,80B,93B,98B 'util':48B 'wake':38B,85B,103B",
+     "casting_source": "SORCERER"
+    }
+   ],
+   "cantrips": [
+    {
+     "id": 4554,
+     "name": "Daze",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1433,
+      1448,
+      1571
+     ],
+     "defense": "basic Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "1 round",
+     "description": "You push into the target's mind and daze it with a mental jolt. The jolt deals 1d6 (⬆️{{ceil(level/4)}}d6) mental damage, with a basic Will save. If the target critically fails the save, it is also stunned 1.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1482",
+       "book": "Player Core",
+       "page": "322"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2984024364456703,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 2,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':41B '1d6':19B 'also':39B 'basic':27B 'ceil':20B 'critic':33B 'd6':22B 'damag':24B 'daze':1A,10B 'deal':18B 'fail':34B 'jolt':15B,17B 'level/4':21B 'mental':14B,23B 'mind':8B 'push':3B 'save':29B,36B 'stun':40B 'target':6B,32B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4592,
+     "name": "Electric Arc",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1576,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 or 2 creatures",
+     "duration": "",
+     "description": "An arc of lightning leaps from one target to another. Each target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) electricity damage with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1509",
+       "book": "Player Core",
+       "page": "328"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2461892246724637,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':19B '2d4':16B 'anoth':12B 'arc':2A,4B 'basic':25B 'ceil':17B 'd4':20B 'damag':22B 'electr':1A,21B 'leap':7B 'level/2':18B 'lightn':6B 'one':9B 'reflex':26B 'save':27B 'take':15B 'target':10B,14B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4893,
+     "name": "Telekinetic Projectile",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target's AC. If you hit, you deal 2d6 (⬆️{{ceil(level/2)+1}}d6) bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.\n\n**Critical Success** You deal double damage.\n\n**Success** You deal full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1718",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8520120037902368,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':41B '1':16B '2d6':38B 'ac':32B 'affect':65B 'appropri':49B 'attack':26B,67B 'bludgeon':43B 'bulk':17B 'ceil':39B 'critic':71B 'd6':42B 'damag':47B,70B,76B,81B 'deal':37B,74B,79B 'doubl':75B 'full':80B 'hit':35B 'hurl':4B,54B,63B 'item':64B 'less':19B 'level/2':40B 'loos':6B 'magic':59B 'make':23B 'object':8B,52B 'pierc':44B 'projectil':2A 'properti':60B 'rang':12B 'roll':27B 'slash':46B 'specif':56B 'spell':25B 'success':72B,77B 'target':22B,30B 'telekinet':1A 'trait':57B 'unattend':7B 'within':11B",
+     "casting_source": "SORCERER"
+    }
+   ],
+   "normal": [
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4616,
+     "name": "Fear",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1486,
+      1487,
+      1433,
+      1448
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "varies",
+     "description": "You plant fear in the target; it must attempt a Will save.\n\n**Critical Success** The target is unaffected.\n\n**Success** The target is frightened 1.\n\n**Failure** The target is frightened 2.\n\n**Critical Failure** The target is frightened 3 and fleeing for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1524",
+       "book": "Player Core",
+       "page": "331"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8944503412485645,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You can target up to five creatures."
+       }
+      ],
+      "data": {
+       "levels": {
+        "3": {
+         "target": {
+          "value": "5 creatures"
+         }
+        }
+       },
+       "type": "fixed"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':25B,42B '2':31B '3':38B 'attempt':10B 'critic':14B,32B 'failur':26B,33B 'fear':1A,4B 'flee':40B 'frighten':24B,30B,37B 'must':9B 'plant':3B 'round':43B 'save':13B 'success':15B,20B 'target':7B,17B,22B,28B,35B 'unaffect':19B",
+     "casting_source": "SORCERER"
+    },
+    {
+     "id": 4837,
+     "name": "Sleep",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1481,
+      1433,
+      1448,
+      1650
+     ],
+     "defense": "Will",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": "5-foot burst",
+     "targets": "",
+     "duration": "",
+     "description": "Each creature in the area becomes drowsy and might fall asleep. A creature that falls unconscious from this spell doesn't fall prone or release what it's holding. This spell doesn't prevent creatures from waking up due to a successful Perception check, limiting its utility in combat.\n\n**Critical Success** The creature is unaffected.\n\n**Success** The creature takes a –1 status penalty to Perception checks for 1 round.\n\n**Failure** The creature falls unconscious. If it's still unconscious after 1 minute, it wakes up automatically.\n\n**Critical Failure** The creature falls unconscious. If it's still unconscious after 1 hour, it wakes up automatically.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1675",
+       "book": "Player Core",
+       "page": "357"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8957165275518678,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "The creatures fall unconscious for 1 round on a failure or 1 minute on a critical failure. They fall prone and release what they're holding, and they can't attempt Perception checks to wake up. When the duration ends, the creature is sleeping normally instead of automatically waking up."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1':62B,69B,82B,100B 'area':6B 'asleep':12B 'automat':87B,105B 'becom':7B 'check':45B,67B 'combat':50B 'creatur':3B,14B,36B,54B,59B,73B,91B 'critic':51B,88B 'doesn':21B,33B 'drowsi':8B 'due':40B 'failur':71B,89B 'fall':11B,16B,23B,74B,92B 'hold':30B 'hour':101B 'limit':46B 'might':10B 'minut':83B 'penalti':64B 'percept':44B,66B 'prevent':35B 'prone':24B 'releas':26B 'round':70B 'sleep':1A 'spell':20B,32B 'status':63B 'still':79B,97B 'success':43B,52B,57B 'take':60B 'unaffect':56B 'unconsci':17B,75B,80B,93B,98B 'util':48B 'wake':38B,85B,103B",
+     "casting_source": "SORCERER"
+    }
+   ],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 6446,
+    "name": "Ancestral Memories",
+    "rank": 1,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "ONE-ACTION",
+    "traits": [
+     1432,
+     3632
+    ],
+    "defense": "",
+    "cost": "",
+    "trigger": "",
+    "requirements": "",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "description": "The memories of long-dead spellcasters grant you their knowledge, making your spells more formidable. You gain either a +1 status bonus to the next spell attack roll you attempt before the end of your turn or an enemy within 60 feet takes a –1 status penalty to the next saving throw they attempt against a spell you cast before the end of your turn.",
+    "meta_data": {
+     "focus": true,
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=2114",
+      "book": "Player Core 2",
+      "page": "265"
+     }
+    },
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 3279587564642945,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(5th)",
+       "text": "The bonus increases to +2 or the penalty increases to –2."
+      },
+      {
+       "amount": "(8th)",
+       "text": "The bonus increases to +3 or the penalty increases to –3."
+      }
+     ],
+     "data": {}
+    },
+    "availability": null,
+    "search_tsv": "'+1':23B '1':48B '60':44B 'ancestr':1A 'attack':30B 'attempt':33B,57B 'bonus':25B 'cast':62B 'dead':8B 'either':21B 'end':36B,65B 'enemi':42B 'feet':45B 'formid':18B 'gain':20B 'grant':10B 'knowledg':13B 'long':7B 'long-dead':6B 'make':14B 'memori':2A,4B 'next':28B,53B 'penalti':50B 'roll':31B 'save':54B 'spell':16B,29B,60B 'spellcast':9B 'status':24B,49B 'take':46B 'throw':55B 'turn':39B,68B 'within':43B",
+    "casting_source": "SORCERER"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Small",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 25,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 18,
+  "ac": 16,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+6",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+1 circumstance bonus to Impersonate being a noble",
+        "source": "Courtly Graces (Lvl. 1)"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+1 circumstance bonus to Make an Impression on a noble",
+        "source": "Courtly Graces (Lvl. 1)"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+4",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "-1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+3",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 3,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+2",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": -1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_HERALDRY": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "17",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 3,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": -1,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 4,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "SORCERER"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "GOBLIN"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "NOBLE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "UNBREAKABLE GOBLIN"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "COURTLY GRACES",
+      "BURN IT!",
+      "IMPERIAL BLOODLINE"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "DETECT MAGIC",
+      "FORCE BARRAGE",
+      "ANCESTRAL MEMORIES"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "GOBLIN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "SORCERER",
+      "HUMANOID",
+      "GOBLIN"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "BLOODLINE",
+      "SORCERER SPELLCASTING",
+      "SORCEROUS POTENCY",
+      "SPELL REPERTOIRE (SORCERER)"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "113"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "6"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "754"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20757"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20024",
+      "19970",
+      "33783"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "4562",
+      "4630",
+      "6446"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "86"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "30965",
+      "30959",
+      "33025",
+      "31211",
+      "33970"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "TRAIT_CLASS_SORCERER_IDS": {
+     "name": "TRAIT_CLASS_SORCERER_IDS",
+     "type": "num",
+     "value": 3632
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_GOBLIN_IDS": {
+     "name": "TRAIT_ANCESTRY_GOBLIN_IDS",
+     "type": "num",
+     "value": 1468
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

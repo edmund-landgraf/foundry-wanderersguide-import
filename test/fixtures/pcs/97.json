@@ -1,0 +1,5896 @@
+{
+ "version": 4,
+ "character": {
+  "id": 97,
+  "name": "Kael Ironsong",
+  "level": 1,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": [
+    {
+     "id": "1a809fe2-b964-4be4-91a6-104bd0159a52",
+     "item": {
+      "id": 7090,
+      "name": "Longsword",
+      "bulk": "1",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.",
+      "group": "WEAPON",
+      "hands": "1",
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "",
+      "meta_data": {
+       "hp": 20,
+       "bulk": {},
+       "group": "sword",
+       "range": null,
+       "runes": {
+        "potency": 0,
+        "property": [],
+        "striking": 0
+       },
+       "damage": {
+        "die": "d8",
+        "dice": 1,
+        "extra": "",
+        "damageType": "slashing"
+       },
+       "hp_max": 20,
+       "reload": "",
+       "source": {
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=386",
+        "book": "Player Core",
+        "page": "278"
+       },
+       "charges": {},
+       "foundry": {
+        "bonus": 0,
+        "items": [],
+        "rules": [],
+        "bonus_damage": 0,
+        "container_id": null,
+        "splash_damage": 0
+       },
+       "category": "martial",
+       "hardness": 5,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "base_item": "longsword",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "broken_threshold": 10
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 4855047718232654,
+      "price": {
+       "gp": 1
+      },
+      "traits": [
+       1854
+      ],
+      "availability": null,
+      "search_tsv": "'3':21B '4':23B 'blade':14B 'edg':7B,11B 'feet':24B 'heavi':16B 'length':26B 'longsword':1A,2B 'one':6B 'one-edg':5B 're':19B 'sword':12B 'two':10B 'two-edg':9B"
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    }
+   ]
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 10,
+    "name": "Orc",
+    "rarity": "COMMON",
+    "description": "> _Orcs are proud, strong people with hardened physiques who value physical might and glory in combat._\n\nOrcs are forged in the fires of violence and conflict, often from the moment they are born. As they live lives that are frequently cut brutally short, orcs revel in testing their strength against worthy foes, often by challenging a higher-ranking member of their community for dominance. Orcs often struggle to gain acceptance among other communities, who frequently see them as brutes. Those who earn the loyalty of an orc friend, however, soon learn that an orc's fidelity and honesty are unparalleled. Orc culture teaches that they are shaped by the challenges they survive, and the most worthy survive the most hardships. Orcs who attain both a long life and great triumphs command immense respect.\n\nIf you want a character who is hardy, fearsome, and excels at feats of physical prowess, you should play an orc.",
+    "trait_id": 1461,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-orc-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 89
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Goblin\",\n  \"Jotun\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "d3f89920-a79a-4f46-b32a-0c88b543ccec",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     },
+     {
+      "id": "da9c1890-53ff-4033-8396-da52153bd63c",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "51fb1543-8428-4ad5-bc53-40b5b2225a48",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     }
+    ],
+    "uuid": 2005895293702434,
+    "deprecated": null,
+    "search_tsv": "'accept':72B 'among':73B 'attain':125B 'born':34B 'brutal':43B 'brute':81B 'challeng':56B,112B 'charact':140B 'combat._':17B 'command':133B 'communiti':64B,75B 'conflict':27B 'cultur':104B 'cut':42B 'domin':66B 'earn':84B 'excel':146B 'fearsom':144B 'feat':148B 'fidel':98B 'fire':23B 'foe':53B 'forg':20B 'frequent':41B,77B 'friend':90B 'gain':71B 'glori':15B 'great':131B 'harden':8B 'hardi':143B 'hardship':122B 'higher':59B 'higher-rank':58B 'honesti':100B 'howev':91B 'immens':134B 'learn':93B 'life':129B 'live':37B,38B 'long':128B 'loyalti':86B 'member':61B 'might':13B 'moment':31B 'often':28B,54B,68B 'orc':1A,2B,18B,45B,67B,89B,96B,103B,123B,156B 'peopl':6B 'physic':12B,150B 'physiqu':9B 'play':154B 'proud':4B 'prowess':151B 'rank':60B 'respect':135B 'revel':46B 'see':78B 'shape':109B 'short':44B 'soon':92B 'strength':50B 'strong':5B 'struggl':69B 'surviv':114B,119B 'teach':105B 'test':48B 'triumph':132B 'unparallel':102B 'valu':11B 'violenc':25B 'want':138B 'worthi':52B,118B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=66",
+      "book": "Player Core",
+      "page": "70"
+     }
+    }
+   },
+   "class": {
+    "id": 77,
+    "name": "Magus",
+    "rarity": "COMMON",
+    "description": "> _Combining the physicality and technique of a warrior with the ability to cast arcane magic, you seek to perfect the art of fusing spell and strike. While the hefty tome you carry reflects hours conducting arcane research, your enemies need no reminder of your training. They recognize it as you take them down._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou channel spells through your weapon or body to hit enemies with a powerful attack and spell combination. Because your spells per day are limited, you often rely on trusty, carefully chosen cantrips and focus spells. When necessary, you know how to win a fight without magic.\n\n### **During Social Encounters…**\n\nYour education and breadth of experience make you knowledgeable about many subjects. You can contribute information related to your scholarly pursuits, especially about magic.\n\n### **While Exploring…**\n\nYour flexibility means you might look for magical auras, remain on guard, or even sneak around. Your ability to fill different niches means that your role often depends on the talents of the other members of your group.\n\n### **In Downtime…**\n\nYou split your time between magical pursuits, like researching spells and crafting items, and martial practice, such as retraining combat abilities to learn new techniques.\n\n### **You Might…**\n\n*   Continually refine your spell and item selections to suit your personal style, or prepare battle plans and spell lists for a variety of situations.\n    \n*   Socialize with scholars of magic and veteran combatants alike, seeking out masters to teach you new techniques.\n    \n*   Overreach with ambitious plans that pull you in too many directions at once.\n    \n\n### **Others Probably…**\n\n*   Wonder how you can keep on top of two disparate disciplines at the same time.\n    \n*   Believe you have a broad enough skill set to take care of yourself in most situations.",
+    "operations": [
+     {
+      "id": "36f3238d-77ff-4281-865d-97af9527c8fe",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "2e0c7cac-bbf7-4945-a558-4b75c5a69a7c",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "0c1f065e-37a0-4461-bdc8-55a8ad52e247",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "3f9614fc-5747-43ae-9c9a-ccf84c6306ea",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "6a3bb9fe-b596-4d3c-8bf1-083613aa0b0d",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "04474f33-f7c3-48d3-9924-554e4b535eb6",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "64238332-f74b-43fc-b759-a0dcf04ad4b7",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "722e2757-dd13-4f26-9924-44c9e633befa",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "7eceffdb-11e1-426e-a22c-a5ec84ea24d4",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "1bd867aa-77ce-4552-8e0c-30bb8705fada",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "a36ccc5e-c6c4-4766-9e2d-e4082f295cad",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 8
+      }
+     },
+     {
+      "id": "187a42d5-1a8d-47c7-a633-57baf4570e1e",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_ARCANA",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "5a156743-57e0-4a4e-ae08-985dba2b27af",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "619facd5-c4f2-464f-bac6-aa1e5c653b5f",
+         "type": "CUSTOM",
+         "title": "Strength",
+         "description": "You select Strength as your key attribute.",
+         "operations": [
+          {
+           "id": "7f256759-437d-4dda-b5d9-a480fae85144",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_STR"
+            }
+           }
+          },
+          {
+           "id": "adef5805-8050-460e-938c-16ab6c2b491d",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_STR",
+            "value": {
+             "value": 1
+            }
+           }
+          }
+         ]
+        },
+        {
+         "id": "58402933-9ba2-454e-97aa-4b7a3e91267b",
+         "type": "CUSTOM",
+         "title": "Dexterity",
+         "description": "You select Dexterity as your key attribute.",
+         "operations": [
+          {
+           "id": "a6990b3f-0229-452a-9973-3a942155f110",
+           "type": "setValue",
+           "data": {
+            "variable": "CLASS_DC",
+            "value": {
+             "value": "T",
+             "attribute": "ATTRIBUTE_DEX"
+            }
+           }
+          },
+          {
+           "id": "6be71a29-7fe2-47aa-8ea8-794b68033728",
+           "type": "adjValue",
+           "data": {
+            "variable": "ATTRIBUTE_DEX",
+            "value": {
+             "value": 1
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "455f5fbb-dbc5-445e-83ce-61b3fa37ced6",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_ATTACK",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "e158ceed-9638-4ef8-bd8c-dfe7b7e12467",
+      "type": "adjValue",
+      "data": {
+       "variable": "SPELL_DC",
+       "value": {
+        "value": "T"
+       }
+      }
+     }
+    ],
+    "trait_id": 2940,
+    "artwork_url": "https://2e.aonprd.com/Images/Classes/Iconic_Seltyiel.png",
+    "content_source_id": 842,
+    "version": "1.0",
+    "uuid": 1161961279012493,
+    "skill_training_base": 2,
+    "deprecated": null,
+    "search_tsv": "'abil':12B,151B,194B 'alik':233B 'ambiti':244B 'arcan':15B,37B 'around':149B 'art':22B 'attack':72B 'aura':142B 'battl':215B 'believ':272B 'bodi':65B 'breadth':111B 'broad':276B 'cantrip':90B 'care':88B,282B 'carri':33B 'cast':14B 'channel':59B 'chosen':89B 'combat':56B,193B,232B 'combin':2B,75B 'conduct':36B 'continu':201B 'contribut':122B 'craft':185B 'day':80B 'depend':161B 'differ':154B 'direct':252B 'disciplin':267B 'dispar':266B 'down._':54B 'downtim':173B 'educ':109B 'encount':57B,107B 'enemi':40B,68B 'enough':277B 'especi':129B 'even':147B 'experi':113B 'explor':133B 'fight':102B 'fill':153B 'flexibl':135B 'focus':92B 'fuse':24B 'group':171B 'guard':145B 'hefti':30B 'hit':67B 'hour':35B 'inform':123B 'item':186B,206B 'keep':261B 'know':97B 'knowledg':116B 'learn':196B 'like':181B 'limit':82B 'list':219B 'look':139B 'magic':16B,104B,131B,141B,179B,229B 'magus':1A 'make':114B 'mani':118B,251B 'martial':188B 'master':236B 'mean':136B,156B 'member':168B 'might':138B,200B 'necessari':95B 'need':41B 'new':197B,240B 'nich':155B 'often':84B,160B 'other':255B 'overreach':242B 'per':79B 'perfect':20B 'person':211B 'physic':4B 'plan':216B,245B 'power':71B 'practic':189B 'prepar':214B 'probabl':256B 'pull':247B 'pursuit':128B,180B 'recogn':48B 'refin':202B 'reflect':34B 'relat':124B 'reli':85B 'remain':143B 'remind':43B 'research':38B,182B 'retrain':192B 'role':159B 'scholar':127B,227B 'seek':18B,234B 'select':207B 'set':279B 'situat':224B,287B 'skill':278B 'sneak':148B 'social':106B,225B 'spell':25B,60B,74B,78B,93B,183B,204B,218B 'split':175B 'strike':27B 'style':212B 'subject':119B 'suit':209B 'take':52B,281B 'talent':164B 'teach':238B 'techniqu':6B,198B,241B 'time':177B,271B 'tome':31B 'top':263B 'train':46B 'trusti':87B 'two':265B 'varieti':222B 'veteran':231B 'warrior':9B 'weapon':63B 'win':100B 'without':103B 'wonder':257B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=74",
+      "book": "Impossible Magic",
+      "page": "9"
+     }
+    }
+   },
+   "background": {
+    "id": 751,
+    "name": "Martial Disciple",
+    "rarity": "COMMON",
+    "description": "> _You dedicated yourself to intense training and rigorous study to become a great warrior. The school you attended might have been a traditionalist monastery, an elite military academy, or the local branch of a prestigious mercenary organization._\n\nChoose two attribute boosts. One must be to Strength or Dexterity, and one is a free attribute boost.\n\nYou're trained in your choice of the Acrobatics or Athletics skill. You gain a skill feat: [Cat Fall](link_feat_19983) if you chose Acrobatics or [Quick Jump](link_feat_20443) if you chose Athletics. You're also trained in the Warfare Lore skill.",
+    "operations": [
+     {
+      "id": "931ce3b1-dc3b-444a-a244-88a19bb785e9",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "6496ff20-a7f0-4747-9c3b-0e0035e8c30e",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "70e7cc15-dcca-4b5a-9a3e-57cf853b0fd4",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "03987ba9-0ae3-4d6e-ae45-6108cdab94b2",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "9dd39116-d3db-4cf1-9a75-0323292aa738",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_DEX",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "id": "4ba33902-1239-4f65-9485-f437008a4a4e",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "c8e55416-934a-447d-b300-931ec35d08d3",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "a49a8ec6-5000-4a50-8edd-0fe091857ced",
+      "type": "select",
+      "data": {
+       "title": "Select Acrobatics or Athletics",
+       "modeType": "PREDEFINED",
+       "optionType": "CUSTOM",
+       "optionsPredefined": [
+        {
+         "id": "6d78615d-c3da-4a85-8af7-85cf17d2b47e",
+         "type": "CUSTOM",
+         "title": "Acrobatics",
+         "description": "You're trained in Acrobatics and you gain the [Cat Fall](link_feat_19983) skill feat.",
+         "operations": [
+          {
+           "id": "5d2a94fd-586e-4174-aedb-dbd99ab01810",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ACROBATICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "a75fe58f-da8d-4265-9dea-68a01a24454e",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 19983
+           }
+          }
+         ]
+        },
+        {
+         "id": "db08e06e-e1c6-4c12-9fd0-87a3273284d7",
+         "type": "CUSTOM",
+         "title": "Athletics",
+         "description": "You're trained in Athletics and you gain the [Quick Jump](link_feat_20443) skill feat.",
+         "operations": [
+          {
+           "id": "52794ad8-ca7d-4f64-93d4-cbff558671e3",
+           "type": "adjValue",
+           "data": {
+            "variable": "SKILL_ATHLETICS",
+            "value": {
+             "value": "T"
+            }
+           }
+          },
+          {
+           "id": "f4ee8c40-344e-4707-9016-dabc04ec94ea",
+           "type": "giveAbilityBlock",
+           "data": {
+            "type": "feat",
+            "abilityBlockId": 20443
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "c67bff50-4c30-4efc-afbd-2712f709cfae",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_WARFARE",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 8662832055483308,
+    "artwork_url": null,
+    "deprecated": null,
+    "search_tsv": "'19983':79B '20443':89B 'academi':30B 'acrobat':66B,83B 'also':96B 'athlet':68B,93B 'attend':20B 'attribut':42B,56B 'becom':13B 'boost':43B,57B 'branch':34B 'cat':75B 'choic':63B 'choos':40B 'chose':82B,92B 'dedic':4B 'dexter':50B 'discipl':2A 'elit':28B 'fall':76B 'feat':74B,78B,88B 'free':55B 'gain':71B 'great':15B 'intens':7B 'jump':86B 'link':77B,87B 'local':33B 'lore':101B 'martial':1A 'mercenari':38B 'might':21B 'militari':29B 'monasteri':26B 'must':45B 'one':44B,52B 'organization._':39B 'prestigi':37B 'quick':85B 're':59B,95B 'rigor':10B 'school':18B 'skill':69B,73B,102B 'strength':48B 'studi':11B 'traditionalist':25B 'train':8B,60B,97B 'two':41B 'warfar':100B 'warrior':16B",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=432",
+      "book": "Player Core",
+      "page": "87"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    842
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "ancestry_da9c1890-53ff-4033-8396-da52153bd63c": "ATTRIBUTE_CON",
+    "background_931ce3b1-dc3b-444a-a244-88a19bb785e9": "70e7cc15-dcca-4b5a-9a3e-57cf853b0fd4",
+    "background_4ba33902-1239-4f65-9485-f437008a4a4e": "ATTRIBUTE_DEX",
+    "background_a49a8ec6-5000-4a50-8edd-0fe091857ced": "db08e06e-e1c6-4c12-9fd0-87a3273284d7",
+    "class_5a156743-57e0-4a4e-ae08-985dba2b27af": "619facd5-c4f2-464f-bac6-aa1e5c653b5f",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_ACROBATICS",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_INTIMIDATION",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20741",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20379",
+    "class-feature-25267_ab16a7aa-4488-4fdf-8e94-d6e327359046": "ATTRIBUTE_STR",
+    "class-feature-25267_3823e0d7-65c2-4eb6-aacb-72baf2771356": "ATTRIBUTE_INT",
+    "class-feature-25267_c5be0059-b891-4211-8192-3cc4d47e47f6": "ATTRIBUTE_CON",
+    "class-feature-25267_13004815-213b-4a25-9b7a-5a2b7637ac1c": "ATTRIBUTE_DEX",
+    "class-feature-25611_8d4f4c32-e1b0-4d90-be9e-2ef7ec7d4905": "34421",
+    "ancestry_957ee14b-c6dc-44eb-881b-e99a1b4e5118-0": "86",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_STEALTH"
+   }
+  },
+  "spells": {
+   "slots": [
+    {
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4831
+    },
+    {
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4592
+    },
+    {
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4636
+    },
+    {
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4645
+    },
+    {
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4562
+    },
+    {
+     "rank": 1,
+     "source": "MAGUS",
+     "spell_id": 4899
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4831,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4592,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4636,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4645,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4699,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4674,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4893,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4734,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4899,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4423,
+     "rank": 1,
+     "source": "MAGUS"
+    }
+   ],
+   "focus_point_current": 0,
+   "innate_casts": []
+  },
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 20051,
+     "operations": [],
+     "name": "Diehard",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "It takes more to kill you than most. You die from the dying condition at dying 5, rather than dying 4.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5140",
+       "book": "Player Core",
+       "page": "254"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ActiveEffectLike",
+         "mode": "upgrade",
+         "path": "system.attributes.dying.max",
+         "value": 5
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6034082238070966,
+     "availability": null,
+     "search_tsv": "'4':22B '5':18B 'condit':15B 'die':11B,14B,17B,21B 'diehard':1A 'kill':6B 'rather':19B 'take':3B"
+    },
+    {
+     "id": 20443,
+     "operations": [
+      {
+       "id": "e42604f9-ab47-46ca-918b-86253222d530",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19727,
+        "text": "**Quick Jump** You can use High Jump as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet)."
+       }
+      },
+      {
+       "id": "14c43e17-4d19-4b5e-94ba-7e6a1a6cc4d8",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19738,
+        "text": "**Quick Jump** You can use Long Jump as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet)."
+       }
+      }
+     ],
+     "name": "Quick Jump",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Athletics"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You can use [High Jump](link_action_19727) and [Long Jump](link_action_19738) as a single action instead of 2 actions. If you do, you don't perform the initial [Stride](link_action_19855) (nor do you fail if you don't [Stride](link_action_19855) 10 feet).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5196",
+       "book": "Player Core",
+       "page": "260"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8514197667148921,
+     "availability": null,
+     "search_tsv": "'10':50B '19727':10B '19738':16B '19855':37B,49B '2':23B 'action':9B,15B,20B,24B,36B,48B 'fail':41B 'feet':51B 'high':6B 'initi':33B 'instead':21B 'jump':2A,7B,13B 'link':8B,14B,35B,47B 'long':12B 'perform':31B 'quick':1A 'singl':19B 'stride':34B,46B 'use':5B"
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 25594,
+     "operations": [],
+     "name": "Arcane Cascade",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You cycle arcane power through your body and weapon using specialized forms, breathing, or footwork. While you’re in the stance, your melee [Strikes](link_action_19856) gain the [arcane](link_trait_1459) trait (making them [magical](link_trait_1504)) and deal 1 extra [force](link_trait_1560) damage, and you gain resistance 1 to damage from spells. If you have the weapon specialization class feature, the damage and resistance increase to 2, and if you have greater weapon specialization, they increase to 3.\n\nIf you [Cast a Spell](link_action_19611) and then enter Arcane Cascade on the same turn, you can change the damage from the stance to any one damage type that spell could deal instead of [force](link_trait_1560).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      1432,
+      2940,
+      1480
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 1175016322663117,
+     "availability": null,
+     "search_tsv": "'1':45B,56B '1459':35B '1504':42B '1560':50B,126B '19611':94B '19856':29B '2':75B '3':86B 'action':28B,93B 'arcan':1A,5B,32B,98B 'bodi':9B 'breath':15B 'cascad':2A,99B 'cast':89B 'chang':106B 'class':67B 'could':119B 'cycl':4B 'damag':51B,58B,70B,108B,115B 'deal':44B,120B 'enter':97B 'extra':46B 'featur':68B 'footwork':17B 'forc':47B,123B 'form':14B 'gain':30B,54B 'greater':80B 'increas':73B,84B 'instead':121B 'link':27B,33B,40B,48B,92B,124B 'magic':39B 'make':37B 'mele':25B 'one':114B 'power':6B 're':20B 'resist':55B,72B 'special':13B,66B,82B 'spell':60B,91B,118B 'stanc':23B,111B 'strike':26B 'trait':34B,36B,41B,49B,125B 'turn':103B 'type':116B 'use':12B 'weapon':11B,65B,81B"
+    },
+    {
+     "id": 25595,
+     "operations": [],
+     "name": "Spellstrike",
+     "actions": "TWO-ACTIONS",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "until recharged (see below)",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You channel a spell into a punch or sword thrust to deliver a combined attack. You cast a spell that takes 1 or 2 actions to cast and requires either a spell attack roll or a saving throw. You imbue its effects into an attack instead of executing the spell normally. Make a melee [Strike](link_action_19856) with a weapon or unarmed attack. This counts as two attacks for your multiple attack penalty, but you don’t apply the penalty until after you’ve completed the Spellstrike. The infusion of spell energy grants your [Strike](link_action_19856) the [arcane](link_trait_1459) trait, making it [magical](link_trait_1504). If the spell required a spell attack roll, use your [Strike's](link_action_19856) results to determine the effects of both the [Strike](link_action_19856) and the spell. If the spell required a save, the target of the [Strike](link_action_19856) rolls its saving throw normally regardless of your attack roll’s result unless your [Strike](link_action_19856) was a critical failure, in which case your spell is disrupted. Combine the [Strike](link_action_19856) and spell’s damage for the purpose of resistances and weaknesses.\n\nAfter you use Spellstrike, you can’t do so again until you recharge your Spellstrike as a single action, which has the [concentrate](link_trait_1432) trait. You also recharge your Spellstrike when you cast a [conflux spell](link_class-feature_25596) that takes at least 1 action to cast; casting a focus spell of another type doesn’t recharge your Spellstrike.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 639662204617111,
+     "availability": null,
+     "search_tsv": "'1':23B,250B '1432':228B '1459':105B '1504':112B '19856':59B,100B,127B,139B,156B,174B,191B '2':25B '25596':245B 'action':26B,58B,99B,126B,138B,155B,173B,190B,221B,251B 'also':231B 'anoth':259B 'appli':80B 'arcan':102B 'attack':16B,34B,46B,65B,70B,74B,119B,165B 'case':181B 'cast':18B,28B,237B,253B,254B 'channel':3B 'class':243B 'class-featur':242B 'combin':15B,186B 'complet':87B 'concentr':225B 'conflux':239B 'count':67B 'critic':177B 'damag':195B 'deliv':13B 'determin':130B 'disrupt':185B 'doesn':261B 'effect':43B,132B 'either':31B 'energi':94B 'execut':49B 'failur':178B 'featur':244B 'focus':256B 'grant':95B 'imbu':41B 'infus':91B 'instead':47B 'least':249B 'link':57B,98B,103B,110B,125B,137B,154B,172B,189B,226B,241B 'magic':109B 'make':53B,107B 'mele':55B 'multipl':73B 'normal':52B,161B 'penalti':75B,82B 'punch':8B 'purpos':198B 'recharg':215B,232B,263B 'regardless':162B 'requir':30B,116B,146B 'resist':200B 'result':128B,168B 'roll':35B,120B,157B,166B 'save':38B,148B,159B 'singl':220B 'spell':5B,20B,33B,51B,93B,115B,118B,142B,145B,183B,193B,240B,257B 'spellstrik':1A,89B,206B,217B,234B,265B 'strike':56B,97B,123B,136B,153B,171B,188B 'sword':10B 'take':22B,247B 'target':150B 'throw':39B,160B 'thrust':11B 'trait':104B,106B,111B,227B,229B 'two':69B 'type':260B 'unarm':64B 'unless':169B 'use':121B,205B 've':86B 'weak':202B 'weapon':62B"
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20379,
+     "operations": null,
+     "name": "Orc Ferocity",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per day",
+     "cost": null,
+     "trigger": "You would be reduced to 0 Hit Points but not immediately killed.",
+     "requirements": null,
+     "access": null,
+     "description": "Fierceness in battle runs through your blood, and you refuse to fall from your injuries no matter how terrible they may be. You avoid being knocked out and remain at 1 Hit Point, and your wounded condition increases by 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4514",
+       "book": "Player Core",
+       "page": "72"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1461
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 2719532749655939,
+     "availability": null,
+     "search_tsv": "'1':33B,42B 'avoid':26B 'battl':5B 'blood':9B 'condit':39B 'fall':14B 'feroc':2A 'fierc':3B 'hit':34B 'increas':40B 'injuri':17B 'knock':28B 'matter':19B 'may':23B 'orc':1A 'point':35B 'refus':12B 'remain':31B 'run':6B 'terribl':21B 'wound':38B"
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 34421,
+     "operations": [
+      {
+       "id": "52c71713-3ff4-494c-8ffb-60311f485ad9",
+       "type": "giveSpell",
+       "data": {
+        "type": "FOCUS",
+        "castingSource": "MAGUS",
+        "rank": 1,
+        "spellId": 5474
+       }
+      },
+      {
+       "id": "beb45746-6491-4526-8b2b-d2de054e9ec0",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "d8171fd4-f477-4c1b-be2b-0f1f03d5bb6d",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "7"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "5efeaaf8-7e92-489d-936b-eb2cb915f42c",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "MAGUS",
+           "rank": 2,
+           "spellId": 4601
+          }
+         },
+         {
+          "id": "1d270bf2-6c44-483d-8ae5-b75456d29e27",
+          "type": "injectText",
+          "data": {
+           "type": "spell",
+           "id": 4601,
+           "text": "**Studious Spells** When you cast a studious spell, you can use [Arcane Cascade](link_feat_25594) as a free action as your next action this turn."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "ea2242cc-43b5-41f1-9d7f-798cff521ca9",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "b29a1fdb-2a05-489d-a584-fd77e2a48dfd",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "11"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "b585709b-c55d-475e-89e3-2c86c6aaca2f",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "MAGUS",
+           "rank": 3,
+           "spellId": 4588
+          }
+         },
+         {
+          "id": "9bc8c15d-27af-491c-a0de-fef7ad020c21",
+          "type": "injectText",
+          "data": {
+           "type": "spell",
+           "id": 4588,
+           "text": "**Studious Spells** When you cast a studious spell, you can use [Arcane Cascade](link_feat_25594) as a free action as your next action this turn."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "524ee8ac-b145-41f6-8e08-3265d843090f",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "dc000a96-905f-4618-8e5c-70a5a121a5b5",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "13"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "c27f60cf-b441-443f-877a-56bc456def28",
+          "type": "giveSpell",
+          "data": {
+           "type": "NORMAL",
+           "castingSource": "MAGUS",
+           "rank": 4,
+           "spellId": 4773
+          }
+         },
+         {
+          "id": "3f127932-1ff6-4b84-985d-f3c7f0cbc54d",
+          "type": "injectText",
+          "data": {
+           "type": "spell",
+           "id": 4773,
+           "text": "**Studious Spells** When you cast a studious spell, you can use [Arcane Cascade](link_feat_25594) as a free action as your next action this turn."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "a08287e0-2939-4e83-82d2-956fb0e77619",
+       "type": "injectText",
+       "data": {
+        "type": "feat",
+        "id": 25594,
+        "text": "**Hybrid Study—Inexorable Iron** When you enter Arcane Cascade stance and at the start of each of your turns while you're in that stance, if you're wielding a melee weapon in two hands, you gain temporary Hit Points equal to half your level (minimum 1 temporary HP)."
+       }
+      },
+      {
+       "id": "158b940f-186b-40b7-a1e1-4cbbdb8efdfa",
+       "type": "injectText",
+       "data": {
+        "type": "mode",
+        "id": 30043,
+        "text": "**Hybrid Study—Inexorable Iron** When you enter Arcane Cascade stance and at the start of each of your turns while you're in that stance, if you're wielding a melee weapon in two hands, you gain temporary Hit Points equal to half your level (minimum 1 temporary HP)."
+       }
+      }
+     ],
+     "name": "Inexorable Iron Hybrid Study",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Once you begin along a path, nothing can stop you from reaching its end. You transform the mass of a weapon into an unstoppable force to augment your own striking power or keep you standing on the battlefield.\n\nWhen you enter [Arcane Cascade](link_feat_25594) stance and at the start of each of your turns while you're in that stance, if you're wielding a melee weapon in two hands, you gain temporary Hit Points equal to half your level (minimum 1 temporary HP).\n\n**Conflux Spell** [thunderous strike](link_spell_5474)\n\n**Studious Spell** 7th: [enlarge](link_spell_4601); 11th: [earthbind](link_spell_4588); 13th [planar tether](link_spell_4773)",
+     "special": "",
+     "type": "feat",
+     "meta_data": {},
+     "traits": [
+      3886
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 8762194108040402,
+     "availability": null,
+     "search_tsv": "'1':88B '11th':105B '13th':110B '25594':50B '4588':109B '4601':104B '4773':115B '5474':97B '7th':100B 'along':8B 'arcan':46B 'augment':31B 'battlefield':42B 'begin':7B 'cascad':47B 'conflux':91B 'earthbind':106B 'end':18B 'enlarg':101B 'enter':45B 'equal':82B 'feat':49B 'forc':29B 'gain':78B 'half':84B 'hand':76B 'hit':80B 'hp':90B 'hybrid':3A 'inexor':1A 'iron':2A 'keep':37B 'level':86B 'link':48B,95B,102B,107B,113B 'mass':22B 'mele':72B 'minimum':87B 'noth':11B 'path':10B 'planar':111B 'point':81B 'power':35B 're':63B,69B 'reach':16B 'spell':92B,96B,99B,103B,108B,114B 'stanc':51B,66B 'stand':39B 'start':55B 'stop':13B 'strike':34B,94B 'studi':4A 'studious':98B 'temporari':79B,89B 'tether':112B 'thunder':93B 'transform':20B 'turn':60B 'two':75B 'unstopp':28B 'weapon':25B,73B 'wield':70B"
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 25600,
+     "operations": [
+      {
+       "id": "d751ba53-1c33-4bc8-977a-80ba337d7647",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 25594
+       }
+      },
+      {
+       "id": "de3709af-c244-4753-bc93-3f38a9c0ba4d",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "mode",
+        "abilityBlockId": 30043
+       }
+      }
+     ],
+     "name": "Arcane Cascade",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You can enter a special stance to blend magic into your attacks and defend against spells.. You gain the [Arcane Cascade](link_feat_25594) activity.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 3193796567900729,
+     "availability": null,
+     "search_tsv": "'..':19B '25594':27B 'activ':28B 'arcan':1A,23B 'attack':14B 'blend':10B 'cascad':2A,24B 'defend':16B 'enter':5B 'feat':26B 'gain':21B 'link':25B 'magic':11B 'special':7B 'spell':18B 'stanc':8B"
+    },
+    {
+     "id": 25596,
+     "operations": [],
+     "name": "Conflux Spells",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You learn a conflux spell from your hybrid study, and you can cast additional conflux spells by selecting certain feats. Conflux spells are magus-specific spells created for combat and are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the [Refocus](link_action_19754) activity to both study your spellbook and perform a physical regimen.\n\nFocus spells are automatically heightened to half your level rounded up, much like [cantrips](link_trait_1858). Focus spells don’t require spell slots, and you can’t cast them using spell slots. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but it can never be more than 3 points",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=74",
+       "book": "Impossible Magic",
+       "page": "9"
+      }
+     },
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 5337290211383969,
+     "availability": null,
+     "search_tsv": "'1':42B,58B,74B '10':79B '1858':114B '19754':86B '3':164B 'action':85B 'activ':87B 'addit':16B 'automat':101B 'cantrip':111B 'cast':15B,46B,126B 'certain':21B,131B 'combat':32B 'conflux':1A,6B,17B,23B 'cost':41B 'creat':30B 'daili':68B 'equal':148B 'feat':22B,132B 'focus':38B,43B,48B,55B,59B,64B,75B,98B,115B,136B,140B,143B,153B 'give':133B 'half':104B 'heighten':102B 'hold':146B 'hybrid':10B 'learn':4B 'level':106B 'like':110B 'link':84B,112B 'magus':27B 'magus-specif':26B 'maximum':139B 'minut':80B 'much':109B 'never':160B 'number':151B 'perform':94B 'physic':96B 'point':44B,60B,76B,141B,165B 'pool':56B,65B,144B 'prepar':69B 'refil':62B 'refocus':83B 'regain':73B 'regimen':97B 'requir':119B 'round':107B 'select':20B 'slot':121B,130B 'specif':28B 'spell':2A,7B,18B,24B,29B,39B,49B,99B,116B,120B,129B,137B,154B 'spellbook':92B 'spend':78B 'start':52B 'studi':11B,90B 'trait':113B 'type':36B 'use':81B,128B"
+    },
+    {
+     "id": 25611,
+     "operations": [
+      {
+       "id": "8d4f4c32-e1b0-4d90-be9e-2ef7ec7d4905",
+       "type": "select",
+       "data": {
+        "title": "Select a Hybrid Study",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "ff7a1fcf-eec7-425e-be36-d07b3119a3af",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Magus Hybrid Study"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Hybrid Study",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your extensive physical training and carefully chosen magic combine to form a unique and dangerous fighting style that's more than the sum of its parts. You choose one field of hybrid study to represent your particular combination of skills. Your hybrid study gives you a special ability, usually tied to [Spellstrike](link_class-feature_25599) or [Arcane Cascade](link_class-feature_25600), and it determines your initial [conflux spell](link_class-feature_25596). Your hybrid study will also grant you the listed [studious spells](link_class-feature_25614), starting when you gain that class feature at 7th level.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=74",
+       "book": "Impossible Magic",
+       "page": "9"
+      }
+     },
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 2120831455543577,
+     "availability": null,
+     "search_tsv": "'25596':79B '25599':59B '25600':67B '25614':95B '7th':104B 'abil':50B 'also':84B 'arcan':61B 'care':8B 'cascad':62B 'choos':30B 'chosen':9B 'class':57B,65B,77B,93B,101B 'class-featur':56B,64B,76B,92B 'combin':11B,40B 'conflux':73B 'danger':17B 'determin':70B 'extens':4B 'featur':58B,66B,78B,94B,102B 'field':32B 'fight':18B 'form':13B 'gain':99B 'give':46B 'grant':85B 'hybrid':1A,34B,44B,81B 'initi':72B 'level':105B 'link':55B,63B,75B,91B 'list':88B 'magic':10B 'one':31B 'part':28B 'particular':39B 'physic':5B 'repres':37B 'skill':42B 'special':49B 'spell':74B,90B 'spellstrik':54B 'start':96B 'studi':2A,35B,45B,82B 'studious':89B 'style':19B 'sum':25B 'tie':52B 'train':6B 'uniqu':15B 'usual':51B"
+    },
+    {
+     "id": 25597,
+     "operations": [
+      {
+       "id": "86d20dd9-60d0-4c40-b459-cc36e44ef951",
+       "type": "adjValue",
+       "data": {
+        "variable": "PRIMARY_SHEET_TABS",
+        "value": "spells"
+       }
+      },
+      {
+       "id": "b2c2a8dc-ddf1-4bfc-b212-1bd6279c2a03",
+       "type": "defineCastingSource",
+       "data": {
+        "variable": "CASTING_SOURCES",
+        "value": "MAGUS:::PREPARED-LIST:::ARCANE:::ATTRIBUTE_INT"
+       }
+      },
+      {
+       "id": "625e3158-feba-422b-a59e-82e4b13201c9",
+       "type": "giveItem",
+       "data": {
+        "itemId": 7799
+       }
+      },
+      {
+       "id": "15d3eb4d-c345-4077-9ce3-0645d0129535",
+       "type": "giveSpellSlot",
+       "data": {
+        "castingSource": "MAGUS",
+        "slots": [
+         {
+          "lvl": 1,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 2,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 3,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 4,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 5,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 6,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 7,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 8,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 9,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 10,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 11,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 12,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 13,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 14,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 15,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 16,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 17,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 18,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 19,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 20,
+          "rank": 0,
+          "amt": 5
+         },
+         {
+          "lvl": 1,
+          "rank": 1,
+          "amt": 1
+         },
+         {
+          "lvl": 2,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 3,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 4,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 3,
+          "rank": 2,
+          "amt": 1
+         },
+         {
+          "lvl": 4,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 6,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 3,
+          "amt": 1
+         },
+         {
+          "lvl": 6,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 4,
+          "amt": 1
+         },
+         {
+          "lvl": 8,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 5,
+          "amt": 1
+         },
+         {
+          "lvl": 10,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 6,
+          "amt": 1
+         },
+         {
+          "lvl": 12,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 7,
+          "amt": 1
+         },
+         {
+          "lvl": 14,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 8,
+          "amt": 1
+         },
+         {
+          "lvl": 16,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 9,
+          "amt": 1
+         },
+         {
+          "lvl": 19,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 9,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 8,
+          "amt": 2
+         },
+         {
+          "lvl": 5,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 6,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 1,
+          "rank": 2,
+          "amt": null
+         },
+         {
+          "lvl": 20,
+          "rank": 1,
+          "amt": 2
+         },
+         {
+          "lvl": 7,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 8,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 2,
+          "amt": 2
+         },
+         {
+          "lvl": 9,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 10,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 3,
+          "amt": 2
+         },
+         {
+          "lvl": 11,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 12,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 4,
+          "amt": 2
+         },
+         {
+          "lvl": 13,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 14,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 5,
+          "amt": 2
+         },
+         {
+          "lvl": 15,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 16,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 6,
+          "amt": 2
+         },
+         {
+          "lvl": 17,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 18,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 19,
+          "rank": 7,
+          "amt": 2
+         },
+         {
+          "lvl": 20,
+          "rank": 7,
+          "amt": 2
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Magus Spellcasting",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You study spells so you can combine them with your attacks or solve problems that strength of arms alone can’t handle. You are a spellcaster, and you can cast spells of the arcane tradition using the [Cast a Spell](link_action_19611) activity. As a magus, when you cast spells, you might draw sigils with your weapon or a free hand and shout magical words of power as battle cries.\n\nAt 1st level, you can prepare one 1st-rank spell and five [cantrips](link_trait_1858) each morning from the spells in your spellbook (see below). Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare is called your spell slots.\n\nAs you increase in level as a magus, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in the Magus Spells per Day table.\n\nSome of your spells require you to attempt a spell attack to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Your spell attack modifier and spell DC are calculated using your Intelligence modifier.\n\n#### Heightening Spells\n\nWhen you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell’s rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.\n\n#### Cantrips\n\nSome of your spells are cantrips. A [cantrip](link_trait_1858) is a special type of spell that doesn’t use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up— this is usually equal to the highest rank of magus spell slot you have. For example, as a 1st-level magus, your cantrips are 1st-rank spells, and as a 5th-level magus, your cantrips are 3rd-rank spells.\n\n#### Spellbook\n\nEvery arcane spell has a written version, which you record in your personalized book of spells. You start with a [spellbook](link_item_7799) worth 10 sp or less, which you receive for free and must study each day to prepare your spells. Your spellbook’s form and name are up to you. It might be anything from a sturdy book with a secure latch entitled _Theses on the Stratagems of Supernatural Warfare_ to a tattered collection of training pamphlets with your name scrawled on the cover.\n\nThe spellbook contains your choice of eight arcane cantrips and five 1st-rank arcane spells. You choose these from the common spells on the arcane spell list or from other arcane spells you gain access to.\n\nEach time you gain a level, you add two arcane spells to your spellbook, of any spell rank for which you have spell slots, chosen from common spells of your tradition or others you gain access to. You can also add spells to your spellbook with the [Learn a Spell](link_action_19736) activity.\n\nIf you have a spellbook from multiple sources (such as being a magus with the [Wizard Dedication](link_feat_20717) feat), you can use the same spellbook for all your spells.\n\n#### Magus Spells per Day\n\n| Lvl | Can. | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |\n\n| --- | ---- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n\n| 1 | 5 | 1 | — | — | — | — | — | — | — | — |\n\n| 2 | 5 | 2 | — | — | — | — | — | — | — | — |\n\n| 3 | 5 | 2 | 1 | — | — | — | — | — | — | — |\n\n| 4 | 5 | 2 | 2 | — | — | — | — | — | — | — |\n\n| 5 | 5 | 2 | 2 | 1 | — | — | — | — | — | — |\n\n| 6 | 5 | 2 | 2 | 2 | — | — | — | — | — | — |\n\n| 7 | 5 | 2 | 2 | 2 | 1 | — | — | — | — | — |\n\n| 8 | 5 | 2 | 2 | 2 | 2 | — | — | — | — | — |\n\n| 9 | 5 | 2 | 2 | 2 | 2 | 1 | — | — | — | — |\n\n| 10 | 5 | 2 | 2 | 2 | 2 | 2 | — | — | — | — |\n\n| 11 | 5 | 2 | 2 | 2 | 2 | 2 | 1 | — | — | — |\n\n| 12 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | — | — | — |\n\n| 13 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | — | — |\n\n| 14 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | — | — |\n\n| 15 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | — |\n\n| 16 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | — |\n\n| 17 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |\n\n| 18 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |\n\n| 19 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |\n\n| 20 | 5 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=74",
+       "book": "Impossible Magic",
+       "page": "9"
+      }
+     },
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 8999065336904780,
+     "availability": null,
+     "search_tsv": "'1':579B,581B,588B,597B,608B,621B,636B,653B,672B,693B '10':380B,622B '11':629B '12':637B '13':645B '14':654B '15':663B '16':673B '17':683B '18':694B '1858':90B,273B '19':705B '19611':45B '19736':531B '1st':75B,82B,330B,337B,454B,570B '1st-level':329B '1st-rank':81B,336B,453B '2':582B,584B,587B,591B,592B,595B,596B,600B,601B,602B,605B,606B,607B,611B,612B,613B,614B,617B,618B,619B,620B,624B,625B,626B,627B,628B,631B,632B,633B,634B,635B,639B,640B,641B,642B,643B,644B,647B,648B,649B,650B,651B,652B,656B,657B,658B,659B,660B,661B,662B,665B,666B,667B,668B,669B,670B,671B,675B,676B,677B,678B,679B,680B,681B,682B,685B,686B,687B,688B,689B,690B,691B,692B,696B,697B,698B,699B,700B,701B,702B,703B,704B,707B,708B,709B,710B,711B,712B,713B,714B,715B,718B,719B,720B,721B,722B,723B,724B,725B,726B '20':716B '20717':552B '2nd':220B,571B '3':585B '3rd':351B,572B '3rd-rank':350B '4':589B '4th':573B '5':580B,583B,586B,590B,593B,594B,599B,604B,610B,616B,623B,630B,638B,646B,655B,664B,674B,684B,695B,706B,717B '5th':344B,574B '5th-level':343B '6':598B '6th':575B '7':603B '7799':378B '7th':576B '8':609B '8th':577B '9':615B '9th':578B 'access':477B,514B 'action':44B,530B 'activ':46B,532B 'add':486B,519B 'alon':21B 'also':518B 'alway':302B 'anyth':411B 'arcan':36B,356B,449B,456B,467B,473B,488B 'arm':20B 'attack':13B,177B,201B 'attempt':174B,195B 'automat':303B 'avail':104B 'battl':72B 'book':368B,415B 'calcul':207B 'call':126B 'cantrip':87B,262B,268B,270B,290B,300B,334B,348B,450B 'cast':32B,40B,52B,109B,157B,288B 'certain':260B 'choic':446B 'choos':459B 'chosen':503B 'collect':431B 'combin':9B 'common':463B,505B 'contain':444B 'cover':441B 'cri':73B 'day':146B,165B,298B,393B,567B 'dc':192B,205B 'dedic':549B 'doesn':281B 'draw':56B 'effect':181B 'eight':448B 'enemi':187B 'entitl':420B 'equal':314B 'everi':355B 'exampl':326B 'feat':551B,553B 'fill':226B 'five':86B,452B 'form':401B 'free':63B,388B 'gain':476B,482B,513B 'get':216B 'half':306B 'hand':64B 'handl':24B 'heighten':212B,243B,258B,304B 'higher':223B 'highest':151B,317B 'improv':254B 'increas':132B,147B,238B 'intellig':210B 'item':377B 'latch':419B 'learn':526B 'less':383B 'level':76B,134B,308B,331B,345B,484B 'link':43B,88B,271B,376B,529B,550B 'list':469B 'lower':234B 'lower-rank':233B 'lvl':568B 'magic':67B 'magus':1A,49B,137B,162B,320B,332B,346B,545B,564B 'mani':250B 'match':246B 'might':55B,409B 'modifi':202B,211B 'morn':92B 'multipl':539B 'must':390B 'name':403B,437B 'number':119B,139B,294B 'one':80B 'other':511B 'pamphlet':434B 'per':164B,297B,566B 'person':367B 'power':70B 'prepar':79B,101B,114B,124B,144B,395B 'problem':16B 'rank':83B,152B,221B,235B,242B,261B,318B,338B,352B,455B,496B 'receiv':386B 'record':364B 'remain':103B 'requir':171B 'roll':188B 'round':309B 'save':197B 'scrawl':438B 'secur':418B 'see':99B,179B 'shout':66B 'shown':159B 'sigil':57B 'slot':129B,218B,228B,249B,285B,322B,502B 'solv':15B 'sourc':540B 'sp':381B 'special':276B 'specif':253B 'spell':5B,33B,42B,53B,84B,95B,102B,116B,121B,128B,141B,154B,163B,170B,176B,191B,200B,204B,213B,217B,236B,240B,248B,251B,266B,279B,284B,321B,339B,353B,357B,370B,397B,457B,464B,468B,474B,489B,495B,501B,506B,520B,528B,563B,565B 'spellbook':98B,354B,375B,399B,443B,492B,523B,537B,559B 'spellcast':2A,28B 'start':372B 'stratagem':424B 'strength':18B 'stronger':230B 'studi':4B,391B 'sturdi':414B 'supernatur':426B 'tabl':166B 'tatter':430B 'these':421B 'throw':198B 'time':296B,480B 'tradit':37B,509B 'train':433B 'trait':89B,272B 'two':487B 'type':277B 'typic':193B 'use':38B,208B,283B,556B 'usual':313B 'version':231B,361B 'warfar':427B 'weapon':60B 'wizard':548B 'word':68B 'worth':379B 'written':360B"
+    },
+    {
+     "id": 25599,
+     "operations": [
+      {
+       "id": "b3729d7b-88b0-46bc-a234-bee831dbcf3e",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 25595
+       }
+      }
+     ],
+     "name": "Spellstrike",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You’ve learned the fundamental magus technique that lets you combine magical and physical attacks together. You gain the [Spellstrike](link_feat_25595) activity.\n\n#### Spellstrike Specifics\n\nThough the base [Spellstrike](link_feat_25595) rules cover most spells, various modifications apply to more complicated spells when loaded into your fist, blade, or other attack.\n\n**One Target:** The spell targets only the target of your [Strike](link_action_19856), even if it normally allows more targets. This includes area spells, against which only the target attempts a saving throw. Any ongoing effects of the area, such as the difficult terrain from [scatter scree](link_spell_6765), affect only the target’s space. Some feats let you affect more creatures.\n\n**Reach:** The coupled spell affects the target using the reach of the weapon or unarmed attack you use for your [Spellstrike](link_feat_25595). For instance, [gouging claw](link_spell_4645) would affect a creature beyond the reach of your hand if you used a weapon with reach, and [frostbite](link_spell_4636) would affect only a creature in your weapon’s reach, even though the spell’s range is longer.\n\n**Ancillary Effects:** Your spell still has any non-targeted effects that might affect creatures other than the target, as well as any ongoing effects starting from the moment you hit with the [Strike](link_action_19856). For example, [scatter scree](link_spell_6765) would still create difficult terrain in the target’s space (as mentioned above), and [tangle vine's](link_spell_4888) circumstance penalty would last for its normal duration. The spell takes effect after the [Strike](link_action_19856) deals damage; if the [Strike](link_action_19856) has other special effects, the GM determines whether they happen before or after the spell.\n\n**Invalid or Immune Target:** If the target you hit wouldn’t be a valid target for the spell, the spell is still expended but doesn’t affect the target. If the target is immune to your attack but not the spell, it can still be affected by the spell.\n\n**Variable Actions:** Some spells have different effects based on the number of actions you spend to cast them. You choose whether to use the effects of the 1- or 2-action version of the spell when you use [Spellstrike](link_feat_25595). A spell has to take exactly 1 or 2 actions; you can't use [Spellstrike](link_feat_25595) with a spell that takes a free action, reaction, or 3 or more actions.\n\n**Spellshape:** Even if you gain a [spellshape](link_trait_1465) action from outside the magus class, such as from a [multiclass](link_trait_1446) feat or an item, you typically can’t use [spellshape](link_trait_1465) with [Spellstrike](link_feat_25595). [Spellshape](link_trait_1465) actions require the next action you take to be [Cast a Spell](link_action_19611), and [Spellstrike](link_feat_25595) is a combined activity that doesn’t qualify.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      2940
+     ],
+     "content_source_id": 842,
+     "version": null,
+     "uuid": 2177035008179576,
+     "availability": null,
+     "search_tsv": "'1':371B,392B '1446':441B '1465':427B,454B,463B '19611':478B '19856':68B,226B,271B,279B '2':373B,394B '25595':24B,34B,142B,385B,403B,459B,483B '3':414B '4636':171B '4645':149B '4888':253B '6765':105B,233B 'action':67B,225B,270B,278B,345B,356B,374B,395B,411B,417B,428B,464B,468B,477B 'activ':25B,487B 'affect':106B,116B,123B,151B,173B,203B,321B,340B 'allow':73B 'ancillari':190B 'appli':41B 'area':78B,94B 'attack':16B,54B,134B,331B 'attempt':85B 'base':30B,351B 'beyond':154B 'blade':51B 'cast':360B,473B 'choos':363B 'circumst':254B 'class':433B 'claw':146B 'combin':12B,486B 'complic':44B 'coupl':121B 'cover':36B 'creat':236B 'creatur':118B,153B,176B,204B 'damag':273B 'deal':272B 'determin':286B 'differ':349B 'difficult':98B,237B 'doesn':319B,489B 'durat':261B 'effect':91B,191B,200B,214B,265B,283B,350B,368B 'even':69B,182B,419B 'exact':391B 'exampl':228B 'expend':317B 'feat':23B,33B,113B,141B,384B,402B,442B,458B,482B 'fist':50B 'free':410B 'frostbit':168B 'fundament':6B 'gain':19B,422B 'gm':285B 'goug':145B 'hand':159B 'happen':289B 'hit':220B,303B 'immun':297B,328B 'includ':77B 'instanc':144B 'invalid':295B 'item':445B 'last':257B 'learn':4B 'let':10B,114B 'link':22B,32B,66B,103B,140B,147B,169B,224B,231B,251B,269B,277B,383B,401B,425B,439B,452B,457B,461B,476B,481B 'load':47B 'longer':189B 'magic':13B 'magus':7B,432B 'mention':245B 'might':202B 'modif':40B 'moment':218B 'multiclass':438B 'next':467B 'non':198B 'non-target':197B 'normal':72B,260B 'number':354B 'one':55B 'ongo':90B,213B 'outsid':430B 'penalti':255B 'physic':15B 'qualifi':491B 'rang':187B 'reach':119B,128B,156B,166B,181B 'reaction':412B 'requir':465B 'rule':35B 'save':87B 'scatter':101B,229B 'scree':102B,230B 'space':111B,243B 'special':282B 'specif':27B 'spell':38B,45B,58B,79B,104B,122B,148B,170B,185B,193B,232B,252B,263B,294B,312B,314B,335B,343B,347B,378B,387B,406B,475B 'spellshap':418B,424B,451B,460B 'spellstrik':1A,21B,26B,31B,139B,382B,400B,456B,480B 'spend':358B 'start':215B 'still':194B,235B,316B,338B 'strike':65B,223B,268B,276B 'take':264B,390B,408B,470B 'tangl':248B 'target':56B,59B,62B,75B,84B,109B,125B,199B,208B,241B,298B,301B,309B,323B,326B 'techniqu':8B 'terrain':99B,238B 'though':28B,183B 'throw':88B 'togeth':17B 'trait':426B,440B,453B,462B 'typic':447B 'unarm':133B 'use':126B,136B,162B,366B,381B,399B,450B 'valid':308B 'variabl':344B 'various':39B 've':3B 'version':375B 'vine':249B 'weapon':131B,164B,179B 'well':210B 'whether':287B,364B 'would':150B,172B,234B,256B 'wouldn':304B"
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 20741,
+     "operations": [
+      {
+       "id": "365bb81e-13a9-43aa-be7a-3bf0fff597cc",
+       "type": "setValue",
+       "data": {
+        "variable": "MAX_HEALTH_ANCESTRY",
+        "value": 12
+       }
+      },
+      {
+       "id": "7cd50b8e-aea9-4527-b8c4-bea11f219f4f",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20051
+       }
+      }
+     ],
+     "name": "Hold-Scarred Orc",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You are part of an orc community that participates in ritual scarification or tattooing. The marks on your skin show your exceptional hardiness and vitality. You gain 12 Hit Points from your ancestry instead of 10. You also gain the [Diehard](link_feat_20051) feat.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=276",
+       "book": "Player Core",
+       "page": "71"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "ActiveEffectLike",
+         "mode": "override",
+         "path": "system.attributes.ancestryhp",
+         "value": 12
+        },
+        {
+         "key": "GrantItem",
+         "uuid": "Compendium.pf2e.feats-srd.Item.Diehard"
+        }
+       ]
+      }
+     },
+     "traits": [
+      1461
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 7738511746603948,
+     "availability": null,
+     "search_tsv": "'10':40B '12':32B '20051':48B 'also':42B 'ancestri':37B 'communiti':11B 'diehard':45B 'except':26B 'feat':47B,49B 'gain':31B,43B 'hardi':27B 'hit':33B 'hold':2A 'hold-scar':1A 'instead':38B 'link':46B 'mark':20B 'orc':4A,10B 'part':7B 'particip':13B 'point':34B 'ritual':15B 'scar':3A 'scarif':16B 'show':24B 'skin':23B 'tattoo':18B 'vital':29B"
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759,
+    "search_tsv": "'1436':12B 'act':6B 'arm':20B 'creatur':3B 'human':9B 'humanoid':1A,2B 'leg':23B 'like':8B 'link':10B 'much':7B 'reason':4B 'stand':15B 'trait':11B 'two':19B,22B 'typic':14B 'upright':16B"
+   },
+   {
+    "id": 1461,
+    "name": "Orc",
+    "description": "This indicates content from the orc ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=666",
+      "book": "Player Core",
+      "page": "459"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 1,
+    "uuid": 5446207040485289,
+    "search_tsv": "'ancestri':8B 'content':4B 'indic':3B 'orc':1A,7B"
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "ORCISH",
+   "GOBLIN"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null,
+      "search_tsv": "'4552':40B '4th':35B '4th-rank':34B 'area':11B 'black':22B 'block':42B 'creatur':3B 'dark':13B,30B,37B 'darkvis':1A,5B,44B 'dim':15B 'form':27B 'light':16B 'link':38B 'magic':29B 'normal':43B 'perfect':8B 'rank':36B 'see':7B 'spell':39B,41B 'though':17B 'vision':19B 'well':9B 'white':24B"
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null,
+      "search_tsv": "'19845':52B 'abil':5B 'action':51B,54B 'basic':53B 'case':43B 'creatur':20B,58B 'detect':10B,56B 'distort':33B 'ear':18B 'environ':31B 'hear':1A,2B 'link':50B 'might':21B 'noisi':39B 'organ':14B 'perceiv':7B 'room':40B 'seek':49B 'sens':35B 'sound':8B 'undetect':23B 'use':47B 'vibrat':11B"
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    }
+   ],
+   "vague": [
+    {
+     "sense": {
+      "id": 21082,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_VAGUE",
+         "value": "smell"
+        }
+       }
+      ],
+      "name": "Smell",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Smell allows you to detect and identify chemical substances in your environment through your [olfactory](link_trait_2131) system. This involves the detection of odor molecules by receptor cells in the nose.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 5653374427219146,
+      "availability": null,
+      "search_tsv": "'2131':19B 'allow':3B 'cell':30B 'chemic':9B 'detect':6B,24B 'environ':13B 'identifi':8B 'involv':22B 'link':17B 'molecul':27B 'nose':33B 'odor':26B 'olfactori':16B 'receptor':29B 'smell':1A,2B 'substanc':10B 'system':20B 'trait':18B"
+     },
+     "senseName": "Smell",
+     "range": "",
+     "type": "vague"
+    }
+   ]
+  },
+  "weapons": [],
+  "inventory_flat": [
+   {
+    "id": "1a809fe2-b964-4be4-91a6-104bd0159a52",
+    "item": {
+     "id": 7090,
+     "name": "Longsword",
+     "bulk": "1",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "Longswords can be one-edged or two-edged swords. Their blades are heavy and they're between 3 and 4 feet in length.",
+     "group": "WEAPON",
+     "hands": "1",
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "",
+     "meta_data": {
+      "hp": 20,
+      "bulk": {},
+      "group": "sword",
+      "range": null,
+      "runes": {
+       "potency": 0,
+       "property": [],
+       "striking": 0
+      },
+      "damage": {
+       "die": "d8",
+       "dice": 1,
+       "extra": "",
+       "damageType": "slashing"
+      },
+      "hp_max": 20,
+      "reload": "",
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=386",
+       "book": "Player Core",
+       "page": "278"
+      },
+      "charges": {},
+      "foundry": {
+       "bonus": 0,
+       "items": [],
+       "rules": [],
+       "bonus_damage": 0,
+       "container_id": null,
+       "splash_damage": 0
+      },
+      "category": "martial",
+      "hardness": 5,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "base_item": "longsword",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "broken_threshold": 10
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 4855047718232654,
+     "price": {
+      "gp": 1
+     },
+     "traits": [
+      1854
+     ],
+     "availability": null,
+     "search_tsv": "'3':21B '4':23B 'blade':14B 'edg':7B,11B 'feet':24B 'heavi':16B 'length':26B 'longsword':1A,2B 'one':6B 'one-edg':5B 're':19B 'sword':12B 'two':10B 'two-edg':9B"
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   }
+  ],
+  "total_bulk": "1",
+  "spell_raw_data": {
+   "slots": [
+    {
+     "id": "CHARACTER-spell-slot-0",
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4831
+    },
+    {
+     "id": "CHARACTER-spell-slot-1",
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4592
+    },
+    {
+     "id": "CHARACTER-spell-slot-2",
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4636
+    },
+    {
+     "id": "CHARACTER-spell-slot-3",
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4645
+    },
+    {
+     "id": "CHARACTER-spell-slot-4",
+     "rank": 0,
+     "source": "MAGUS",
+     "spell_id": 4562
+    },
+    {
+     "id": "CHARACTER-spell-slot-5",
+     "rank": 1,
+     "source": "MAGUS",
+     "spell_id": 4899
+    }
+   ],
+   "list": [
+    {
+     "spell_id": 4831,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4592,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4636,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4645,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4562,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4699,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4674,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4893,
+     "rank": 0,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4630,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4734,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4899,
+     "rank": 1,
+     "source": "MAGUS"
+    },
+    {
+     "spell_id": 4423,
+     "rank": 1,
+     "source": "MAGUS"
+    }
+   ],
+   "focus": [
+    {
+     "spell_id": 5474,
+     "source": "MAGUS",
+     "rank": 1
+    }
+   ],
+   "innate": [],
+   "sources": [
+    {
+     "name": "MAGUS",
+     "type": "PREPARED-LIST",
+     "tradition": "ARCANE",
+     "attribute": "ATTRIBUTE_INT"
+    }
+   ]
+  },
+  "spell_sources": [
+   {
+    "source": {
+     "name": "MAGUS",
+     "type": "PREPARED-LIST",
+     "tradition": "ARCANE",
+     "attribute": "ATTRIBUTE_INT"
+    },
+    "stats": {
+     "spell_attack": {
+      "total": [
+       4,
+       -1,
+       -6
+      ],
+      "parts": {},
+      "conditionals": []
+     },
+     "spell_dc": {
+      "total": 14,
+      "parts": {}
+     }
+    }
+   }
+  ],
+  "spell_slots": [
+   {
+    "id": "CHARACTER-spell-slot-0",
+    "rank": 0,
+    "source": "MAGUS",
+    "spell_id": 4831,
+    "spell": {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-1",
+    "rank": 0,
+    "source": "MAGUS",
+    "spell_id": 4592,
+    "spell": {
+     "id": 4592,
+     "name": "Electric Arc",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1576,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 or 2 creatures",
+     "duration": "",
+     "description": "An arc of lightning leaps from one target to another. Each target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) electricity damage with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1509",
+       "book": "Player Core",
+       "page": "328"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2461892246724637,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':19B '2d4':16B 'anoth':12B 'arc':2A,4B 'basic':25B 'ceil':17B 'd4':20B 'damag':22B 'electr':1A,21B 'leap':7B 'level/2':18B 'lightn':6B 'one':9B 'reflex':26B 'save':27B 'take':15B 'target':10B,14B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-2",
+    "rank": 0,
+    "source": "MAGUS",
+    "spell_id": 4636,
+    "spell": {
+     "id": 4636,
+     "name": "Frostbite",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1519,
+      1432,
+      1433
+     ],
+     "defense": "basic Fortitude",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "An orb of biting cold coalesces around your target, freezing its body. The target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) [cold](link_trait_1519) damage with a basic Fortitude save. On a critical failure, the target also gains weakness 1 (⬆️{{ceil(level/2)}}) to bludgeoning until the start of your next turn.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1539",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6666610303869653,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4 and the weakness on a critical failure increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "3bsJUDEgedKhPx6T": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':20B '1':41B '1519':25B '2d4':17B 'also':38B 'around':8B 'basic':29B 'bite':5B 'bludgeon':45B 'bodi':13B 'ceil':18B,42B 'coalesc':7B 'cold':6B,22B 'critic':34B 'd4':21B 'damag':26B 'failur':35B 'fortitud':30B 'freez':11B 'frostbit':1A 'gain':39B 'level/2':19B,43B 'link':23B 'next':51B 'orb':3B 'save':31B 'start':48B 'take':16B 'target':10B,15B,37B 'trait':24B 'turn':52B 'weak':40B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-3",
+    "rank": 0,
+    "source": "MAGUS",
+    "spell_id": 4645,
+    "spell": {
+     "id": 4645,
+     "name": "Gouging Claw",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433,
+      1456
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "touch",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You temporarily morph your limb into a clawed appendage. Make a melee spell attack roll against your target's AC. If you hit, you deal your choice of 2d6 (⬆️{{ceil(level/2)+1}}d6) slashing damage or 2d6 (⬆️{{ceil(level/2)+1}}d6) piercing damage, plus 2 (⬆️{{ceil(level/2)+1}}) persistent bleed damage. On a critical success, you deal double damage and double bleed damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1546",
+       "book": "Player Core",
+       "page": "333"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7936654456260456,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6 and the persistent bleed damage increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6",
+        "3Pz4NTLXD2rzKgf4": "1"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':34B,42B,50B '2':47B '2d6':31B,39B 'ac':22B 'appendag':11B 'attack':16B 'bleed':52B,64B 'ceil':32B,40B,48B 'choic':29B 'claw':2A,10B 'critic':56B 'd6':35B,43B 'damag':37B,45B,53B,61B,65B 'deal':27B,59B 'doubl':60B,63B 'goug':1A 'hit':25B 'level/2':33B,41B,49B 'limb':7B 'make':12B 'mele':14B 'morph':5B 'persist':51B 'pierc':44B 'plus':46B 'roll':17B 'slash':36B 'spell':15B 'success':57B 'target':20B 'temporarili':4B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-4",
+    "rank": 0,
+    "source": "MAGUS",
+    "spell_id": 4562,
+    "spell": {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B"
+    }
+   },
+   {
+    "id": "CHARACTER-spell-slot-5",
+    "rank": 1,
+    "source": "MAGUS",
+    "spell_id": 4899,
+    "spell": {
+     "id": 4899,
+     "name": "Thunderstrike",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1576,
+      1433,
+      1484
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You call down a tendril of lightning that cracks with thunder, dealing 1d12 electricity damage and 1d4 sonic damage to the target with a basic Reflex save. A target wearing metal armor or made of metal takes a –1 circumstance bonus to its save, and if damaged by the spell is clumsy 1 for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1721",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6433287415811806,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d12 electricity and 1d4 sonic."
+       }
+      ],
+      "data": {
+       "damage": {
+        "6aFqAhfOSz7ukuwr": "1d12",
+        "K00cW8XZuHvutOhE": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':40B,54B,56B '1d12':14B '1d4':18B 'armor':33B 'basic':26B 'bonus':42B 'call':3B 'circumst':41B 'clumsi':53B 'crack':10B 'damag':16B,20B,48B 'deal':13B 'electr':15B 'lightn':8B 'made':35B 'metal':32B,37B 'reflex':27B 'round':57B 'save':28B,45B 'sonic':19B 'spell':51B 'take':38B 'target':23B,30B 'tendril':6B 'thunder':12B 'thunderstrik':1A 'wear':31B"
+    }
+   }
+  ],
+  "spells": {
+   "all": [
+    {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4592,
+     "name": "Electric Arc",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1576,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 or 2 creatures",
+     "duration": "",
+     "description": "An arc of lightning leaps from one target to another. Each target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) electricity damage with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1509",
+       "book": "Player Core",
+       "page": "328"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2461892246724637,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':19B '2d4':16B 'anoth':12B 'arc':2A,4B 'basic':25B 'ceil':17B 'd4':20B 'damag':22B 'electr':1A,21B 'leap':7B 'level/2':18B 'lightn':6B 'one':9B 'reflex':26B 'save':27B 'take':15B 'target':10B,14B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4636,
+     "name": "Frostbite",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1519,
+      1432,
+      1433
+     ],
+     "defense": "basic Fortitude",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "An orb of biting cold coalesces around your target, freezing its body. The target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) [cold](link_trait_1519) damage with a basic Fortitude save. On a critical failure, the target also gains weakness 1 (⬆️{{ceil(level/2)}}) to bludgeoning until the start of your next turn.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1539",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6666610303869653,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4 and the weakness on a critical failure increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "3bsJUDEgedKhPx6T": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':20B '1':41B '1519':25B '2d4':17B 'also':38B 'around':8B 'basic':29B 'bite':5B 'bludgeon':45B 'bodi':13B 'ceil':18B,42B 'coalesc':7B 'cold':6B,22B 'critic':34B 'd4':21B 'damag':26B 'failur':35B 'fortitud':30B 'freez':11B 'frostbit':1A 'gain':39B 'level/2':19B,43B 'link':23B 'next':51B 'orb':3B 'save':31B 'start':48B 'take':16B 'target':10B,15B,37B 'trait':24B 'turn':52B 'weak':40B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4645,
+     "name": "Gouging Claw",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433,
+      1456
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "touch",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You temporarily morph your limb into a clawed appendage. Make a melee spell attack roll against your target's AC. If you hit, you deal your choice of 2d6 (⬆️{{ceil(level/2)+1}}d6) slashing damage or 2d6 (⬆️{{ceil(level/2)+1}}d6) piercing damage, plus 2 (⬆️{{ceil(level/2)+1}}) persistent bleed damage. On a critical success, you deal double damage and double bleed damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1546",
+       "book": "Player Core",
+       "page": "333"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7936654456260456,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6 and the persistent bleed damage increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6",
+        "3Pz4NTLXD2rzKgf4": "1"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':34B,42B,50B '2':47B '2d6':31B,39B 'ac':22B 'appendag':11B 'attack':16B 'bleed':52B,64B 'ceil':32B,40B,48B 'choic':29B 'claw':2A,10B 'critic':56B 'd6':35B,43B 'damag':37B,45B,53B,61B,65B 'deal':27B,59B 'doubl':60B,63B 'goug':1A 'hit':25B 'level/2':33B,41B,49B 'limb':7B 'make':12B 'mele':14B 'morph':5B 'persist':51B 'pierc':44B 'plus':46B 'roll':17B 'slash':36B 'spell':15B 'success':57B 'target':20B 'temporarili':4B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4699,
+     "name": "Light",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1517,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "",
+     "duration": "until your next daily preparations",
+     "description": "You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can [Sustain](link_action_19858) the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.\n\nYou can [Dismiss](link_action_19627) the spell. If you [Cast the Spell](link_action_19611) while you already have four light spells active, you must choose one of the existing spells to end.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1585",
+       "book": "Player Core",
+       "page": "340"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2956398977648258,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "The orb sheds light in a 60-foot radius (and dim light for the next 60 feet)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'19611':106B '19627':96B '19858':66B '20':14B,23B '60':75B 'action':65B,95B,105B 'activ':114B 'alreadi':109B 'attach':45B,79B 'bright':10B 'cast':101B 'caus':51B 'choos':29B,117B 'color':27B 'creat':3B,32B 'creatur':42B,50B,57B,85B 'detach':81B 'dim':18B 'dismiss':93B 'end':124B 'exist':121B 'feet':24B,76B 'float':54B 'foot':15B 'four':111B 'light':1A,7B,11B,19B,34B,47B,72B,112B 'link':64B,94B,104B 'move':60B,70B 'movement':90B 'must':116B 'near':55B 'next':22B 'one':118B 'orb':5B 'part':87B 'radius':16B 'shed':9B 'space':38B 'spell':68B,98B,103B,113B,122B 'sustain':63B 'will':41B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4674,
+     "name": "Ignition",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1542,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You snap your fingers and point at a target, which begins to smolder. Make a spell attack roll against the target's AC, dealing 2d4 (⬆️{{ceil(level/2)+1}}d4) fire damage on a hit. If the target is within your melee reach, you can choose to make a melee spell attack with the flame instead of a ranged spell attack, which increases all the spell's damage dice to d6s.\n\n**Critical Success** The target takes double damage and 1d4 (⬆️{{ceil(level/2)}}d4) persistent fire damage.\n\n**Success** The target takes full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1565",
+       "book": "Player Core",
+       "page": "336"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3795465821336162,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The initial damage increases by 1d4 and the persistent fire damage on a critical hit increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "cQDyW0QpjJ38MlSi": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':29B '1d4':80B '2d4':26B 'ac':24B 'attack':18B,52B,61B 'begin':12B 'ceil':27B,81B 'choos':46B 'critic':72B 'd4':30B,83B 'd6s':71B 'damag':32B,68B,78B,86B,92B 'deal':25B 'dice':69B 'doubl':77B 'finger':5B 'fire':31B,85B 'flame':55B 'full':91B 'hit':35B 'ignit':1A 'increas':63B 'instead':56B 'level/2':28B,82B 'make':15B,48B 'mele':42B,50B 'persist':84B 'point':7B 'rang':59B 'reach':43B 'roll':19B 'smolder':14B 'snap':3B 'spell':17B,51B,60B,66B 'success':73B,87B 'take':76B,90B 'target':10B,22B,38B,75B,89B 'within':40B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4893,
+     "name": "Telekinetic Projectile",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target's AC. If you hit, you deal 2d6 (⬆️{{ceil(level/2)+1}}d6) bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.\n\n**Critical Success** You deal double damage.\n\n**Success** You deal full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1718",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8520120037902368,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':41B '1':16B '2d6':38B 'ac':32B 'affect':65B 'appropri':49B 'attack':26B,67B 'bludgeon':43B 'bulk':17B 'ceil':39B 'critic':71B 'd6':42B 'damag':47B,70B,76B,81B 'deal':37B,74B,79B 'doubl':75B 'full':80B 'hit':35B 'hurl':4B,54B,63B 'item':64B 'less':19B 'level/2':40B 'loos':6B 'magic':59B 'make':23B 'object':8B,52B 'pierc':44B 'projectil':2A 'properti':60B 'rang':12B 'roll':27B 'slash':46B 'specif':56B 'spell':25B 'success':72B,77B 'target':22B,30B 'telekinet':1A 'trait':57B 'unattend':7B 'within':11B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4734,
+     "name": "Mystic Armor",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until your next daily preparations",
+     "description": "You ward yourself with shimmering magical energy, gaining a +1 item bonus to AC and a maximum Dexterity modifier of +5. While wearing _mystic armor_, you use your unarmored proficiency to calculate your AC.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1611",
+       "book": "Player Core",
+       "page": "346"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8568450016327694,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "You gain a +1 item bonus to saving throws."
+       },
+       {
+        "amount": "(6th)",
+        "text": "The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws."
+       },
+       {
+        "amount": "(8th)",
+        "text": "The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws."
+       },
+       {
+        "amount": "(10th)",
+        "text": "The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':12B '+5':23B 'ac':16B,36B 'armor':2A,27B 'bonus':14B 'calcul':34B 'dexter':20B 'energi':9B 'gain':10B 'item':13B 'magic':8B 'maximum':19B 'modifi':21B 'mystic':1A,26B 'profici':32B 'shimmer':7B 'unarmor':31B 'use':29B 'ward':4B 'wear':25B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4899,
+     "name": "Thunderstrike",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1576,
+      1433,
+      1484
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You call down a tendril of lightning that cracks with thunder, dealing 1d12 electricity damage and 1d4 sonic damage to the target with a basic Reflex save. A target wearing metal armor or made of metal takes a –1 circumstance bonus to its save, and if damaged by the spell is clumsy 1 for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1721",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6433287415811806,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d12 electricity and 1d4 sonic."
+       }
+      ],
+      "data": {
+       "damage": {
+        "6aFqAhfOSz7ukuwr": "1d12",
+        "K00cW8XZuHvutOhE": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':40B,54B,56B '1d12':14B '1d4':18B 'armor':33B 'basic':26B 'bonus':42B 'call':3B 'circumst':41B 'clumsi':53B 'crack':10B 'damag':16B,20B,48B 'deal':13B 'electr':15B 'lightn':8B 'made':35B 'metal':32B,37B 'reflex':27B 'round':57B 'save':28B,45B 'sonic':19B 'spell':51B 'take':38B 'target':23B,30B 'tendril':6B 'thunder':12B 'thunderstrik':1A 'wear':31B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4423,
+     "name": "Breathe Fire",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1542,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "15-foot cone",
+     "targets": "",
+     "duration": "",
+     "description": "A gout of flame sprays from your mouth. You deal 2d6 fire damage to creatures in the area with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1457",
+       "book": "Player Core",
+       "page": "319"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3622599897420984,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 2d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "2d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'2d6':13B 'area':20B 'basic':23B 'breath':1A 'creatur':17B 'damag':15B 'deal':12B 'fire':2A,14B 'flame':6B 'gout':4B 'mouth':10B 'reflex':24B 'save':25B 'spray':7B",
+     "casting_source": "MAGUS"
+    }
+   ],
+   "cantrips": [
+    {
+     "id": 4831,
+     "name": "Shield",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-ACTION",
+     "traits": [
+      1858,
+      1432,
+      1560
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until the start of your next turn",
+     "description": "You raise a magical shield of force. This counts as using the [Raise a Shield](link_action_19750) action, giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn't require a hand to use.\n\nWhile the spell is in effect, you can use the [Shield Block](link_feat_20534) reaction with your magic shield. The shield has Hardness 5 (⬆️{{ceil(level/4)\\*5}}). You can use the spell's reaction to reduce damage from any spell or [magical](link_trait_1504) effect, even if it doesn't deal physical damage. After you use [Shield Block](link_feat_20534), the spell ends and you can't cast it again for 10 minutes.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1671",
+       "book": "Player Core",
+       "page": "356"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 4728691256418017,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "The shield's Hardness increases by 5."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':24B '10':119B '1504':90B '19750':19B '20534':59B,107B '5':69B,72B 'ac':28B 'action':18B,20B 'block':56B,104B 'bonus':26B 'cast':115B 'ceil':70B 'circumst':25B 'count':10B 'damag':82B,99B 'deal':97B 'doesn':38B,95B 'effect':50B,91B 'end':110B 'even':92B 'feat':58B,106B 'forc':8B 'give':21B 'hand':42B 'hard':68B 'level/4':71B 'link':17B,57B,88B,105B 'magic':5B,63B,87B 'minut':120B 'next':34B 'physic':98B 'rais':3B,14B 'reaction':60B,79B 'reduc':81B 'requir':40B 'shield':1A,6B,16B,55B,64B,66B,103B 'spell':47B,77B,85B,109B 'start':31B 'trait':89B 'turn':35B 'use':12B,44B,53B,75B,102B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4592,
+     "name": "Electric Arc",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1576,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 or 2 creatures",
+     "duration": "",
+     "description": "An arc of lightning leaps from one target to another. Each target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) electricity damage with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1509",
+       "book": "Player Core",
+       "page": "328"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2461892246724637,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':19B '2d4':16B 'anoth':12B 'arc':2A,4B 'basic':25B 'ceil':17B 'd4':20B 'damag':22B 'electr':1A,21B 'leap':7B 'level/2':18B 'lightn':6B 'one':9B 'reflex':26B 'save':27B 'take':15B 'target':10B,14B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4636,
+     "name": "Frostbite",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1519,
+      1432,
+      1433
+     ],
+     "defense": "basic Fortitude",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "60 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "An orb of biting cold coalesces around your target, freezing its body. The target takes 2d4 (⬆️{{ceil(level/2)+1}}d4) [cold](link_trait_1519) damage with a basic Fortitude save. On a critical failure, the target also gains weakness 1 (⬆️{{ceil(level/2)}}) to bludgeoning until the start of your next turn.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1539",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6666610303869653,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d4 and the weakness on a critical failure increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "3bsJUDEgedKhPx6T": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':20B '1':41B '1519':25B '2d4':17B 'also':38B 'around':8B 'basic':29B 'bite':5B 'bludgeon':45B 'bodi':13B 'ceil':18B,42B 'coalesc':7B 'cold':6B,22B 'critic':34B 'd4':21B 'damag':26B 'failur':35B 'fortitud':30B 'freez':11B 'frostbit':1A 'gain':39B 'level/2':19B,43B 'link':23B 'next':51B 'orb':3B 'save':31B 'start':48B 'take':16B 'target':10B,15B,37B 'trait':24B 'turn':52B 'weak':40B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4645,
+     "name": "Gouging Claw",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433,
+      1456
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "touch",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You temporarily morph your limb into a clawed appendage. Make a melee spell attack roll against your target's AC. If you hit, you deal your choice of 2d6 (⬆️{{ceil(level/2)+1}}d6) slashing damage or 2d6 (⬆️{{ceil(level/2)+1}}d6) piercing damage, plus 2 (⬆️{{ceil(level/2)+1}}) persistent bleed damage. On a critical success, you deal double damage and double bleed damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1546",
+       "book": "Player Core",
+       "page": "333"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 7936654456260456,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6 and the persistent bleed damage increases by 1."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6",
+        "3Pz4NTLXD2rzKgf4": "1"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':34B,42B,50B '2':47B '2d6':31B,39B 'ac':22B 'appendag':11B 'attack':16B 'bleed':52B,64B 'ceil':32B,40B,48B 'choic':29B 'claw':2A,10B 'critic':56B 'd6':35B,43B 'damag':37B,45B,53B,61B,65B 'deal':27B,59B 'doubl':60B,63B 'goug':1A 'hit':25B 'level/2':33B,41B,49B 'limb':7B 'make':12B 'mele':14B 'morph':5B 'persist':51B 'pierc':44B 'plus':46B 'roll':17B 'slash':36B 'spell':15B 'success':57B 'target':20B 'temporarili':4B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4562,
+     "name": "Detect Magic",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1508,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "30-foot emanation",
+     "targets": "",
+     "duration": "",
+     "description": "You send out a pulse that registers the presence of magic. You receive no information beyond the presence or absence of magic. You can choose to ignore magic you're fully aware of, such as the magic items and ongoing spells of you and your allies.  \nYou detect [illusion](link_trait_1447) magic only if that magic's effect has a lower rank than the rank of your detect magic spell. However, items that have an illusion aura but aren't deceptive in appearance (such as an [invisibility potion](link_item_7051)) typically are detected normally.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1485",
+       "book": "Player Core",
+       "page": "323"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1084194073031827,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(3rd)",
+        "text": "You learn the rank or level of the most powerful magical effect the spell detects, as determined by the GM."
+       },
+       {
+        "amount": "(4th)",
+        "text": "As 3rd rank, but you also pinpoint the source of the highest-rank magic. Like for an imprecise sense, you don't learn the exact location, but can narrow down the source to within a 5-foot cube (or the nearest if larger than that)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'1447':54B '7051':94B 'absenc':22B 'alli':48B 'appear':86B 'aren':82B 'aura':80B 'awar':34B 'beyond':18B 'choos':27B 'decept':84B 'detect':1A,50B,71B,97B 'effect':61B 'fulli':33B 'howev':74B 'ignor':29B 'illus':51B,79B 'inform':17B 'invis':90B 'item':40B,75B,93B 'link':52B,92B 'lower':64B 'magic':2A,13B,24B,30B,39B,55B,59B,72B 'normal':98B 'ongo':42B 'potion':91B 'presenc':11B,20B 'puls':7B 'rank':65B,68B 're':32B 'receiv':15B 'regist':9B 'send':4B 'spell':43B,73B 'trait':53B 'typic':95B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4699,
+     "name": "Light",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1858,
+      1432,
+      1517,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "",
+     "duration": "until your next daily preparations",
+     "description": "You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can [Sustain](link_action_19858) the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.\n\nYou can [Dismiss](link_action_19627) the spell. If you [Cast the Spell](link_action_19611) while you already have four light spells active, you must choose one of the existing spells to end.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1585",
+       "book": "Player Core",
+       "page": "340"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 2956398977648258,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "The orb sheds light in a 60-foot radius (and dim light for the next 60 feet)."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'19611':106B '19627':96B '19858':66B '20':14B,23B '60':75B 'action':65B,95B,105B 'activ':114B 'alreadi':109B 'attach':45B,79B 'bright':10B 'cast':101B 'caus':51B 'choos':29B,117B 'color':27B 'creat':3B,32B 'creatur':42B,50B,57B,85B 'detach':81B 'dim':18B 'dismiss':93B 'end':124B 'exist':121B 'feet':24B,76B 'float':54B 'foot':15B 'four':111B 'light':1A,7B,11B,19B,34B,47B,72B,112B 'link':64B,94B,104B 'move':60B,70B 'movement':90B 'must':116B 'near':55B 'next':22B 'one':118B 'orb':5B 'part':87B 'radius':16B 'shed':9B 'space':38B 'spell':68B,98B,103B,113B,122B 'sustain':63B 'will':41B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4674,
+     "name": "Ignition",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1542,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You snap your fingers and point at a target, which begins to smolder. Make a spell attack roll against the target's AC, dealing 2d4 (⬆️{{ceil(level/2)+1}}d4) fire damage on a hit. If the target is within your melee reach, you can choose to make a melee spell attack with the flame instead of a ranged spell attack, which increases all the spell's damage dice to d6s.\n\n**Critical Success** The target takes double damage and 1d4 (⬆️{{ceil(level/2)}}d4) persistent fire damage.\n\n**Success** The target takes full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1565",
+       "book": "Player Core",
+       "page": "336"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3795465821336162,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The initial damage increases by 1d4 and the persistent fire damage on a critical hit increases by 1d4."
+       }
+      ],
+      "data": {
+       "damage": {
+        "cQDyW0QpjJ38MlSi": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':29B '1d4':80B '2d4':26B 'ac':24B 'attack':18B,52B,61B 'begin':12B 'ceil':27B,81B 'choos':46B 'critic':72B 'd4':30B,83B 'd6s':71B 'damag':32B,68B,78B,86B,92B 'deal':25B 'dice':69B 'doubl':77B 'finger':5B 'fire':31B,85B 'flame':55B 'full':91B 'hit':35B 'ignit':1A 'increas':63B 'instead':56B 'level/2':28B,82B 'make':15B,48B 'mele':42B,50B 'persist':84B 'point':7B 'rang':59B 'reach':43B 'roll':19B 'smolder':14B 'snap':3B 'spell':17B,51B,60B,66B 'success':73B,87B 'take':76B,90B 'target':10B,22B,38B,75B,89B 'within':40B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4893,
+     "name": "Telekinetic Projectile",
+     "rank": 0,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1520,
+      1858,
+      1432,
+      1433
+     ],
+     "defense": "AC",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "30 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target's AC. If you hit, you deal 2d6 (⬆️{{ceil(level/2)+1}}d6) bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.\n\n**Critical Success** You deal double damage.\n\n**Success** You deal full damage.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1718",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8520120037902368,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "1d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'+1':41B '1':16B '2d6':38B 'ac':32B 'affect':65B 'appropri':49B 'attack':26B,67B 'bludgeon':43B 'bulk':17B 'ceil':39B 'critic':71B 'd6':42B 'damag':47B,70B,76B,81B 'deal':37B,74B,79B 'doubl':75B 'full':80B 'hit':35B 'hurl':4B,54B,63B 'item':64B 'less':19B 'level/2':40B 'loos':6B 'magic':59B 'make':23B 'object':8B,52B 'pierc':44B 'projectil':2A 'properti':60B 'rang':12B 'roll':27B 'slash':46B 'specif':56B 'spell':25B 'success':72B,77B 'target':22B,30B 'telekinet':1A 'trait':57B 'unattend':7B 'within':11B",
+     "casting_source": "MAGUS"
+    }
+   ],
+   "normal": [
+    {
+     "id": 4630,
+     "name": "Force Barrage",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "occult"
+     ],
+     "rarity": "COMMON",
+     "cast": "ONE-TO-THREE-ACTIONS",
+     "traits": [
+      1432,
+      1560,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You fire a shard of solidified magic toward a creature that you can see. It automatically hits and deals 1d4+1 force damage. For each additional action you use when [Casting the Spell](link_action_19611), increase the number of shards you shoot by one, to a maximum of three shards for 3 actions. You choose the target for each shard individually. If you shoot more than one shard at the same target, combine the damage before applying bonuses or penalties to damage, resistances, weaknesses, and so forth.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1536",
+       "book": "Player Core",
+       "page": "332"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 5081422023991248,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+2)",
+        "text": "You fire one additional shard with each action you spend."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':23B '19611':38B '1d4':22B '3':55B 'action':29B,37B,56B 'addit':28B 'appli':80B 'automat':18B 'barrag':2A 'bonus':81B 'cast':33B 'choos':58B 'combin':76B 'creatur':12B 'damag':25B,78B,85B 'deal':21B 'fire':4B 'forc':1A,24B 'forth':90B 'hit':19B 'increas':39B 'individu':64B 'link':36B 'magic':9B 'maximum':50B 'number':41B 'one':47B,70B 'penalti':83B 'resist':86B 'see':16B 'shard':6B,43B,53B,63B,71B 'shoot':45B,67B 'solidifi':8B 'spell':35B 'target':60B,75B 'three':52B 'toward':10B 'use':31B 'weak':87B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4734,
+     "name": "Mystic Armor",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "divine",
+      "occult",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1433
+     ],
+     "defense": null,
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": null,
+     "targets": "",
+     "duration": "until your next daily preparations",
+     "description": "You ward yourself with shimmering magical energy, gaining a +1 item bonus to AC and a maximum Dexterity modifier of +5. While wearing _mystic armor_, you use your unarmored proficiency to calculate your AC.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1611",
+       "book": "Player Core",
+       "page": "346"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 8568450016327694,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(4th)",
+        "text": "You gain a +1 item bonus to saving throws."
+       },
+       {
+        "amount": "(6th)",
+        "text": "The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws."
+       },
+       {
+        "amount": "(8th)",
+        "text": "The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws."
+       },
+       {
+        "amount": "(10th)",
+        "text": "The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws."
+       }
+      ],
+      "data": {}
+     },
+     "availability": null,
+     "search_tsv": "'+1':12B '+5':23B 'ac':16B,36B 'armor':2A,27B 'bonus':14B 'calcul':34B 'dexter':20B 'energi':9B 'gain':10B 'item':13B 'magic':8B 'maximum':19B 'modifi':21B 'mystic':1A,26B 'profici':32B 'shimmer':7B 'unarmor':31B 'use':29B 'ward':4B 'wear':25B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4899,
+     "name": "Thunderstrike",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1576,
+      1433,
+      1484
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "120 feet",
+     "area": null,
+     "targets": "1 creature",
+     "duration": "",
+     "description": "You call down a tendril of lightning that cracks with thunder, dealing 1d12 electricity damage and 1d4 sonic damage to the target with a basic Reflex save. A target wearing metal armor or made of metal takes a –1 circumstance bonus to its save, and if damaged by the spell is clumsy 1 for 1 round.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1721",
+       "book": "Player Core",
+       "page": "363"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6433287415811806,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 1d12 electricity and 1d4 sonic."
+       }
+      ],
+      "data": {
+       "damage": {
+        "6aFqAhfOSz7ukuwr": "1d12",
+        "K00cW8XZuHvutOhE": "1d4"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'1':40B,54B,56B '1d12':14B '1d4':18B 'armor':33B 'basic':26B 'bonus':42B 'call':3B 'circumst':41B 'clumsi':53B 'crack':10B 'damag':16B,20B,48B 'deal':13B 'electr':15B 'lightn':8B 'made':35B 'metal':32B,37B 'reflex':27B 'round':57B 'save':28B,45B 'sonic':19B 'spell':51B 'take':38B 'target':23B,30B 'tendril':6B 'thunder':12B 'thunderstrik':1A 'wear':31B",
+     "casting_source": "MAGUS"
+    },
+    {
+     "id": 4423,
+     "name": "Breathe Fire",
+     "rank": 1,
+     "traditions": [
+      "arcane",
+      "primal"
+     ],
+     "rarity": "COMMON",
+     "cast": "TWO-ACTIONS",
+     "traits": [
+      1432,
+      1542,
+      1433
+     ],
+     "defense": "basic Reflex",
+     "cost": "",
+     "trigger": null,
+     "requirements": null,
+     "range": "",
+     "area": "15-foot cone",
+     "targets": "",
+     "duration": "",
+     "description": "A gout of flame sprays from your mouth. You deal 2d6 fire damage to creatures in the area with a basic Reflex save.",
+     "meta_data": {
+      "damage": [],
+      "source": {
+       "url": "https://2e.aonprd.com/Spells.aspx?ID=1457",
+       "book": "Player Core",
+       "page": "319"
+      },
+      "foundry": {
+       "rules": [],
+       "is_focus": false
+      }
+     },
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3622599897420984,
+     "heightened": {
+      "text": [
+       {
+        "amount": "(+1)",
+        "text": "The damage increases by 2d6."
+       }
+      ],
+      "data": {
+       "damage": {
+        "0": "2d6"
+       },
+       "interval": 1,
+       "type": "interval"
+      }
+     },
+     "availability": null,
+     "search_tsv": "'2d6':13B 'area':20B 'basic':23B 'breath':1A 'creatur':17B 'damag':15B 'deal':12B 'fire':2A,14B 'flame':6B 'gout':4B 'mouth':10B 'reflex':24B 'save':25B 'spray':7B",
+     "casting_source": "MAGUS"
+    }
+   ],
+   "rituals": []
+  },
+  "focus_spells": [
+   {
+    "id": 5474,
+    "name": "Thunderous Strike",
+    "rank": 1,
+    "traditions": [],
+    "rarity": "UNCOMMON",
+    "cast": "ONE-ACTION",
+    "traits": [
+     1432,
+     1856,
+     2940,
+     1484
+    ],
+    "defense": null,
+    "cost": "",
+    "trigger": null,
+    "requirements": "You're wielding a melee weapon in two hands",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "description": "You swing your massive weapon, creating a wave of sonic vibrations that topples creatures. Make a melee [Strike](link_action_19856) with your two-handed weapon. Each creature in a 15-foot cone from you must attempt a basic Fortitude save against your spell DC or take 2 sonic damage. On a critical failure, the creature is knocked prone. The target of your [Strike](link_action_19856) must be within the cone or the effect fails.",
+    "meta_data": {
+     "focus": true,
+     "damage": [],
+     "source": {
+      "url": "https://2e.aonprd.com/Spells.aspx?ID=2885",
+      "book": "Impossible Magic",
+      "page": "180"
+     },
+     "foundry": {
+      "rules": [],
+      "is_focus": false
+     }
+    },
+    "content_source_id": 842,
+    "version": "1.0",
+    "uuid": 2883355644409491,
+    "heightened": {
+     "text": [
+      {
+       "amount": "(+1)",
+       "text": "The damage increases by 1."
+      }
+     ],
+     "data": {
+      "damage": {
+       "0": "1"
+      },
+      "interval": 1,
+      "type": "interval"
+     }
+    },
+    "availability": null,
+    "search_tsv": "'15':34B '19856':23B,70B '2':51B 'action':22B,69B 'attempt':40B 'basic':42B 'cone':36B,75B 'creat':8B 'creatur':16B,31B,59B 'critic':56B 'damag':53B 'dc':48B 'effect':78B 'fail':79B 'failur':57B 'foot':35B 'fortitud':43B 'hand':28B 'knock':61B 'link':21B,68B 'make':17B 'massiv':6B 'mele':19B 'must':39B,71B 'prone':62B 'save':44B 'sonic':12B,52B 'spell':47B 'strike':2A,20B,67B 'swing':4B 'take':50B 'target':64B 'thunder':1A 'toppl':15B 'two':27B 'two-hand':26B 'vibrat':13B 'wave':10B 'weapon':7B,29B 'within':73B",
+    "casting_source": "MAGUS"
+   }
+  ],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 25,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 22,
+  "ac": 15,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 4,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+5",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+1",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+7",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_WARFARE": {
+    "total": "+4",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 1,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+3",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "13",
+    "parts": {
+     "level": 1,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 1,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 0,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ARCANE CASCADE"
+     ]
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "MAGUS"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "ORC"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "MARTIAL DISCIPLE"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "HOLD-SCARRED ORC"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "QUICK JUMP",
+      "DIEHARD",
+      "ORC FEROCITY",
+      "ARCANE CASCADE",
+      "INEXORABLE IRON HYBRID STUDY",
+      "SPELLSTRIKE"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": [
+      "THUNDEROUS STRIKE"
+     ]
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "ORCISH",
+      "GOBLIN"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "MAGUS",
+      "HUMANOID",
+      "ORC"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ARCANE CASCADE",
+      "ATTRIBUTE BOOSTS",
+      "CONFLUX SPELLS",
+      "HYBRID STUDY",
+      "MAGUS SPELLCASTING",
+      "SPELLSTRIKE"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST",
+      "SPELLBOOK (BLANK)"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": [
+      "30043"
+     ]
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "77"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "10"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "751"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20741"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20443",
+      "20051",
+      "20379",
+      "25594",
+      "34421",
+      "25595"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": [
+      "5474"
+     ]
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "89",
+      "86"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "25600",
+      "25267",
+      "25596",
+      "25611",
+      "25597",
+      "25599"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": [
+      "7799"
+     ]
+    },
+    "TRAIT_CLASS_MAGUS_IDS": {
+     "name": "TRAIT_CLASS_MAGUS_IDS",
+     "type": "num",
+     "value": 2940
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_ORC_IDS": {
+     "name": "TRAIT_ANCESTRY_ORC_IDS",
+     "type": "num",
+     "value": 1461
+    }
+   }
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}
