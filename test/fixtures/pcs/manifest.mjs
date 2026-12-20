@@ -40,4 +40,4 @@ export const EXPECTED_CLASS_BY_ID = {
 export const LEGACY_EXPORT_IDS = [80, 81, 91, 92, 95];
 
 /** Documented gap PCs without a sanitized export in-repo yet. */
-export const PENDING_EXPORT_IDS = [105, 106, 110, 111];
+export const PENDING_EXPORT_IDS = [];

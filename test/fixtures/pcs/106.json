@@ -1,0 +1,6582 @@
+{
+ "version": 4,
+ "character": {
+  "id": 106,
+  "name": "Vashka Emberjaw",
+  "level": 6,
+  "experience": 0,
+  "hp_current": 1,
+  "hp_temp": 0,
+  "hero_points": 1,
+  "stamina_current": 0,
+  "resolve_current": 0,
+  "inventory": {
+   "coins": {
+    "cp": 0,
+    "sp": 150,
+    "gp": 0,
+    "pp": 0
+   },
+   "items": [
+    {
+     "id": "6f64791e-54cd-453d-8a0c-a0c01c18ebc8",
+     "item": {
+      "id": 7007,
+      "name": "Greataxe",
+      "bulk": "2",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "This large [battle axe](link_item_6737) is too heavy to wield with only one hand. Many greataxes incorporate two blades, and they are often \"bearded,\" having a hook at the bottom to increase the strength of their chopping power.",
+      "group": "WEAPON",
+      "hands": "2",
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "",
+      "meta_data": {
+       "hp": 20,
+       "bulk": {},
+       "group": "axe",
+       "range": null,
+       "runes": {
+        "potency": 0,
+        "property": [],
+        "striking": 0
+       },
+       "damage": {
+        "die": "d12",
+        "dice": 1,
+        "extra": "",
+        "damageType": "slashing"
+       },
+       "hp_max": 20,
+       "reload": "",
+       "source": {
+        "url": "https://2e.aonprd.com/Weapons.aspx?ID=376",
+        "book": "Player Core",
+        "page": "278"
+       },
+       "charges": {},
+       "foundry": {
+        "bonus": 0,
+        "items": [],
+        "rules": [],
+        "bonus_damage": 0,
+        "container_id": null,
+        "splash_damage": 0
+       },
+       "category": "martial",
+       "hardness": 5,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "broken_threshold": 10
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 5679512815152069,
+      "price": {
+       "gp": 2
+      },
+      "traits": [
+       1562
+      ],
+      "availability": null
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    },
+    {
+     "id": "3e946f3d-1515-4203-85d8-a8d2d9e8b0c6",
+     "item": {
+      "id": 7038,
+      "name": "Hide Armor",
+      "bulk": "2",
+      "level": 0,
+      "rarity": "COMMON",
+      "description": "A mix of furs, sturdy hide, and sometimes molded boiled leather, this armor provides protection due to its layers of leather, though its bulkiness slows the wearer down and decreases mobility.",
+      "group": "ARMOR",
+      "hands": null,
+      "size": "MEDIUM",
+      "craft_requirements": null,
+      "usage": "worn",
+      "meta_data": {
+       "hp": 0,
+       "bulk": {},
+       "group": "leather",
+       "runes": {
+        "potency": 0,
+        "property": []
+       },
+       "damage": {
+        "die": "",
+        "dice": 1,
+        "extra": "",
+        "damageType": ""
+       },
+       "hp_max": 0,
+       "source": {
+        "url": "https://2e.aonprd.com/Armor.aspx?ID=44",
+        "book": "Player Core",
+        "page": "273"
+       },
+       "charges": {},
+       "dex_cap": 2,
+       "foundry": {
+        "items": [],
+        "rules": [],
+        "container_id": null
+       },
+       "ac_bonus": 3,
+       "category": "medium",
+       "hardness": 0,
+       "material": {
+        "type": null,
+        "grade": null
+       },
+       "quantity": 1,
+       "strength": 2,
+       "base_item": "hide-armor",
+       "image_url": "",
+       "is_shoddy": false,
+       "starfinder": {},
+       "unselectable": false,
+       "check_penalty": -2,
+       "speed_penalty": -5,
+       "broken_threshold": 0
+      },
+      "operations": null,
+      "content_source_id": 1,
+      "version": "1.0",
+      "uuid": 7294922365634688,
+      "price": {
+       "gp": 2
+      },
+      "traits": [],
+      "availability": null
+     },
+     "is_formula": false,
+     "is_equipped": false,
+     "is_invested": false,
+     "is_implanted": false,
+     "container_contents": []
+    }
+   ]
+  },
+  "notes": null,
+  "details": {
+   "ancestry": {
+    "id": 10,
+    "name": "Orc",
+    "rarity": "COMMON",
+    "description": "> _Orcs are proud, strong people with hardened physiques who value physical might and glory in combat._\n\nOrcs are forged in the fires of violence and conflict, often from the moment they are born. As they live lives that are frequently cut brutally short, orcs revel in testing their strength against worthy foes, often by challenging a higher-ranking member of their community for dominance. Orcs often struggle to gain acceptance among other communities, who frequently see them as brutes. Those who earn the loyalty of an orc friend, however, soon learn that an orc's fidelity and honesty are unparalleled. Orc culture teaches that they are shaped by the challenges they survive, and the most worthy survive the most hardships. Orcs who attain both a long life and great triumphs command immense respect.\n\nIf you want a character who is hardy, fearsome, and excels at feats of physical prowess, you should play an orc.",
+    "trait_id": 1461,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/ancestries/ancestry-orc-rm-detail.png?format=webp&quality=90&width=1920",
+    "content_source_id": 1,
+    "version": "1.0",
+    "operations": [
+     {
+      "id": "2ab7d55b-60a2-4051-9307-e4c73a6d6596",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_ANCESTRY",
+       "value": 10
+      }
+     },
+     {
+      "id": "09cbf36d-44d6-436d-9456-5499516314aa",
+      "type": "setValue",
+      "data": {
+       "variable": "SIZE",
+       "value": "medium"
+      }
+     },
+     {
+      "id": "72506287-ce22-4033-866d-ab849ac4ec9e",
+      "type": "setValue",
+      "data": {
+       "variable": "SPEED",
+       "value": 25
+      }
+     },
+     {
+      "id": "2406087d-787e-4a0d-9807-e167794d3471",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 81
+      }
+     },
+     {
+      "id": "d6dea13c-9849-4988-910b-786afad7f468",
+      "type": "giveLanguage",
+      "data": {
+       "languageId": 89
+      }
+     },
+     {
+      "id": "e423312d-baab-4e75-91ec-11599102f395",
+      "type": "setValue",
+      "data": {
+       "variable": "CORE_LANGUAGES",
+       "value": "[\n  \"Goblin\",\n  \"Jotun\",\n  \"Petran\",\n  \"Sakvroth\"\n]"
+      }
+     },
+     {
+      "id": "013967a1-ba53-4692-a13a-ceae609481af",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "sense",
+       "abilityBlockId": 20769
+      }
+     },
+     {
+      "id": "eabb4cd7-5aad-4f7c-a712-95d5e272bcf3",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "8c1e7659-5029-4d00-8d77-f10f50b4688d",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "d3f89920-a79a-4f46-b32a-0c88b543ccec",
+      "type": "giveTrait",
+      "data": {
+       "traitId": 2399
+      }
+     },
+     {
+      "id": "da9c1890-53ff-4033-8396-da52153bd63c",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "51fb1543-8428-4ad5-bc53-40b5b2225a48",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     }
+    ],
+    "uuid": 2005895293702434,
+    "deprecated": null,
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=66",
+      "book": "Player Core",
+      "page": "70"
+     }
+    }
+   },
+   "background": {
+    "id": 764,
+    "name": "Warrior",
+    "rarity": "COMMON",
+    "description": "> _In your younger days, you waded into battle as a mercenary, a warrior defending a nomadic people, or a member of a militia or army. You might have wanted to break away from the regimented structure of these forces, or you could have always been as independent a warrior as you are now._\n\nChoose two attribute boosts. One must be to Strength or Constitution, and one is a free attribute boost.\n\nYou're trained in the Intimidation skill and the Warfare Lore skill. You gain the [Intimidating Glare](link_feat_20267) skill feat.",
+    "operations": [
+     {
+      "id": "a3a6f86f-61a9-4e47-adc4-b172f67450d0",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "PREDEFINED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [
+        {
+         "id": "bf3b083d-1cc7-46b9-b356-a762b7f33db8",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "3cf132bd-87e1-4b9d-bd5f-1eb07b95ab88",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_STR",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        },
+        {
+         "id": "cab79f29-2729-4a9f-9114-dae9adce6d24",
+         "type": "ADJ_VALUE",
+         "operation": {
+          "id": "a7d545d9-2f9b-4e69-b398-f6d535e37df8",
+          "type": "adjValue",
+          "data": {
+           "variable": "ATTRIBUTE_CON",
+           "value": {
+            "value": 1
+           }
+          }
+         }
+        }
+       ],
+       "optionsFilters": {
+        "id": "a14a710b-7775-43e9-ab3e-740a90c1a9a0",
+        "type": "ADJ_VALUE",
+        "group": "SKILL",
+        "value": {
+         "value": "U"
+        }
+       }
+      }
+     },
+     {
+      "id": "1d4dc5f2-7b61-4117-b46d-c23676545017",
+      "type": "select",
+      "data": {
+       "title": "Select an Attribute",
+       "modeType": "FILTERED",
+       "optionType": "ADJ_VALUE",
+       "optionsPredefined": [],
+       "optionsFilters": {
+        "id": "041817fb-d80a-4aad-a293-7ea66cf0f8ff",
+        "type": "ADJ_VALUE",
+        "group": "ATTRIBUTE",
+        "value": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "id": "7b2692a9-9828-43b2-8af1-a1c72a1c598f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_INTIMIDATION",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "8702386c-1ea5-41fb-8ccb-3bea4d92e2e1",
+      "type": "giveAbilityBlock",
+      "data": {
+       "type": "feat",
+       "abilityBlockId": 20267
+      }
+     },
+     {
+      "id": "75f33ec4-6cdb-4177-a0cd-14def070f308",
+      "type": "createValue",
+      "data": {
+       "variable": "SKILL_LORE_WARFARE",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_INT"
+       },
+       "type": "prof"
+      }
+     }
+    ],
+    "content_source_id": 1,
+    "version": "1.0",
+    "uuid": 1231725961258366,
+    "artwork_url": null,
+    "deprecated": null,
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Backgrounds.aspx?ID=445",
+      "book": "Player Core",
+      "page": "88"
+     }
+    }
+   },
+   "class": {
+    "id": 108,
+    "name": "Barbarian",
+    "rarity": "COMMON",
+    "description": "> _Rage consumes you in battle. You delight in wreaking havoc and using powerful weapons to carve through your enemies, relying on astonishing durability without needing complicated techniques or rigid training. Your rages draw upon a vicious instinct, which you might associate with an animal, a spirit, or some part of yourself. To many barbarians, brute force is a hammer and every problem looks like a nail, whereas others try to hold back the storm of emotions inside them and release their rage only when it matters most._\n\n* * *\n\n### **During Combat Encounters…**\n\nYou summon your rage and rush to the front lines to smash your way through. Offense is your best defense—you'll need to drop foes before they can exploit your relatively low defenses.\n\n### **During Social Encounters…**\n\nYou use intimidation to get what you need, especially when gentler persuasion can't get the job done.\n\n### **While Exploring…**\n\nYou look out for danger, ready to rush headfirst into battle in an instant. You climb the challenging rock wall and drop a rope for others to follow, and you wade into the risky currents to reach the hidden switch beneath the water's surface. If something needs breaking, you're up to the task!\n\n### **In Downtime…**\n\nYou might head to a tavern to carouse, build up the fearsome legend of your mighty deeds, or recruit followers to become a warlord in your own right.\n\n### **You Might…**\n\n*   Have a deep-seated well of anger, hatred, or frustration.\n    \n*   Prefer a straightforward approach to one requiring patience and tedium.\n    \n*   Engage in a regimen of intense physical fitness.\n    \n\n### **Others Probably…**\n\n*   Rely on your courage and your strength, and trust that you can hold your own in a fight.\n    \n*   See you as uncivilized or a boorish lout unfit for high society.\n    \n*   Believe that you are loyal to your friends and allies and will never relent until the fight is done.",
+    "operations": [
+     {
+      "id": "9b604f50-3e27-4808-98f5-d238561a0b7d",
+      "type": "adjValue",
+      "data": {
+       "variable": "ATTRIBUTE_STR",
+       "value": {
+        "value": 1
+       }
+      }
+     },
+     {
+      "id": "3157108a-5976-4ff2-97e5-73aed1fddf38",
+      "type": "setValue",
+      "data": {
+       "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+       "value": 12
+      }
+     },
+     {
+      "id": "37cd6cb6-a620-4e52-8887-a9ad20eb85d8",
+      "type": "adjValue",
+      "data": {
+       "variable": "PERCEPTION",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "a70338f2-e869-4cf4-bc4a-f9e4f9c25cef",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_FORT",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "975ab2b9-06ec-418e-b92b-fb061be96259",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_REFLEX",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "3f9e8394-a138-4db5-8341-0a351dae179f",
+      "type": "adjValue",
+      "data": {
+       "variable": "SAVE_WILL",
+       "value": {
+        "value": "E"
+       }
+      }
+     },
+     {
+      "id": "b3c68f08-c71e-477e-ba58-b5f4c84df099",
+      "type": "adjValue",
+      "data": {
+       "variable": "SKILL_ATHLETICS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "2fed9215-6b17-4306-bbdf-76de2c29bd17",
+      "type": "adjValue",
+      "data": {
+       "variable": "SIMPLE_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "46681f15-cd9b-4242-abf4-ac75fc0e96e0",
+      "type": "adjValue",
+      "data": {
+       "variable": "MARTIAL_WEAPONS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "2a20e1c3-9044-46e0-bc30-443313773295",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMED_ATTACKS",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "1e272994-fdfb-4f2e-8a83-d6773adc2cb0",
+      "type": "adjValue",
+      "data": {
+       "variable": "LIGHT_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "22ed4b1b-c9d4-4fe8-a1e0-11bf8b4b8f31",
+      "type": "adjValue",
+      "data": {
+       "variable": "MEDIUM_ARMOR",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "0ce5d05e-4924-4ca6-9ba0-0e0b041ca3dd",
+      "type": "adjValue",
+      "data": {
+       "variable": "UNARMORED_DEFENSE",
+       "value": {
+        "value": "T"
+       }
+      }
+     },
+     {
+      "id": "9ad8b765-f317-4075-ba57-701b88f97c51",
+      "type": "setValue",
+      "data": {
+       "variable": "CLASS_DC",
+       "value": {
+        "value": "T",
+        "attribute": "ATTRIBUTE_STR"
+       }
+      }
+     }
+    ],
+    "trait_id": 3627,
+    "artwork_url": "https://images.demiplane.com/elements/pathfinder-2e/classes/class-barbarian-rm-detail-2.png?format=webp&quality=90&width=1920",
+    "content_source_id": 256,
+    "version": "1.0",
+    "uuid": 2985901116709293,
+    "skill_training_base": 3,
+    "deprecated": null,
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Classes.aspx?ID=57",
+      "book": "Player Core 2",
+      "page": "70"
+     }
+    }
+   }
+  },
+  "roll_history": null,
+  "custom_operations": null,
+  "meta_data": {
+   "reset_hp": true
+  },
+  "options": {
+   "dice_roller": true,
+   "auto_detect_prerequisites": true
+  },
+  "variants": null,
+  "content_sources": {
+   "enabled": [
+    1,
+    8,
+    7,
+    256
+   ]
+  },
+  "operation_data": {
+   "selections": {
+    "class-feature-31305_71e76b2a-d8a7-4911-b378-b1dea99dfcae": "31311",
+    "ancestry_eabb4cd7-5aad-4f7c-a712-95d5e272bcf3": "ATTRIBUTE_STR",
+    "ancestry_da9c1890-53ff-4033-8396-da52153bd63c": "ATTRIBUTE_CON",
+    "background_a3a6f86f-61a9-4e47-adc4-b172f67450d0": "3cf132bd-87e1-4b9d-bd5f-1eb07b95ab88",
+    "background_1d4dc5f2-7b61-4117-b46d-c23676545017": "ATTRIBUTE_CON",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-0": "SKILL_INTIMIDATION",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-1": "SKILL_SURVIVAL",
+    "class_720d2fe6-f042-4353-8313-1293375b1301-2": "SKILL_MEDICINE",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29": "20725",
+    "ancestry-section-2707339574403411_9f26290c-a2db-4c45-9b34-5053e60c106d-0": "20383",
+    "ancestry-section-491735390724817_9f26290c-a2db-4c45-9b34-5053e60c106d-1": "20379",
+    "class-feature-30965_d900cf62-993b-4f6b-a497-33345c8419f6": "ATTRIBUTE_STR",
+    "class-feature-30965_4a800419-f7d5-43a3-8f4a-b03a8e76eb37": "ATTRIBUTE_DEX",
+    "class-feature-30965_ff531ab1-3d9a-43a0-b9c4-d7c29af9e830": "ATTRIBUTE_CON",
+    "class-feature-30965_18fee4ba-a9a5-4f9c-85f4-fad3f73e0480": "ATTRIBUTE_WIS",
+    "class-feature-30966_fcc45fe6-efc8-4ea6-b0ec-5070f870f8db": "ATTRIBUTE_STR",
+    "class-feature-30966_3909a5dd-1df6-4f6b-a287-17275228e686": "ATTRIBUTE_DEX",
+    "class-feature-30966_a36ab775-c49c-408f-a84a-dccef98a9243": "ATTRIBUTE_CON",
+    "class-feature-30966_b6deef7d-13fb-497a-9f2e-607954bfbf29": "ATTRIBUTE_WIS",
+    "class-feature-31093_fc073e4e-1a68-45b2-8550-a4caab054e1a": "31322",
+    "class-feature-31094_fe85dde8-7e7f-413f-8a65-fd97b554d4aa": "31274",
+    "class-feature-31203_5799ef5d-897c-404b-94e1-9fbb159bcecf": "31330",
+    "class-feature-31096_df1d64ab-7bd4-45fa-b544-0db2e3cdfca7": "31913",
+    "class-feature-30986_b494f324-953d-4d8c-a838-6e48b2e029e2": "SKILL_ATHLETICS",
+    "class-feature-30987_17424b70-0636-4c0e-b966-7f90256afc0b": "SKILL_INTIMIDATION",
+    "class-feature-31305_71e76b2a-d8a7-4911-b378-b1dea99dfcae_31311_9d9a9189-84ee-4049-9e91-b16fbfb32ac6": "0139e719-7b86-4332-b4fa-fb74b10a219b",
+    "background_7b2692a9-9828-43b2-8af1-a1c72a1c598f": "SKILL_ACROBATICS",
+    "ancestry-section-5742419753466526_3fd6a268-771b-49fc-93ed-9b53695d1a29_20725_83b68400-3b2c-4602-83c1-f9542281ce83": "SKILL_CRAFTING",
+    "class-feature-30975_7321a331-60eb-4fc6-a9cb-e76f92b16cef": "19946",
+    "class-feature-30970_8be52fe8-0e0f-4c15-be23-13943282f27f": "20636",
+    "class-feature-30977_160efbb6-db1f-4f36-a12d-f231990c4669": "20439",
+    "class-feature-30978_0856cfe8-16ef-4039-a351-9ad0336b7bdf": "20268"
+   }
+  },
+  "spells": null,
+  "companions": null,
+  "campaign_id": 42
+ },
+ "content": {
+  "feats_features": {
+   "generalAndSkillFeats": [
+    {
+     "id": 19946,
+     "operations": null,
+     "name": "Battle Medicine",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Medicine"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": "You're holding or wearing a healer's toolkit.",
+     "access": null,
+     "description": "You can patch up wounds, even in combat. Attempt a Medicine check with the same DC as for [Treat Wounds](link_action_19864) and restore the corresponding amount of HP; this doesn’t remove the wounded condition. As with [Treat Wounds](link_action_19864), you can attempt checks against higher DCs if you have the minimum proficiency rank. The target is then immune to your Battle Medicine for 1 day. This does not make them immune to, or otherwise count as, [Treat Wounds](link_action_19864).",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5125",
+       "book": "Player Core",
+       "page": "253"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1442,
+      1433,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 6504518758038491,
+     "availability": null
+    },
+    {
+     "id": 20267,
+     "operations": [
+      {
+       "id": "2670c39d-5daa-4468-a12c-b2f798e7592f",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19624,
+        "text": "**Intimidating Glare** Demoralize loses the [auditory](link_trait_1469) trait and gains the [visual](link_trait_1479) trait, and you don't take a penalty if the creature doesn't understand your language."
+       }
+      }
+     ],
+     "name": "Intimidating Glare",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Intimidation"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You can [Demoralize](link_action_19624) with a mere glare. When you do, [Demoralize](link_action_19624) loses the [auditory](link_trait_1469) trait and gains the [visual](link_trait_1479) trait, and you don't take a penalty if the creature doesn't understand your language.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5162",
+       "book": "Player Core",
+       "page": "257"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1459441583765688,
+     "availability": null
+    },
+    {
+     "id": 20439,
+     "operations": [
+      {
+       "id": "54abe67c-7c90-4860-9283-eab6f55831fc",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19613,
+        "text": "**Quick Coercion** You can Coerce a creature after 1 round of conversation instead of 1 minute. You still can't Coerce a creature in the midst of combat, or without engaging in a conversation."
+       }
+      }
+     ],
+     "name": "Quick Coercion",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "trained in Intimidation"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You can bully others with just a few choice implications. You can [Coerce](link_action_19613) a creature after 1 round of conversation instead of 1 minute. You still can't [Coerce](link_action_19613) a creature in the midst of combat, or without engaging in a conversation.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5193",
+       "book": "Player Core",
+       "page": "260"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3032738751287320,
+     "availability": null
+    },
+    {
+     "id": 20636,
+     "operations": [
+      {
+       "id": "9158d4ea-525d-4c5c-b52b-2de743e51cff",
+       "type": "addBonusToValue",
+       "data": {
+        "variable": "MAX_HEALTH_CLASS_PER_LEVEL",
+        "value": 1,
+        "text": ""
+       }
+      }
+     ],
+     "name": "Toughness",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "Your body can withstand more punishment than most before succumbing. Increase your maximum Hit Points by your level. You reduce the DC of recovery checks by 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5227",
+       "book": "Player Core",
+       "page": "263"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "value": "@actor.level",
+         "selector": "hp"
+        },
+        {
+         "key": "ActiveEffectLike",
+         "mode": "subtract",
+         "path": "system.attributes.dying.recoveryDC",
+         "value": 1
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 1399083345197955,
+     "availability": null
+    },
+    {
+     "id": 20268,
+     "operations": [
+      {
+       "id": "459d9413-6e98-4bc1-a071-c2c630421cef",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "d7ea36e5-eb9a-46f4-9e34-9ca9ab547b7c",
+          "name": "ATTRIBUTE_STR",
+          "data": {
+           "name": "ATTRIBUTE_STR",
+           "type": "attr",
+           "value": {
+            "value": 5,
+            "partial": false
+           }
+          },
+          "type": "attr",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": 5
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "524f15d7-f435-494c-9fe9-3bd398720aae",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SKILL_INTIMIDATION",
+           "value": "2",
+           "type": " Circumstance",
+           "text": "When you Coerce or Demoralize, and you ignore the penalty for not sharing a language."
+          }
+         }
+        ],
+        "falseOperations": [
+         {
+          "id": "7ce035dd-0b6e-46ee-ac27-9dc4ba7a8157",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SKILL_INTIMIDATION",
+           "value": "1",
+           "type": " Circumstance",
+           "text": "When you Coerce or Demoralize, and you ignore the penalty for not sharing a language."
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "29e44cbf-3d3e-4aac-b4ec-fb0f24dd35b2",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19613,
+        "text": "**Intimidating Prowess** You ignore the penalty for not sharing a language."
+       }
+      },
+      {
+       "id": "c7563370-9280-40d0-89f1-fb185cec080c",
+       "type": "injectText",
+       "data": {
+        "type": "action",
+        "id": 19624,
+        "text": "**Intimidating Prowess** You ignore the penalty for not sharing a language."
+       }
+      }
+     ],
+     "name": "Intimidating Prowess",
+     "actions": null,
+     "level": 2,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Strength +3",
+      "expert in Intimidation"
+     ],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "In situations where you can physically menace the target when you [Coerce](link_action_19613) or [Demoralize](link_action_19624), you gain a +1 circumstance bonus to your Intimidation check and you ignore the penalty for not sharing a language. If your Strength modifier is +5 or higher and you are a master in Intimidation, this bonus increases to +2.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5163",
+       "book": "Player Core",
+       "page": "257"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "FlatModifier",
+         "type": "circumstance",
+         "value": 1,
+         "selector": "intimidation",
+         "predicate": [
+          "target:physically-menaced",
+          {
+           "or": [
+            "action:coerce",
+            "action:demoralize"
+           ]
+          }
+         ]
+        },
+        {
+         "key": "AdjustModifier",
+         "mode": "upgrade",
+         "slug": "intimidating-prowess",
+         "value": 2,
+         "selector": "intimidation",
+         "predicate": [
+          {
+           "gte": [
+            "attribute:str:mod",
+            5
+           ]
+          },
+          {
+           "gte": [
+            "skill:itm:rank",
+            3
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1437,
+      1438
+     ],
+     "content_source_id": 3,
+     "version": "1.0",
+     "uuid": 3575260471616560,
+     "availability": null
+    }
+   ],
+   "classFeats": [
+    {
+     "id": 31322,
+     "operations": [
+      {
+       "id": "dc6cbb99-e444-40ff-943d-fe2c85e37460",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "d87cfe69-387c-4bb5-bf22-8c2d23444c99",
+          "name": "ACTIVE_MODES",
+          "data": {
+           "name": "ACTIVE_MODES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "rage"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "395a70a6-4eb9-4157-bed0-3b26f7f4a153",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SAVE_FORT",
+           "value": 2,
+           "type": "status",
+           "text": "against emotion effects."
+          }
+         },
+         {
+          "id": "e1112047-079e-4489-abf2-235509bd896b",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SAVE_REFLEX",
+           "value": 2,
+           "type": "status",
+           "text": "against emotion effects."
+          }
+         },
+         {
+          "id": "8edab446-8350-4a02-8689-2c5bca3e33a7",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SAVE_WILL",
+           "value": 2,
+           "type": "status",
+           "text": "against emotion effects."
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Draconic Arrogance",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Dragon Instinct"
+     ],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Few can sway you from your goals while the fury of combat fills you. While [raging](link_feat_31184), you gain a +2 status bonus to saving throws against [emotion](link_trait_1486) effects.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5808",
+       "book": "Player Core 2",
+       "page": "77"
+      }
+     },
+     "traits": [
+      3627,
+      1455
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5223511570978344,
+     "availability": null
+    },
+    {
+     "id": 31200,
+     "operations": [],
+     "name": "Quick-Tempered",
+     "actions": "FREE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "You roll initiative.",
+     "requirements": "You are not encumbered or wearing heavy armor.",
+     "access": "",
+     "description": "So long as you are able to move freely, your fury is instinctive and instantaneous. You [Rage](link_feat_31184).",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8555482895940595,
+     "availability": null
+    },
+    {
+     "id": 31184,
+     "operations": [
+      {
+       "id": "1c787182-763c-4b65-a5b7-4b518f929bd9",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "mode",
+        "abilityBlockId": 31008
+       }
+      },
+      {
+       "id": "954a59d3-13d3-40a9-a456-321f12602080",
+       "type": "createValue",
+       "data": {
+        "variable": "RAGE_DAMAGE",
+        "value": 2,
+        "type": "num"
+       }
+      },
+      {
+       "id": "d13045d5-11c3-4897-83ee-660116a1cf84",
+       "type": "createValue",
+       "data": {
+        "variable": "RAGE_DAMAGE_TYPE",
+        "value": "",
+        "type": "str"
+       }
+      }
+     ],
+     "name": "Rage",
+     "actions": "ONE-ACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "You aren’t fatigued or raging.",
+     "access": "",
+     "description": "You tap into your inner fury and begin raging. You gain a number of temporary Hit Points equal to your level plus your Constitution modifier (⬆️{{level+attribute\\_con}}). While you are raging:\n\n*   You deal 2 additional damage on melee [Strikes](link_action_19856). This additional damage is halved if your weapon or [unarmed](link_trait_2398) attack is [agile](link_trait_1569).\n    \n*   You can’t use actions with the [concentrate](link_trait_1432) trait unless they also have the [rage](link_trait_1455) trait. You can [Seek](link_action_19845) while raging.\n    \n\nRage lasts for 1 minute, until you fall unconscious, or until the encounter ends, whichever comes first. You can’t voluntarily stop raging. When you stop raging, you lose any remaining temporary Hit Points from Rage, and can’t gain temporary Hit Points from using the Rage action again for 1 minute.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": true
+     },
+     "traits": [
+      3627,
+      1432,
+      1486,
+      1448
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 952294454471782,
+     "availability": null
+    },
+    {
+     "id": 31274,
+     "operations": [
+      {
+       "id": "d7dfe43f-863c-4f79-8451-17a8f40f1d8c",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "sense",
+        "abilityBlockId": 20773
+       }
+      }
+     ],
+     "name": "Acute Scent",
+     "actions": null,
+     "level": 2,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "When your anger is heightened, your sense of smell improves. While you’re [raging](link_feat_31184), you gain [imprecise scent](link_sense_20773) with a range of 30 feet.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5812",
+       "book": "Player Core 2",
+       "page": "77"
+      }
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 4240508202101846,
+     "availability": null
+    },
+    {
+     "id": 31330,
+     "operations": [],
+     "name": "Second Wind",
+     "actions": null,
+     "level": 2,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You can enter a second rage, but afterward you need to catch your breath. When you [Rage](link_feat_31184), you can choose to gain temporary HP from the [Rage](link_feat_31184) even if 1 minute hasn’t passed (or a full turn if you have the [revitalizing rage](link_class-feature_31241) class feature). If you do, once this [Rage](link_feat_31184) ends you become fatigued until you rest for 10 minutes.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5816",
+       "book": "Player Core 2",
+       "page": "77"
+      }
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 6789203611366947,
+     "availability": null
+    },
+    {
+     "id": 31913,
+     "operations": [],
+     "name": "Dragon's Rage Breath",
+     "actions": "TWO-ACTIONS",
+     "level": 6,
+     "rarity": "COMMON",
+     "prerequisites": [
+      "Dragon Instinct"
+     ],
+     "frequency": "once per 10 minutes",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You breathe deeply and exhale powerful energy in a 30-foot cone, dealing 1d6 damage per level to each creature in the area with a basic Reflex save against your class DC. The damage type matches your instinct’s dragon breath, and this action gains the trait of your dragon instinct’s tradition.",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=5827",
+       "book": "Player Core 2",
+       "page": "79"
+      }
+     },
+     "traits": [
+      3627,
+      1432,
+      1455
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 2977963114878118,
+     "availability": null
+    }
+   ],
+   "ancestryFeats": [
+    {
+     "id": 20379,
+     "operations": null,
+     "name": "Orc Ferocity",
+     "actions": "REACTION",
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "once per day",
+     "cost": null,
+     "trigger": "You would be reduced to 0 Hit Points but not immediately killed.",
+     "requirements": null,
+     "access": null,
+     "description": "Fierceness in battle runs through your blood, and you refuse to fall from your injuries no matter how terrible they may be. You avoid being knocked out and remain at 1 Hit Point, and your wounded condition increases by 1.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4514",
+       "book": "Player Core",
+       "page": "72"
+      },
+      "foundry": {
+       "rules": []
+      }
+     },
+     "traits": [
+      1461
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 2719532749655939,
+     "availability": null
+    },
+    {
+     "id": 20383,
+     "operations": [
+      {
+       "id": "2dd7b02a-cd8b-463a-92f2-ab5cc561acbf",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "1461"
+       }
+      },
+      {
+       "id": "64e732e6-5509-4cea-940b-6ec4cc9b9c14",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "falchion"
+       }
+      },
+      {
+       "id": "c790f41a-74bd-4fa8-aee6-681d737938f5",
+       "type": "adjValue",
+       "data": {
+        "variable": "WEAPON_FAMILIARITY",
+        "value": "greataxe"
+       }
+      }
+     ],
+     "name": "Orc Weapon Familiarity",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "In combat, you favor the brutal weapons that are traditional for your orc ancestors. You gain access to all uncommon weapons with the orc trait. You have familiarity with weapons with the [orc](link_trait_1461) trait plus the [falchion](link_item_6949) and [greataxe](link_item_7007)—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.\n\nAt 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.",
+     "special": null,
+     "type": "feat",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Feats.aspx?ID=4518",
+       "book": "Player Core",
+       "page": "72"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "MartialProficiency",
+         "slug": "martial-orc-weapons",
+         "label": "PF2E.SpecificRule.MartialProficiency.MartialOrcWeapons",
+         "sameAs": "simple",
+         "definition": [
+          {
+           "or": [
+            {
+             "and": [
+              "item:trait:orc",
+              "item:category:martial"
+             ]
+            },
+            "item:base:falchion",
+            "item:base:greataxe"
+           ]
+          }
+         ]
+        },
+        {
+         "key": "MartialProficiency",
+         "slug": "advanced-orc-weapons",
+         "label": "PF2E.SpecificRule.MartialProficiency.AdvancedOrcWeapons",
+         "sameAs": "martial",
+         "definition": [
+          "item:trait:orc",
+          "item:category:advanced"
+         ]
+        },
+        {
+         "key": "CriticalSpecialization",
+         "predicate": [
+          {
+           "gte": [
+            "self:level",
+            5
+           ]
+          },
+          {
+           "or": [
+            "item:trait:orc",
+            "item:base:falchion",
+            "item:base:greataxe"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     },
+     "traits": [
+      1461
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 1555669153126318,
+     "availability": null
+    }
+   ],
+   "otherFeats": [
+    {
+     "id": 31311,
+     "operations": [
+      {
+       "id": "0dd133d0-43d8-4c22-ac1a-47ac11b2d71f",
+       "type": "createValue",
+       "data": {
+        "variable": "RAGE_DAMAGE",
+        "value": null,
+        "type": "num"
+       }
+      },
+      {
+       "id": "b34534ae-6da9-4ca3-8a62-d359823d71dc",
+       "type": "createValue",
+       "data": {
+        "variable": "RAGE_DAMAGE_TYPE",
+        "value": "",
+        "type": "str"
+       }
+      },
+      {
+       "id": "777532e8-5e7f-456f-aa66-89adb3a50712",
+       "type": "select",
+       "data": {
+        "title": "Select a type of Dragon",
+        "modeType": "PREDEFINED",
+        "optionType": "CUSTOM",
+        "optionsPredefined": [
+         {
+          "id": "1d4e329a-7241-4658-9e61-1dfea6d9b792",
+          "type": "CUSTOM",
+          "title": "Adamantine",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** bludgeoning",
+          "operations": [
+           {
+            "id": "d9685835-e236-4dd5-9f1e-096ea2695683",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "bludgeoning"
+            }
+           },
+           {
+            "id": "41311aad-3c37-4cd2-bd92-d648f27a4c3a",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "bludgeoning, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "c608aad4-e77b-42a5-ad18-0c1df3792901",
+          "type": "CUSTOM",
+          "title": "Barrage",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** force",
+          "operations": [
+           {
+            "id": "6b4f4cfd-8d18-4f66-931d-0f4521705e5b",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "force"
+            }
+           },
+           {
+            "id": "cd8f2e80-9225-4a1c-bf6a-d37b1e1df622",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "force, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "25aebff0-a046-445a-901e-6edc3ac4451e",
+          "type": "CUSTOM",
+          "title": "Bog",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** acid",
+          "operations": [
+           {
+            "id": "ea49a9e4-1f98-41e2-bde0-2d5ef2398014",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "acid"
+            }
+           },
+           {
+            "id": "a8b0d001-ad96-47e9-bc0a-96bca06c178a",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "acid, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "dfa95766-9316-4a1e-adf7-5818671a11f5",
+          "type": "CUSTOM",
+          "title": "Brine",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** bludgeoning",
+          "operations": [
+           {
+            "id": "ab0567bd-a9be-4dfd-8594-3095b9bbab46",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "bludgeoning"
+            }
+           },
+           {
+            "id": "a521dff5-7b20-4625-806a-0aaa415073b8",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "bludgeoning, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "68f7fbb5-9e7f-49c0-83d9-878787ab13ae",
+          "type": "CUSTOM",
+          "title": "Cinder",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "de956d01-f43c-4aaa-beb0-b81cc5009cd9",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "700193ea-a648-435f-a351-06cb85060848",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "e5b3614f-17a1-4047-b268-74306ae2ecf4",
+          "type": "CUSTOM",
+          "title": "Cloud",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** electricity",
+          "operations": [
+           {
+            "id": "6c548530-f437-46b4-9605-a3d0e7c1482c",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "electricity"
+            }
+           },
+           {
+            "id": "13cf6e43-59e3-485a-8ea1-5e15e6be127d",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "electricity, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "958101e4-3bb1-47a4-9306-a1141b8b2165",
+          "type": "CUSTOM",
+          "title": "Conspirator",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** poison",
+          "operations": [
+           {
+            "id": "7efd2e28-1d1a-4737-a32e-6de9191bde7f",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "poison"
+            }
+           },
+           {
+            "id": "3522fea4-acf2-41c5-b57c-85bccd39a12b",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "poison, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "d63809d0-f897-439e-979c-f93bf4692132",
+          "type": "CUSTOM",
+          "title": "Coral",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** bludgeoning",
+          "operations": [
+           {
+            "id": "035e4844-2d8e-4446-b47a-f8d7dab8d5fc",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "bludgeoning"
+            }
+           },
+           {
+            "id": "5e8fb62a-101b-496a-ad17-9143e234b8bf",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "bludgeoning, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "14322213-4ca4-48d3-a159-e047974b3db1",
+          "type": "CUSTOM",
+          "title": "Crystal",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** piercing",
+          "operations": [
+           {
+            "id": "1a600e84-0329-456d-b49f-eaffb61e5c8f",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "piercing"
+            }
+           },
+           {
+            "id": "cf168f12-2c65-4cda-b7a5-80850610e622",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "350f35e3-e0cb-4ee9-a930-6ba5a1da4bd1",
+          "type": "CUSTOM",
+          "title": "Delight",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** spirit",
+          "operations": [
+           {
+            "id": "2de30142-a91e-4b94-8450-03780a8db43e",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "spirit"
+            }
+           },
+           {
+            "id": "a4e4b0ad-f6a6-42a2-8468-925d2d01115b",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "spirit, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "5216f357-4cf6-4d20-a3de-f2b7f475bbb6",
+          "type": "CUSTOM",
+          "title": "Despair",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** sonic",
+          "operations": [
+           {
+            "id": "e5460b93-9382-4ad6-8f65-ebf06ce633eb",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "sonic"
+            }
+           },
+           {
+            "id": "1692fe3b-5dd7-42b9-9cd2-9a8c19eff07e",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "sonic, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "ee11fb5b-a4ab-4cce-88e6-0268c6442b93",
+          "type": "CUSTOM",
+          "title": "Diabolic",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "342d134c-2d27-4048-9251-c5eb55fbc798",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "4ac807a4-58b4-4160-8a82-1b5a0635942e",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "3b67a74f-4e4c-4b66-aaa6-fa7bb4f17526",
+          "type": "CUSTOM",
+          "title": "Empyreal",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** spirit",
+          "operations": [
+           {
+            "id": "0fd6a38b-e1db-452a-a1b7-ce9ecb4ad7f5",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "spirit"
+            }
+           },
+           {
+            "id": "c40b26b0-6e12-45d6-ae37-ba267826572b",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "spirit, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "3a924f52-02b2-4bd2-bb06-1ca4dba19a30",
+          "type": "CUSTOM",
+          "title": "Executor",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** sonic",
+          "operations": [
+           {
+            "id": "b631717d-92c3-4e17-bcde-537c55de1866",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "sonic"
+            }
+           },
+           {
+            "id": "62b539eb-b063-4b2c-b120-ce71dda36905",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "sonic, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "f074b4e4-fd9f-4304-996e-2383c821b19a",
+          "type": "CUSTOM",
+          "title": "Forest",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** piercing",
+          "operations": [
+           {
+            "id": "86a82de5-b60b-4201-88aa-c109569aeb2c",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "piercing"
+            }
+           },
+           {
+            "id": "ca7192af-dfe1-4470-976b-188788728254",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "969b433c-f340-4dcd-9421-92a36a5e1352",
+          "type": "CUSTOM",
+          "title": "Fortune",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** force",
+          "operations": [
+           {
+            "id": "59c191ce-a7ac-42fc-ba1b-4c5a7410b50c",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "force"
+            }
+           },
+           {
+            "id": "e72317d6-d57e-4649-aaf4-efaad287dba3",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "force, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "cce097aa-3c72-4ca8-86b0-043f338163d5",
+          "type": "CUSTOM",
+          "title": "Horned",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** poison",
+          "operations": [
+           {
+            "id": "0b698fef-9555-456d-af62-12653c4eccb5",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "poison"
+            }
+           },
+           {
+            "id": "0c632d11-95f4-4893-aded-55d6247dd01a",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "poison, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "1512aa62-a15f-453d-b03e-d482134253fe",
+          "type": "CUSTOM",
+          "title": "Magma",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "19bc5f6f-fea6-457d-bf10-24a6bccdfff3",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "9e18b5ac-efbf-4eae-8754-918bde44e865",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "b860cbdc-d1e0-47ff-8e3f-62bcf0c03fcb",
+          "type": "CUSTOM",
+          "title": "Mirage",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "7bcb81c1-0c13-43ef-9752-10c3eeabc2f0",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "b1b8a50a-9663-4e38-8b07-9290932c5bb5",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "1b6a52cc-acaf-49dd-a43e-4b9fd6e577a0",
+          "type": "CUSTOM",
+          "title": "Mocking",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** bludgeoning",
+          "operations": [
+           {
+            "id": "d39371c2-329b-4af7-9773-49886a1cd14c",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "bludgeoning"
+            }
+           },
+           {
+            "id": "5c355494-6835-4187-b953-837ccec6cf3d",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "bludgeoning, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "3d0811a3-096c-4c8c-ae31-5b551670f2b9",
+          "type": "CUSTOM",
+          "title": "Oath",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** spirit",
+          "operations": [
+           {
+            "id": "36325d99-128a-4a30-ae63-b62c165cb44c",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "spirit"
+            }
+           },
+           {
+            "id": "316d8741-87b5-437f-b8e9-7439feaae143",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "spirit, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "530c2f28-2ffe-4054-9fa7-6144ac5a61a5",
+          "type": "CUSTOM",
+          "title": "Omen",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "cbc163e9-6f31-4c27-a5f5-618c0b89f024",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "6172859f-0a1b-4ca5-93ed-84c6453a82f7",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "91a3e5f9-164e-4d07-9bfd-d41b3b35aa1d",
+          "type": "CUSTOM",
+          "title": "Phase",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** force",
+          "operations": [
+           {
+            "id": "2fad2e18-fb32-4b21-bb66-5d681bb6d4b3",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "force"
+            }
+           },
+           {
+            "id": "c0068d3f-e34e-4777-a0f8-0b6a899bb308",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "force, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "f85047ae-9ac4-4ccf-a5d8-2e91177c0f2f",
+          "type": "CUSTOM",
+          "title": "Requiem",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** spirit",
+          "operations": [
+           {
+            "id": "3c1e7414-f8ae-4209-8f99-960bbb682492",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "spirit"
+            }
+           },
+           {
+            "id": "1737fda2-489d-404e-85c3-8fe6eae9e937",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "spirit, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "f2871ef0-fd69-4064-86c4-0e292033806e",
+          "type": "CUSTOM",
+          "title": "Resurrection",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** void",
+          "operations": [
+           {
+            "id": "edce1f5b-4a63-4077-a056-38dc35a0fec7",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "void"
+            }
+           },
+           {
+            "id": "f420013c-6b28-4848-b9ca-491f5f7c9a23",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "void, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "65bfbdb3-1e3b-45cd-9c05-6a2366b29ab2",
+          "type": "CUSTOM",
+          "title": "Rime",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** cold",
+          "operations": [
+           {
+            "id": "366b2c9d-3ac7-41c7-8a55-37a56ea257e1",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "cold"
+            }
+           },
+           {
+            "id": "9ee547e1-404c-430b-9abd-c8ba0bf3884e",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "cold, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "8a25b11a-7d02-465a-b3dd-04ea475ce098",
+          "type": "CUSTOM",
+          "title": "Rune",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "1496aa66-53d9-4aec-95f5-cc4a990a5efd",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "eb61dc1f-0c21-4e44-893d-117dccf46ba1",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "ec494bd2-4500-4b7a-babc-cb01a436ff8b",
+          "type": "CUSTOM",
+          "title": "Sage",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "2267c952-2531-471e-a7be-7a3825e4b048",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "a208a593-aed7-4d89-9fe9-102c8c5928ac",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "62c5d3d0-449c-44f6-902a-1f2fefac2cbc",
+          "type": "CUSTOM",
+          "title": "Sea",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** bludgeoning",
+          "operations": [
+           {
+            "id": "c4f9741b-5de2-49d2-845d-5f75b0201c28",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "bludgeoning"
+            }
+           },
+           {
+            "id": "c0a197b5-5a78-4484-b29c-082a52a5bf18",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "bludgeoning, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "a95eac51-5f1a-4245-b581-1eedeffb015c",
+          "type": "CUSTOM",
+          "title": "Sky",
+          "description": "**Tradition** Divine\n\n**Dragon Breath** electricity",
+          "operations": [
+           {
+            "id": "6db70ce7-1ee6-4f3e-838a-4702e594ebc6",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "electricity"
+            }
+           },
+           {
+            "id": "5cce4482-9901-412b-85d1-f882beda196d",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "electricity, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "cc8761a8-ca27-4948-9ee7-6091e58614fa",
+          "type": "CUSTOM",
+          "title": "Sovereign",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "c7ce626d-327d-476e-8a79-9b82c25188f3",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "a5365fbd-783b-4518-87c9-346e9cbcc66a",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "07e5dc43-8002-4df4-a881-bb69e40553e1",
+          "type": "CUSTOM",
+          "title": "Stormcrown",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** electricity",
+          "operations": [
+           {
+            "id": "5f5979c9-4769-4978-b034-2000fb3f0bbc",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "electricity"
+            }
+           },
+           {
+            "id": "1a4e5db4-7d39-42f4-8782-14d04ec17401",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "electricity, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "27f3e650-d912-4dec-9e7b-5c2db7ab228a",
+          "type": "CUSTOM",
+          "title": "Time",
+          "description": "**Tradition** Primal\n\n**Dragon Breath** force",
+          "operations": [
+           {
+            "id": "bce1aa2e-6357-45d3-a34d-d6362fd41e96",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "force"
+            }
+           },
+           {
+            "id": "0cfe621d-960e-4823-9e09-546064288b27",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "force, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "77174005-53e3-4f65-af19-1193d901cd97",
+          "type": "CUSTOM",
+          "title": "Umbral",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** void",
+          "operations": [
+           {
+            "id": "0bf7c3d8-93f9-474b-81ad-33f85f4d584b",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "void"
+            }
+           },
+           {
+            "id": "f4c07daa-4b20-4afd-92c0-be083676d691",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "void, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "cd6c59e6-fc53-4a92-bf82-79b69cb11838",
+          "type": "CUSTOM",
+          "title": "Underworld",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "6e28fcc9-c50e-45f6-a400-28fc966a368e",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "6e36cea9-260d-4fc1-b467-7e476aef05ce",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "b1da5b2d-abf6-4170-a737-2a055ac32261",
+          "type": "CUSTOM",
+          "title": "Vizier",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** fire",
+          "operations": [
+           {
+            "id": "0d7f93bd-11ec-4947-88c1-4749e6820672",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "fire"
+            }
+           },
+           {
+            "id": "32c3684e-43c3-4023-80e5-d4c55456f3bf",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "fire, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "efb3632e-103f-458a-a33b-ae647969ca07",
+          "type": "CUSTOM",
+          "title": "Vorpal",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** void",
+          "operations": [
+           {
+            "id": "dc66d873-f454-4c41-a4ed-3ed64f2e2d85",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "void"
+            }
+           },
+           {
+            "id": "0d5d01b3-9726-4a3d-b7d0-bab1b00fa9fc",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "void, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "ffe09232-9b55-4579-b0a2-8a6553be8c9f",
+          "type": "CUSTOM",
+          "title": "Wailing",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** sonic",
+          "operations": [
+           {
+            "id": "33268628-428b-4704-b01e-4083f7809a81",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "sonic"
+            }
+           },
+           {
+            "id": "cc705ea0-b558-4ff9-a8a5-dea61cf76a00",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "sonic, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "15d26a9d-77a3-4d26-aecb-98efd0cfefa5",
+          "type": "CUSTOM",
+          "title": "Whisper",
+          "description": "**Tradition** Occult\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "e9b0a2c4-2963-4331-bd9c-d4c134471125",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "51c4164c-9ca2-4fbd-935b-d22997c5671a",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         },
+         {
+          "id": "74129b08-efde-4ea4-b3a1-7cb53ac51a98",
+          "type": "CUSTOM",
+          "title": "Wish",
+          "description": "**Tradition** Arcane\n\n**Dragon Breath** mental",
+          "operations": [
+           {
+            "id": "2c135d2f-332f-4b44-824e-22d393ee7f66",
+            "type": "setValue",
+            "data": {
+             "variable": "RAGE_DAMAGE_TYPE",
+             "value": "mental"
+            }
+           },
+           {
+            "id": "1db79b3f-a7ec-4bc7-92b3-c7a0ecaa9b8d",
+            "type": "conditional",
+            "data": {
+             "conditions": [
+              {
+               "id": "a2a9def2-8c40-4ecf-aff3-79f19399310a",
+               "name": "ACTIVE_MODES",
+               "data": {
+                "name": "ACTIVE_MODES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "rage"
+              },
+              {
+               "id": "d22a94f1-f80d-411b-a50a-835aae40560e",
+               "name": "CLASS_FEATURE_NAMES",
+               "data": {
+                "name": "CLASS_FEATURE_NAMES",
+                "type": "list-str",
+                "value": []
+               },
+               "type": "list-str",
+               "operator": "INCLUDES",
+               "value": "raging resistance"
+              }
+             ],
+             "trueOperations": [
+              {
+               "id": "a32b5144-c0f5-4c8a-a620-8afc0dc0aac0",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "piercing, {{3+attribute_con}}"
+               }
+              },
+              {
+               "id": "56dda653-b22a-4cf1-9eda-21b51370c268",
+               "type": "adjValue",
+               "data": {
+                "variable": "RESISTANCES",
+                "value": "mental, {{3+attribute_con}}"
+               }
+              }
+             ],
+             "falseOperations": []
+            }
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "id": "9db0e75c-d135-4fc7-b8aa-0d9077405e86",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "127f1ed5-16e3-4f1f-99e0-72f8e1310107",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "instinct"
+         },
+         {
+          "id": "8f770751-f859-428c-87b9-9ef62cf009ff",
+          "name": "FEAT_NAMES",
+          "data": {
+           "name": "FEAT_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "NOT_INCLUDES",
+          "value": "instinct ability"
+         }
+        ],
+        "trueOperations": [],
+        "falseOperations": [
+         {
+          "id": "924cecdb-c440-4799-b197-a8ef8fa85acf",
+          "type": "setValue",
+          "data": {
+           "variable": "RAGE_DAMAGE",
+           "value": 4
+          }
+         }
+        ]
+       }
+      },
+      {
+       "id": "c7dbba94-da5d-48a5-a6dd-1958ca5067b2",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "364f964b-48f4-42a7-989d-2076912258cf",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "instinct"
+         },
+         {
+          "id": "5d81b851-c2f0-483c-bc72-c04228d99c65",
+          "name": "LEVEL",
+          "data": {
+           "name": "LEVEL",
+           "type": "num",
+           "value": 0
+          },
+          "type": "num",
+          "operator": "GREATER_THAN_OR_EQUALS",
+          "value": "7"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "ce3f13aa-c307-4300-96e8-6a38c8a40651",
+          "type": "setValue",
+          "data": {
+           "variable": "RAGE_DAMAGE",
+           "value": 8
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      },
+      {
+       "id": "2ee19a94-1e5e-47d2-942d-8be298db4e01",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "636aed4c-3a1d-48a7-98b3-04ff31f5de18",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "instinct"
+         },
+         {
+          "id": "1c99f7e4-a648-4633-8712-de437d1fc4e0",
+          "name": "CLASS_FEATURE_NAMES",
+          "data": {
+           "name": "CLASS_FEATURE_NAMES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "greater weapon specialization"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "dceaa141-5045-4214-9b6a-a93d6ec51bb5",
+          "type": "setValue",
+          "data": {
+           "variable": "RAGE_DAMAGE",
+           "value": 16
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Dragon Instinct",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You summon the fury of a mighty dragon and manifest incredible abilities. Perhaps your culture reveres draconic majesty, or you gained insights by drinking or bathing in dragon’s blood or watching a marauding wyrm burn your village. Select a type of dragon from the Dragon Instincts table as your instinct’s dragon type. These are the dragons from _Draconic Codex_, but your GM might allow you to choose dragons from other sources and determine their tradition and dragon breath type.\n\n**Instinct Ability—Draconic Rage** When you [rage](link_feat_31184), you can increase the additional damage from [Rage](link_feat_31184) from 2 to 4 and change its damage type to match that of your instinct’s dragon breath instead of the damage type for your weapon or unarmed attack. If you do this, your [Rage](link_feat_31184) action gains the trait matching your dragon instinct’s tradition, as well as the trait matching the damage type where applicable.\n\n**Specialization Ability (7th)** When you use draconic rage, you increase the additional damage from [Rage](link_feat_31184) from 4 to 8. If you have [greater weapon specialization](link_class-feature_31226), instead increase the damage from [Rage](link_feat_31184) when using draconic rage from 8 to 16.\n\n**Raging Resistance** You resist piercing damage and the damage type of your instinct’s dragon breath.\n\n#### Dragon Instincts\n\n| Dragon | Tradition | Dragon Breath |\n\n| --- | --- | --- |\n\n| Adamantine | [Primal](link_trait_1454) | bludgeoning |\n\n| Barrage | [Arcane](link_trait_1459) | force |\n\n| Bog | [Primal](link_trait_1454) | acid |\n\n| Brine | [Primal](link_trait_1454) | bludgeoning |\n\n| Cinder | [Primal](link_trait_1454) | fire |\n\n| Cloud | [Primal](link_trait_1454) | electricity |\n\n| Conspirator | [Occult](link_trait_1514) | poison |\n\n| Coral | [Primal](link_trait_1454) | bludgeoning |\n\n| Crystal | [Primal](link_trait_1454) | piercing |\n\n| Delight | [Divine](link_trait_1475) | spirit |\n\n| Despair | [Occult](link_trait_1514) | sonic |\n\n| Diabolic | [Divine](link_trait_1475) | fire |\n\n| Empyreal | [Divine](link_trait_1475) | spirit |\n\n| Executor | [Divine](link_trait_1475) | sonic |\n\n| Forest | [Primal](link_trait_1454) | piercing |\n\n| Fortune | [Arcane](link_trait_1459) | force |\n\n| Horned | [Primal](link_trait_1454) | poison |\n\n| Magma | [Primal](link_trait_1454) | fire |\n\n| Mirage | [Arcane](link_trait_1459) | mental |\n\n| Mocking | [Occult](link_trait_1514) | bludgeoning |\n\n| Oath | [Divine](link_trait_1475) | spirit |\n\n| Omen | [Occult](link_trait_1514) | mental |\n\n| Phase | [Arcane](link_trait_1459) | force |\n\n| Requiem | [Divine](link_trait_1475) | spirit |\n\n| Resurrection | [Divine](link_trait_1475) | void |\n\n| Rime | [Primal](link_trait_1454) | cold |\n\n| Rune | [Arcane](link_trait_1459) | fire |\n\n| Sage | [Occult](link_trait_1514) | mental |\n\n| Sea | [Arcane](link_trait_1459) | bludgeoning |\n\n| Sky | [Divine](link_trait_1475) | electricity |\n\n| Sovereign | [Occult](link_trait_1514) | mental |\n\n| Stormcrown | [Primal](link_trait_1454) | electricity |\n\n| Time | [Arcane](link_trait_1459) | force |\n\n| Umbral | [Occult](link_trait_1514) | void |\n\n| Underworld | [Arcane](link_trait_1459) | fire |\n\n| Vizier | [Occult](link_trait_1514) | fire |\n\n| Vorpal | [Arcane](link_trait_1459) | void |\n\n| Wailing | [Arcane](link_trait_1459) | sonic |\n\n| Whisper | [Occult](link_trait_1514) | mental |\n\n| Wish | [Arcane](link_trait_1459) | mental |",
+     "special": "",
+     "type": "feat",
+     "meta_data": {
+      "unselectable": false
+     },
+     "traits": [
+      3854
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 5431218515516264,
+     "availability": null
+    }
+   ],
+   "classFeatures": [
+    {
+     "id": 31305,
+     "operations": [
+      {
+       "id": "71e76b2a-d8a7-4911-b378-b1dea99dfcae",
+       "type": "select",
+       "data": {
+        "title": "Select an Instinct",
+        "modeType": "FILTERED",
+        "optionType": "ABILITY_BLOCK",
+        "optionsPredefined": [],
+        "optionsFilters": {
+         "id": "89962a65-677e-4e91-b488-6316618e4c07",
+         "type": "ABILITY_BLOCK",
+         "level": {},
+         "traits": [
+          "Barbarian Instinct"
+         ],
+         "abilityBlockType": "feat"
+        }
+       }
+      }
+     ],
+     "name": "Instinct",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your rage wells up from a dominant instinct—one you learned from a tradition or that comes naturally to you. Your instinct gives you an ability, requires you to avoid certain behaviors, grants you increased damage and resistances at higher levels, and allows you to select feats tied to your instinct.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=57",
+       "book": "Player Core 2",
+       "page": "70"
+      }
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 2303057036392456,
+     "availability": null
+    },
+    {
+     "id": 31201,
+     "operations": [
+      {
+       "id": "8540159b-5346-457d-8364-1aab5ec26a74",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 31200
+       }
+      }
+     ],
+     "name": "Quick-Tempered",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain the [Quick-Tempered](link_feat_31200) free action, which lets you [Rage](link_feat_31184) at the slightest provocation.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8795569301966040,
+     "availability": null
+    },
+    {
+     "id": 31199,
+     "operations": [
+      {
+       "id": "a424628e-04a3-485d-9365-67d3bb996e32",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 31184
+       }
+      }
+     ],
+     "name": "Rage",
+     "actions": null,
+     "level": 1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "You gain the [Rage](link_feat_31184) action, which lets you fly into a frenzy.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {},
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 77536608853264,
+     "availability": null
+    },
+    {
+     "id": 31202,
+     "operations": [
+      {
+       "id": "1fbde685-acc0-41a5-a74d-78db3c8fcd19",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "167a7bef-aacb-4105-92b3-7e6782c7f16f",
+          "name": "ACTIVE_MODES",
+          "data": {
+           "name": "ACTIVE_MODES",
+           "type": "list-str",
+           "value": [
+            "RAGE"
+           ]
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "rage"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "5a352e03-d782-4ebc-af09-10c0226ac2ea",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SPEED",
+           "value": 10,
+           "type": "status",
+           "text": ""
+          }
+         }
+        ],
+        "falseOperations": [
+         {
+          "id": "e228073c-c160-48b0-8f35-b66558aa9bcc",
+          "type": "addBonusToValue",
+          "data": {
+           "variable": "SPEED",
+           "value": 5,
+           "type": "status",
+           "text": ""
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "name": "Furious Footfalls",
+     "actions": null,
+     "level": 3,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "The urge to fight drives you ever forward. You gain a +5-foot status bonus to your Speed. This bonus increases to +10 feet while you’re [raging](link_feat_31184).",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=57",
+       "book": "Player Core 2",
+       "page": "70"
+      }
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 8873842989597715,
+     "availability": null
+    },
+    {
+     "id": 31233,
+     "operations": [
+      {
+       "id": "20b895ac-19a1-475a-a227-161c6a0516cd",
+       "type": "adjValue",
+       "data": {
+        "variable": "SIMPLE_WEAPONS",
+        "value": {
+         "value": "E"
+        }
+       }
+      },
+      {
+       "id": "3dd24782-19eb-4701-8cfa-92a5af385967",
+       "type": "adjValue",
+       "data": {
+        "variable": "MARTIAL_WEAPONS",
+        "value": {
+         "value": "E"
+        }
+       }
+      },
+      {
+       "id": "b31f7803-49d1-46a7-adb9-82a94047fb1b",
+       "type": "adjValue",
+       "data": {
+        "variable": "UNARMED_ATTACKS",
+        "value": {
+         "value": "E"
+        }
+       }
+      },
+      {
+       "id": "e58cbbff-a5ac-4ea6-99e6-10b88bb70342",
+       "type": "conditional",
+       "data": {
+        "conditions": [
+         {
+          "id": "179dbd84-b9ae-4de9-a54d-c03468e0bee4",
+          "name": "ACTIVE_MODES",
+          "data": {
+           "name": "ACTIVE_MODES",
+           "type": "list-str",
+           "value": []
+          },
+          "type": "list-str",
+          "operator": "INCLUDES",
+          "value": "rage"
+         }
+        ],
+        "trueOperations": [
+         {
+          "id": "eea0bf5d-82e7-427a-a1ed-5e81c816fa9d",
+          "type": "adjValue",
+          "data": {
+           "variable": "WEAPON_CRITICAL_SPECIALIZATIONS",
+           "value": "simple weapons"
+          }
+         },
+         {
+          "id": "1899d196-a5e7-4c00-9733-f0f1d672dfb8",
+          "type": "adjValue",
+          "data": {
+           "variable": "WEAPON_CRITICAL_SPECIALIZATIONS",
+           "value": "martial weapons"
+          }
+         },
+         {
+          "id": "df060284-f3fe-4db4-a2a0-ab0b2c68376b",
+          "type": "adjValue",
+          "data": {
+           "variable": "WEAPON_CRITICAL_SPECIALIZATIONS",
+           "value": "unarmed attacks"
+          }
+         }
+        ],
+        "falseOperations": []
+       }
+      }
+     ],
+     "name": "Brutality",
+     "actions": null,
+     "level": 5,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": "",
+     "cost": "",
+     "trigger": "",
+     "requirements": "",
+     "access": "",
+     "description": "Your fury makes your weapons lethal. Your proficiency ranks for simple weapons, martial weapons, and unarmed attacks increase to expert. While raging, you have the critical specialization benefits for melee weapons and unarmed attacks.",
+     "special": "",
+     "type": "class-feature",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Classes.aspx?ID=57",
+       "book": "Player Core 2",
+       "page": "70"
+      }
+     },
+     "traits": [
+      3627
+     ],
+     "content_source_id": 256,
+     "version": null,
+     "uuid": 6368754972573411,
+     "availability": null
+    }
+   ],
+   "physicalFeatures": [],
+   "heritages": [
+    {
+     "id": 20725,
+     "operations": [
+      {
+       "id": "83b68400-3b2c-4602-83c1-f9542281ce83",
+       "type": "adjValue",
+       "data": {
+        "variable": "SKILL_INTIMIDATION",
+        "value": {
+         "value": "T"
+        }
+       }
+      },
+      {
+       "id": "aa4bc242-5a0b-4c42-994d-7abb940d383f",
+       "type": "giveAbilityBlock",
+       "data": {
+        "type": "feat",
+        "abilityBlockId": 20267
+       }
+      }
+     ],
+     "name": "Battle-Ready Orc",
+     "actions": null,
+     "level": -1,
+     "rarity": "COMMON",
+     "prerequisites": [],
+     "frequency": null,
+     "cost": null,
+     "trigger": null,
+     "requirements": null,
+     "access": null,
+     "description": "You descend from a line of terrifying battlefield commanders. You become trained in Intimidation, and you gain the [Intimidating Glare](link_feat_20267) skill feat.",
+     "special": "",
+     "type": "heritage",
+     "meta_data": {
+      "source": {
+       "url": "https://2e.aonprd.com/Heritages.aspx?ID=273",
+       "book": "Player Core",
+       "page": "71"
+      },
+      "foundry": {
+       "rules": [
+        {
+         "key": "GrantItem",
+         "uuid": "Compendium.pf2e.feats-srd.Item.Intimidating Glare"
+        },
+        {
+         "key": "ActiveEffectLike",
+         "mode": "upgrade",
+         "path": "system.skills.itm.rank",
+         "value": 1
+        }
+       ]
+      }
+     },
+     "traits": [
+      1461
+     ],
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 6668635773794191,
+     "availability": null
+    }
+   ],
+   "baseAbilities": [],
+   "addedAbilities": []
+  },
+  "character_traits": [
+   {
+    "id": 2399,
+    "name": "Humanoid",
+    "description": "Humanoid creatures reason and act much like [humans](link_trait_1436). They typically stand upright and have two arms and two legs.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=628",
+      "book": "Player Core",
+      "page": "457"
+     },
+     "important": false,
+     "class_trait": false,
+     "unselectable": false,
+     "ancestry_trait": false,
+     "creature_trait": true,
+     "archetype_trait": false,
+     "versatile_heritage_trait": false
+    },
+    "content_source_id": 3,
+    "uuid": 4637282396389759
+   },
+   {
+    "id": 1461,
+    "name": "Orc",
+    "description": "This indicates content from the orc ancestry.",
+    "meta_data": {
+     "source": {
+      "url": "https://2e.aonprd.com/Traits.aspx?ID=666",
+      "book": "Player Core",
+      "page": "459"
+     },
+     "ancestry_trait": true
+    },
+    "content_source_id": 3,
+    "uuid": 491210871733117
+   }
+  ],
+  "languages": [
+   "COMMON",
+   "ORCISH"
+  ],
+  "senses": {
+   "precise": [
+    {
+     "sense": {
+      "id": 20769,
+      "operations": [
+       {
+        "id": "85ad67ec-6db0-407a-a46c-a5477825b724",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_PRECISE",
+         "value": "darkvision"
+        }
+       }
+      ],
+      "name": "Darkvision",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "A creature with darkvision can see perfectly well in areas of darkness and dim light, though such vision is in black and white only. Some forms of magical darkness, such as a 4th-rank [darkness](link_spell_4552) spell, block normal darkvision.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "source": {
+        "url": "https://2e.aonprd.com/Familiars.aspx?ID=142",
+        "book": "Player Core",
+        "page": "259"
+       },
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 990708369957964,
+      "availability": null
+     },
+     "senseName": "Darkvision",
+     "range": "",
+     "type": "precise"
+    }
+   ],
+   "imprecise": [
+    {
+     "sense": {
+      "id": 21081,
+      "operations": [
+       {
+        "id": "d093403b-7e30-48b0-865b-d823f756f54c",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "hearing"
+        }
+       }
+      ],
+      "name": "Hearing",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "Hearing is the ability to perceive sound by detecting vibrations through an organ such as the ear. A creature might be undetected by you if it’s in an environment that distorts the sense, such as a noisy room. In those cases, you have to use the [Seek](link_action_19845) basic action to detect the creature.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 7294419213926000,
+      "availability": null
+     },
+     "senseName": "Hearing",
+     "range": "",
+     "type": "imprecise"
+    },
+    {
+     "sense": {
+      "id": 20773,
+      "operations": [
+       {
+        "id": "f5bdde27-0128-4c78-9b0b-052461f323e5",
+        "type": "addBonusToValue",
+        "data": {
+         "variable": "PERCEPTION",
+         "value": 2,
+         "type": "circumstance",
+         "text": "whenever you’re trying to locate an undetected creature that is within the range of your scent"
+        }
+       },
+       {
+        "id": "1e04f745-f127-4ff1-a75c-710538bd8c6d",
+        "type": "adjValue",
+        "data": {
+         "variable": "SENSES_IMPRECISE",
+         "value": "scent, 30"
+        }
+       }
+      ],
+      "name": "Scent (imprecise 30 ft)",
+      "actions": null,
+      "level": 1,
+      "rarity": "COMMON",
+      "prerequisites": [],
+      "frequency": "",
+      "cost": "",
+      "trigger": "",
+      "requirements": "",
+      "access": "",
+      "description": "You can use your sense of smell to determine the location of a creature. The GM will usually double the range if you’re downwind from the creature or halve the range if you’re upwind.\n\nIn addition, you gain a +2 circumstance bonus to Perception checks whenever you’re trying to locate an undetected creature that is within the range of your scent.",
+      "special": "",
+      "type": "sense",
+      "meta_data": {
+       "unselectable": true
+      },
+      "traits": [],
+      "content_source_id": 3,
+      "version": "1.0",
+      "uuid": 987176158247911,
+      "availability": null
+     },
+     "senseName": "Scent",
+     "range": "30",
+     "type": "imprecise"
+    }
+   ],
+   "vague": []
+  },
+  "weapons": [],
+  "inventory_flat": [
+   {
+    "id": "6f64791e-54cd-453d-8a0c-a0c01c18ebc8",
+    "item": {
+     "id": 7007,
+     "name": "Greataxe",
+     "bulk": "2",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "This large [battle axe](link_item_6737) is too heavy to wield with only one hand. Many greataxes incorporate two blades, and they are often \"bearded,\" having a hook at the bottom to increase the strength of their chopping power.",
+     "group": "WEAPON",
+     "hands": "2",
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "",
+     "meta_data": {
+      "hp": 20,
+      "bulk": {},
+      "group": "axe",
+      "range": null,
+      "runes": {
+       "potency": 0,
+       "property": [],
+       "striking": 0
+      },
+      "damage": {
+       "die": "d12",
+       "dice": 1,
+       "extra": "",
+       "damageType": "slashing"
+      },
+      "hp_max": 20,
+      "reload": "",
+      "source": {
+       "url": "https://2e.aonprd.com/Weapons.aspx?ID=376",
+       "book": "Player Core",
+       "page": "278"
+      },
+      "charges": {},
+      "foundry": {
+       "bonus": 0,
+       "items": [],
+       "rules": [],
+       "bonus_damage": 0,
+       "container_id": null,
+       "splash_damage": 0
+      },
+      "category": "martial",
+      "hardness": 5,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "broken_threshold": 10
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 5679512815152069,
+     "price": {
+      "gp": 2
+     },
+     "traits": [
+      1562
+     ],
+     "availability": null
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   },
+   {
+    "id": "3e946f3d-1515-4203-85d8-a8d2d9e8b0c6",
+    "item": {
+     "id": 7038,
+     "name": "Hide Armor",
+     "bulk": "2",
+     "level": 0,
+     "rarity": "COMMON",
+     "description": "A mix of furs, sturdy hide, and sometimes molded boiled leather, this armor provides protection due to its layers of leather, though its bulkiness slows the wearer down and decreases mobility.",
+     "group": "ARMOR",
+     "hands": null,
+     "size": "MEDIUM",
+     "craft_requirements": null,
+     "usage": "worn",
+     "meta_data": {
+      "hp": 0,
+      "bulk": {},
+      "group": "leather",
+      "runes": {
+       "potency": 0,
+       "property": []
+      },
+      "damage": {
+       "die": "",
+       "dice": 1,
+       "extra": "",
+       "damageType": ""
+      },
+      "hp_max": 0,
+      "source": {
+       "url": "https://2e.aonprd.com/Armor.aspx?ID=44",
+       "book": "Player Core",
+       "page": "273"
+      },
+      "charges": {},
+      "dex_cap": 2,
+      "foundry": {
+       "items": [],
+       "rules": [],
+       "container_id": null
+      },
+      "ac_bonus": 3,
+      "category": "medium",
+      "hardness": 0,
+      "material": {
+       "type": null,
+       "grade": null
+      },
+      "quantity": 1,
+      "strength": 2,
+      "base_item": "hide-armor",
+      "image_url": "",
+      "is_shoddy": false,
+      "starfinder": {},
+      "unselectable": false,
+      "check_penalty": -2,
+      "speed_penalty": -5,
+      "broken_threshold": 0
+     },
+     "operations": null,
+     "content_source_id": 1,
+     "version": "1.0",
+     "uuid": 7294922365634688,
+     "price": {
+      "gp": 2
+     },
+     "traits": [],
+     "availability": null
+    },
+    "is_formula": false,
+    "is_equipped": false,
+    "is_invested": false,
+    "is_implanted": false,
+    "container_contents": []
+   }
+  ],
+  "total_bulk": "5",
+  "spell_raw_data": {
+   "slots": [],
+   "list": [],
+   "focus": [],
+   "innate": [],
+   "sources": []
+  },
+  "spell_sources": [],
+  "spell_slots": [],
+  "spells": {
+   "all": [],
+   "cantrips": [],
+   "normal": [],
+   "rituals": []
+  },
+  "focus_spells": [],
+  "innate_spells": [],
+  "size": "Medium",
+  "speeds": [
+   {
+    "name": "SPEED",
+    "value": {
+     "bonus": 5,
+     "bmap": {},
+     "conditionals": [],
+     "total": 30,
+     "value": 25
+    }
+   },
+   {
+    "name": "SPEED_FLY",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_CLIMB",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_BURROW",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   },
+   {
+    "name": "SPEED_SWIM",
+    "value": {
+     "bonus": 0,
+     "bmap": {},
+     "conditionals": [],
+     "total": 5,
+     "value": 0
+    }
+   }
+  ],
+  "max_hp": 112,
+  "ac": 20,
+  "shield_item": null,
+  "armor_item": null,
+  "resist_weaks": {
+   "resists": [],
+   "weaks": [],
+   "immunes": []
+  },
+  "proficiencies": {
+   "SAVE_FORT": {
+    "total": "+14",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_REFLEX": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SAVE_WILL": {
+    "total": "+12",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ACROBATICS": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ARCANA": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_ATHLETICS": {
+    "total": "+14",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_CRAFTING": {
+    "total": "+8",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DECEPTION": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_DIPLOMACY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_INTIMIDATION": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+1  Circumstance bonus When you Coerce or Demoralize, and you ignore the penalty for not sharing a language.",
+        "source": "Intimidating Prowess"
+       }
+      ]
+     }
+    }
+   },
+   "SKILL_MEDICINE": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_NATURE": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_OCCULTISM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_PERFORMANCE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_RELIGION": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SOCIETY": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_STEALTH": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_SURVIVAL": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_THIEVERY": {
+    "total": "+2",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE____": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SPELL_DC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_ARMOR": {
+    "total": "+8",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MEDIUM_ARMOR": {
+    "total": "+8",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_ARMOR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMORED_DEFENSE": {
+    "total": "+8",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "LIGHT_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "HEAVY_BARDING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SIMPLE_WEAPONS": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "MARTIAL_WEAPONS": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ADVANCED_WEAPONS": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "UNARMED_ATTACKS": {
+    "total": "+10",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "PERCEPTION": {
+    "total": "+12",
+    "parts": {
+     "level": 6,
+     "profValue": 4,
+     "attributeMod": 2,
+     "isInheritedDefense": false,
+     "hasConditionals": true,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": [
+       {
+        "text": "+2 circumstance bonus whenever you’re trying to locate an undetected creature that is within the range of your scent",
+        "source": "Scent (imprecise 30 ft)"
+       }
+      ]
+     }
+    }
+   },
+   "CLASS_DC": {
+    "total": "+12",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 4,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_AXE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOMB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_BRAWLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CLUB": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_CROSSBOW": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_DART": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FIREARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_FLAIL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_HAMMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_KNIFE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PICK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SHIELD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SLING": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SPEAR_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_POLEARM_UNARMED_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_SWORD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_LASER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_GROUP_PROJECTILE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_SIMPLE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_MARTIAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_GUN_ADVANCED": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "WEAPON_DIVISION_ONE_HANDED_AGILE_FINESSE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CLOTH": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CHAIN": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_COMPOSITE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_LEATHER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_PLATE": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_CERAMIC": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_POLYMER": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_SKELETAL": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "ARMOR_GROUP_WOOD": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": null,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "SKILL_LORE_WARFARE": {
+    "total": "+8",
+    "parts": {
+     "level": 6,
+     "profValue": 2,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_ATTACK": {
+    "total": "+0",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   },
+   "INNATE_SPELL_DC": {
+    "total": "10",
+    "parts": {
+     "level": 0,
+     "profValue": 0,
+     "attributeMod": 0,
+     "isInheritedDefense": false,
+     "hasConditionals": false,
+     "breakdown": {
+      "bonuses": {},
+      "bonusValue": 0,
+      "baseValue": 0,
+      "conditionals": []
+     }
+    }
+   }
+  },
+  "attributes": {
+   "ATTRIBUTE_STR": {
+    "value": 4,
+    "partial": true
+   },
+   "ATTRIBUTE_DEX": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CON": {
+    "value": 4,
+    "partial": false
+   },
+   "ATTRIBUTE_INT": {
+    "value": 0,
+    "partial": false
+   },
+   "ATTRIBUTE_WIS": {
+    "value": 2,
+    "partial": false
+   },
+   "ATTRIBUTE_CHA": {
+    "value": 0,
+    "partial": false
+   }
+  },
+  "raw_data_dump": {
+   "variables": {
+    "SENSE_NAMES": {
+     "name": "SENSE_NAMES",
+     "type": "list-str",
+     "value": [
+      "DARKVISION",
+      "SCENT (IMPRECISE 30 FT)"
+     ]
+    },
+    "MODE_NAMES": {
+     "name": "MODE_NAMES",
+     "type": "list-str",
+     "value": [
+      "RAGE"
+     ]
+    },
+    "CLASS_NAMES": {
+     "name": "CLASS_NAMES",
+     "type": "list-str",
+     "value": [
+      "BARBARIAN"
+     ]
+    },
+    "ANCESTRY_NAMES": {
+     "name": "ANCESTRY_NAMES",
+     "type": "list-str",
+     "value": [
+      "ORC"
+     ]
+    },
+    "BACKGROUND_NAMES": {
+     "name": "BACKGROUND_NAMES",
+     "type": "list-str",
+     "value": [
+      "WARRIOR"
+     ]
+    },
+    "HERITAGE_NAMES": {
+     "name": "HERITAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "BATTLE-READY ORC"
+     ]
+    },
+    "CLASS_ARCHETYPE_NAMES": {
+     "name": "CLASS_ARCHETYPE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_NAMES": {
+     "name": "FEAT_NAMES",
+     "type": "list-str",
+     "value": [
+      "INTIMIDATING GLARE",
+      "ORC WEAPON FAMILIARITY",
+      "ORC FEROCITY",
+      "DRACONIC ARROGANCE",
+      "DRAGON INSTINCT",
+      "QUICK-TEMPERED",
+      "RAGE",
+      "ACUTE SCENT",
+      "BATTLE MEDICINE",
+      "TOUGHNESS",
+      "SECOND WIND",
+      "QUICK COERCION",
+      "DRAGON'S RAGE BREATH",
+      "INTIMIDATING PROWESS"
+     ]
+    },
+    "SPELL_NAMES": {
+     "name": "SPELL_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_NAMES": {
+     "name": "LANGUAGE_NAMES",
+     "type": "list-str",
+     "value": [
+      "COMMON",
+      "ORCISH"
+     ]
+    },
+    "TRAIT_NAMES": {
+     "name": "TRAIT_NAMES",
+     "type": "list-str",
+     "value": [
+      "BARBARIAN",
+      "HUMANOID",
+      "ORC"
+     ]
+    },
+    "CLASS_FEATURE_NAMES": {
+     "name": "CLASS_FEATURE_NAMES",
+     "type": "list-str",
+     "value": [
+      "ATTRIBUTE BOOSTS",
+      "BARBARIAN FEAT",
+      "INSTINCT",
+      "QUICK-TEMPERED",
+      "RAGE",
+      "SKILL FEAT",
+      "FURIOUS FOOTFALLS",
+      "GENERAL FEAT",
+      "SKILL INCREASE",
+      "BRUTALITY"
+     ]
+    },
+    "PHYSICAL_FEATURE_NAMES": {
+     "name": "PHYSICAL_FEATURE_NAMES",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_NAMES": {
+     "name": "EXTRA_ITEM_NAMES",
+     "type": "list-str",
+     "value": [
+      "FIST"
+     ]
+    },
+    "SENSE_IDS": {
+     "name": "SENSE_IDS",
+     "type": "list-str",
+     "value": [
+      "20769",
+      "20773"
+     ]
+    },
+    "MODE_IDS": {
+     "name": "MODE_IDS",
+     "type": "list-str",
+     "value": [
+      "31008"
+     ]
+    },
+    "CLASS_IDS": {
+     "name": "CLASS_IDS",
+     "type": "list-str",
+     "value": [
+      "108"
+     ]
+    },
+    "ANCESTRY_IDS": {
+     "name": "ANCESTRY_IDS",
+     "type": "list-str",
+     "value": [
+      "10"
+     ]
+    },
+    "BACKGROUND_IDS": {
+     "name": "BACKGROUND_IDS",
+     "type": "list-str",
+     "value": [
+      "764"
+     ]
+    },
+    "HERITAGE_IDS": {
+     "name": "HERITAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "20725"
+     ]
+    },
+    "CLASS_ARCHETYPE_IDS": {
+     "name": "CLASS_ARCHETYPE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "FEAT_IDS": {
+     "name": "FEAT_IDS",
+     "type": "list-str",
+     "value": [
+      "20267",
+      "20383",
+      "20379",
+      "31322",
+      "31311",
+      "31200",
+      "31184",
+      "31274",
+      "19946",
+      "20636",
+      "31330",
+      "20439",
+      "31913",
+      "20268"
+     ]
+    },
+    "SPELL_IDS": {
+     "name": "SPELL_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "LANGUAGE_IDS": {
+     "name": "LANGUAGE_IDS",
+     "type": "list-str",
+     "value": [
+      "81",
+      "89"
+     ]
+    },
+    "CLASS_FEATURE_IDS": {
+     "name": "CLASS_FEATURE_IDS",
+     "type": "list-str",
+     "value": [
+      "30965",
+      "31093",
+      "31305",
+      "31201",
+      "31199",
+      "31094",
+      "30975",
+      "31202",
+      "30970",
+      "30986",
+      "31203",
+      "30977",
+      "30966",
+      "31233",
+      "30987",
+      "31096",
+      "30978"
+     ]
+    },
+    "PHYSICAL_FEATURE_IDS": {
+     "name": "PHYSICAL_FEATURE_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "EXTRA_ITEM_IDS": {
+     "name": "EXTRA_ITEM_IDS",
+     "type": "list-str",
+     "value": []
+    },
+    "TRAIT_CLASS_BARBARIAN_IDS": {
+     "name": "TRAIT_CLASS_BARBARIAN_IDS",
+     "type": "num",
+     "value": 3627
+    },
+    "TRAIT_ANCESTRY_HUMANOID_IDS": {
+     "name": "TRAIT_ANCESTRY_HUMANOID_IDS",
+     "type": "num",
+     "value": 2399
+    },
+    "TRAIT_ANCESTRY_ORC_IDS": {
+     "name": "TRAIT_ANCESTRY_ORC_IDS",
+     "type": "num",
+     "value": 1461
+    }
+   }
+  }
+ },
+ "slim": {
+  "version": 1,
+  "dropped": {
+   "all_traits": 439,
+   "all_spells": 0,
+   "raw_data_dump.bonuses": 1,
+   "raw_data_dump.history": 1
+  }
+ },
+ "_sanitized": "user_id, timestamps, api_clients and library dumps (all_traits, all_sources, all_spells, raw_data_dump (only variables *_IDS/*_NAMES kept, WG computed-state evidence)) removed"
+}

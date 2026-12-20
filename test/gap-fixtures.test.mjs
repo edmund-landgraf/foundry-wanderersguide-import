@@ -43,7 +43,7 @@ function assertPlanContract(id, exp) {
 
 test("gap fixtures: every sanitized export produces a reportable plan", () => {
   const ids = listExportFixtures();
-  assert.ok(ids.length >= 30, `expected at least 30 PC exports, got ${ids.length}`);
+  assert.ok(ids.length >= 34, `expected at least 34 PC exports, got ${ids.length}`);
   for (const id of ids) assertPlanContract(id, load(id));
 });
 
