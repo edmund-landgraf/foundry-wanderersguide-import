@@ -18,3 +18,14 @@ Any other name/format: set it in Game Settings > Configure Settings > Blue FVTT 
 The Setup / Join (login) screens render before any module loads, so a module cannot change them.
 - Per world: Setup > edit world > "Background Image" sets the Join screen background.
 - Setup screen itself: only by editing core files (`resources/app/public/ui/backgrounds/setup.webp`), which updates overwrite.
+## Foundry v14 no-scene backdrop (#192)
+In the Foundry v14 game view, `<body>` is `body.vtt.game` and there is **no** `#main-background` element (that div only exists in the setup/join layout, which loads no modules). When no scene is drawn, v14 hides `canvas#board` (`Canvas#drawBlank`) and the page `body` shows; core sets `body { background: black }`. So `blue-fvtt.css` now paints the backdrop on `body.blue-fvtt.game` using `--blue-fvtt-background`, which `applyBackground()` sets to the configured background (or the resolved default art).
+
+The orange/red art seen in game is Foundry v14's built-in default scene "Foundry Virtual Tabletop" (`NUEDEFAULTSCENE0`, background `nue/defaultscene/fvtt-background.webp`, identical to `ui/backgrounds/setup.webp`).
+
+Default-scene rules on `ready` (GM only):
+- A scene other than Foundry's default scene is active or viewed: do nothing (never hijack it).
+- No scene active/viewed, or Foundry's default scene is showing:
+  - if a `Blue FVTT` scene exists, activate it;
+  - otherwise, if the world has no scenes or Foundry's default scene is showing, create and activate `Blue FVTT`;
+  - otherwise (world has scenes, none active) create nothing; the blue `body.game` backdrop shows.
