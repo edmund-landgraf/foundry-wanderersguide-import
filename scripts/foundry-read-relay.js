@@ -1,4 +1,5 @@
-// GM-only, read-only character source for the WGUI Foundry import relay.
+// GM-only character source for the WGUI Foundry import relay.
+// Reads stay the default. A queued Sync apply may write one mapped row at a time.
 // This does not modify the existing Wanderer's Guide -> Foundry importer.
 
 export const DEFAULT_RELAY_URL = "http://127.0.0.1:8787";
@@ -299,7 +300,141 @@ export function readFoundryCharacter(gameRef, actorId) {
       item.foundrySource = typeof sourceId === "string" && sourceId.startsWith("Compendium.") ? "compendium" : "world";
     });
   }
+  cleaned.system = cleaned.system && typeof cleaned.system === "object" ? cleaned.system : {};
+  cleaned.system.skills = preparedSkillRanks(actor);
+  cleaned.system.currency = preparedCurrency(actor);
   return cleaned;
+}
+
+function preparedSkillRanks(actor) {
+  const skills = {};
+  for (const [slug, data] of Object.entries(actor?.system?.skills ?? {})) {
+    const rank = Number(data?.rank);
+    if (!slug || !Number.isFinite(rank)) continue;
+    skills[slug] = { rank };
+  }
+  return skills;
+}
+
+function preparedCurrency(actor) {
+  const coins = actor?.inventory?.coins ?? {};
+  const amount = (key) => {
+    const value = Number(coins[key]);
+    return { value: Number.isFinite(value) ? value : 0 };
+  };
+  return { cp: amount("cp"), sp: amount("sp"), gp: amount("gp"), pp: amount("pp") };
+}
+
+const APPLY_KINDS = new Set(["name", "hp_current", "hp_temp", "hero_points", "coins", "item", "spell", "feat", "identity"]);
+const APPLY_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const PACKS_FOR_KIND = {
+  item: ["pf2e.equipment-srd"],
+  spell: ["pf2e.spells-srd"],
+  feat: ["pf2e.feats-srd", "pf2e.classfeatures"],
+  ancestry: ["pf2e.ancestries"],
+  background: ["pf2e.backgrounds"],
+  class: ["pf2e.classes"],
+  heritage: ["pf2e.heritages"],
+};
+
+export function sanitizeSyncChanges(changes) {
+  if (!Array.isArray(changes) || !changes.length || changes.length > 40) return null;
+  const clean = [];
+  for (const change of changes) {
+    if (!change || typeof change !== "object" || !APPLY_KINDS.has(change.kind)) return null;
+    if (change.kind === "name") {
+      if (typeof change.value !== "string" || !change.value.trim() || change.value.length > 200) return null;
+      clean.push({ kind: "name", value: change.value.trim() });
+      continue;
+    }
+    if (change.kind === "hp_current" || change.kind === "hp_temp" || change.kind === "hero_points") {
+      if (typeof change.value !== "number" || !Number.isFinite(change.value)) return null;
+      clean.push({ kind: change.kind, value: change.value });
+      continue;
+    }
+    if (change.kind === "coins") {
+      const coins = change.coins;
+      if (!coins || typeof coins !== "object") return null;
+      const next = {};
+      for (const key of ["cp", "sp", "gp", "pp"]) {
+        const value = Number(coins[key]);
+        if (!Number.isFinite(value) || value < 0) return null;
+        next[key] = value;
+      }
+      clean.push({ kind: "coins", coins: next });
+      continue;
+    }
+    if (typeof change.slug !== "string" || !APPLY_SLUG.test(change.slug)) return null;
+    if (change.kind === "identity") {
+      if (!["ancestry", "background", "class", "heritage"].includes(change.slot)) return null;
+      clean.push({ kind: "identity", slot: change.slot, slug: change.slug });
+      continue;
+    }
+    clean.push({ kind: change.kind, slug: change.slug, name: typeof change.name === "string" ? change.name.slice(0, 200) : change.slug });
+  }
+  return clean;
+}
+
+async function findPackItem(kind, slug, name) {
+  for (const packId of PACKS_FOR_KIND[kind] ?? []) {
+    const pack = game.packs?.get?.(packId);
+    if (!pack) continue;
+    const index = pack.indexed ? pack.index : await pack.getIndex();
+    const named = name ? index.filter((entry) => entry.name === name) : [];
+    const candidates = named.length ? named : index;
+    for (const entry of candidates) {
+      const doc = await pack.getDocument(entry._id).catch(() => null);
+      if (doc?.system?.slug === slug) return doc;
+    }
+  }
+  return null;
+}
+
+async function addPackItem(actor, kind, slug, name) {
+  if (actor.items.some((item) => item.system?.slug === slug || (name && item.name === name))) return;
+  const doc = await findPackItem(kind, slug, name);
+  if (!doc) throw new Error(`No Foundry compendium item for ${slug}.`);
+  const data = doc.toObject();
+  delete data._id;
+  await actor.createEmbeddedDocuments("Item", [data], { render: false });
+}
+
+async function replaceIdentityItem(actor, slot, slug) {
+  const current = actor.items.filter((item) => item.type === slot);
+  if (current.length) await actor.deleteEmbeddedDocuments("Item", current.map((item) => item.id), { render: false });
+  await addPackItem(actor, slot, slug);
+}
+
+async function setActorCoins(actor, coins) {
+  const have = actor.inventory?.coins ?? { cp: 0, sp: 0, gp: 0, pp: 0 };
+  const remove = {};
+  const add = {};
+  for (const key of ["cp", "sp", "gp", "pp"]) {
+    const delta = Number(coins[key] ?? 0) - Number(have[key] ?? 0);
+    if (delta > 0) add[key] = delta;
+    if (delta < 0) remove[key] = -delta;
+  }
+  if (Object.keys(remove).length) await actor.inventory.removeCoins(remove);
+  if (Object.keys(add).length) await actor.inventory.addCoins(add);
+}
+
+/** Apply queued Sync rows on the GM's Foundry actor. Unknown kinds never reach this. */
+export async function applyFoundrySyncChanges(gameRef, actorId, changes) {
+  if (!gameRef?.user?.isGM || !ACTOR_ID.test(String(actorId ?? ""))) return { ok: false, status: 403 };
+  const actor = gameRef.actors?.get?.(actorId);
+  if (!actor || actor.type !== "character") return { ok: false, status: 403 };
+  const clean = sanitizeSyncChanges(changes);
+  if (!clean) return { ok: false, status: 400 };
+  for (const change of clean) {
+    if (change.kind === "name") await actor.update({ name: change.value }, { render: false });
+    else if (change.kind === "hp_current") await actor.update({ "system.attributes.hp.value": change.value }, { render: false });
+    else if (change.kind === "hp_temp") await actor.update({ "system.attributes.hp.temp": change.value }, { render: false });
+    else if (change.kind === "hero_points") await actor.update({ "system.resources.heroPoints.value": change.value }, { render: false });
+    else if (change.kind === "coins") await setActorCoins(actor, change.coins);
+    else if (change.kind === "item" || change.kind === "spell" || change.kind === "feat") await addPackItem(actor, change.kind, change.slug, change.name);
+    else if (change.kind === "identity") await replaceIdentityItem(actor, change.slot, change.slug);
+  }
+  return { ok: true, applied: clean.length };
 }
 
 export function initialRelayStatus() {
@@ -455,7 +590,7 @@ export async function runFoundryReadRelay({
       if (signal?.aborted) break;
       if (job.type === "idle") continue;
       if (job.type === "bye") { session = null; setFoundryRelaySession(null); continue; }
-      if ((job.type !== "list" && job.type !== "actor") ||
+      if ((job.type !== "list" && job.type !== "actor" && job.type !== "apply") ||
           typeof job.requestId !== "string" || !REQUEST_ID.test(job.requestId)) {
         throw new Error("Invalid WGUI relay job.");
       }
@@ -463,6 +598,11 @@ export async function runFoundryReadRelay({
       if (job.type === "list") {
         reply.ok = true;
         reply.characters = listFoundryCharacters(gameRef);
+      } else if (job.type === "apply") {
+        const result = await applyFoundrySyncChanges(gameRef, job.actorId, job.changes);
+        reply.ok = result.ok === true;
+        reply.applied = result.applied ?? 0;
+        if (!reply.ok) reply.status = result.status ?? 502;
       } else {
         const actor = readFoundryCharacter(gameRef, job.actorId);
         reply.ok = !!actor;

@@ -159,6 +159,12 @@ best row for its import run and log kind, while retaining the previous row as
 an auditable superseded reference. `pc_import_log_highlights` stores concise
 facts such as matched counts, unresolved choices, warnings, and parity results.
 
+## Wanderer's Guide keyword snapshot
+
+`node db/tools/match-wg-class-archetypes.mjs [--target vps|local] [--source production|local] [--apply]` copies Wanderer's Guide `class_archetype` rows into `wg_source_entity_snapshot` and matches them to PF2e class features. The default source is production on `vps-ahhh`. The default target is `vps-unwh`. A run without `--apply` writes `db/reports/wg-class-archetype-matches-<target>.json` and does not change the database. These rows are not in `wg_keyword_snapshot`. Snapshot refresh rebuilds the same matches after the item alias pass so a later 049 rebuild does not drop them.
+
+`node db/tools/refresh-wg-keyword-snapshot.mjs [--target vps|local] [--source production|local] [--apply] [--apply-if-changed]` copies changed Wanderer's Guide content rows into `wg_keyword_snapshot`. The default source is production on `vps-ahhh`. The default target is `vps-unwh`. A run without `--apply` writes `db/reports/wg-keyword-snapshot-refresh-<target>.json` and does not change the database. `--apply` backs up the snapshot and match tables, upserts changed rows, rebuilds rule projections, then rebuilds catalog matches, including the item-legacy and item-punct alias pass in `db/tools/rebuild-wg-item-alias-matches.sql`. `--apply-if-changed` writes only when production has added, changed, or removed rows. `db/tools/refresh-wg-keyword-snapshot-nightly.cmd` runs that check for `vps-unwh` and then local `wgi_rules`. When the local snapshot actually changes, the same job regenerates `public/data/foundry-wg-reverse.json` and `data/match-catalog.json`.
+
 ## PF2e catalog sync
 
 `node db/tools/sync-pf2e-catalog.mjs <foundryvtt_pf2e> [--apply]` reads the checked-out PF2e packs and compares them with `pf2e_catalog_entries` in `wgi_rules`. A run without `--apply` writes `db/reports/pf2e-<version>-catalog-sync.json` and does not change the database.

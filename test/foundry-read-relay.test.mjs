@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   validateRelayUrl, validateReadConfig, listFoundryCharacters,
-  readFoundryCharacter, runFoundryReadRelay, jsonUtf8ByteLength, createRelayLease,
+  readFoundryCharacter, sanitizeSyncChanges, runFoundryReadRelay, jsonUtf8ByteLength, createRelayLease,
   sameFunctionsHost, reduceRelayStatus, initialRelayStatus, LINK_FLAG,
   generateFoundryConnectionCode, relayUrlForWorld, HOSTED_RELAY_URL, DEFAULT_RELAY_URL,
   foundryCombatPushBody,
@@ -21,7 +21,8 @@ function fixture({ isGM = true } = {}) {
   const actor = {
     id: "ACTOR123", type: "character", name: "Kota",
     folder: { id: "PARTY1", name: "The Party" },
-    system: { details: { level: { value: 3 } } },
+    system: { details: { level: { value: 3 } }, skills: { stealth: { rank: 1, totalModifier: 7 } } },
+    inventory: { coins: { cp: 0, sp: 2, gp: 5, pp: 0 } },
     items: { contents: [
       { type: "class", name: "Rogue" },
       { type: "ancestry", name: "Human" },
@@ -110,6 +111,8 @@ test("actor source strips biographies, private notes, descriptions and arbitrary
   assert.equal(data._id, "ACTOR123");
   assert.equal(data.system.details.level.value, 3);
   assert.equal(data.system.attributes.hp.value, 22);
+  assert.deepEqual(data.system.skills, { stealth: { rank: 1 } });
+  assert.deepEqual(data.system.currency, { cp: { value: 0 }, sp: { value: 2 }, gp: { value: 5 }, pp: { value: 0 } });
   assert.deepEqual(data.flags, {
     pf2e: { rulesSelections: { skill: "stealth" } },
     [LINK_FLAG]: { wgId: 42, host: "https://amba.wandersguide.site/functions/v1/", wgSelections: { "class-feature-1_op": "88" } },
@@ -385,6 +388,14 @@ test("a combat push marks hazards and ignores a non-GM or a nameless monster", (
   assert.equal(body.combatants[0].kind, "hazard");
   assert.equal(body.combatants[0].system, undefined);
   assert.equal(foundryCombatPushBody({ user: { isGM: false }, world: { id: "price-of-prophecy-test" } }, { id: "combat9" }), null);
+});
+
+test("queued Sync writes accept only mapped row kinds", () => {
+  assert.deepEqual(sanitizeSyncChanges([{ kind: "feat", slug: "quick-identification", name: "Quick Identification" }]), [
+    { kind: "feat", slug: "quick-identification", name: "Quick Identification" },
+  ]);
+  assert.equal(sanitizeSyncChanges([{ kind: "eval", slug: "quick-identification" }]), null);
+  assert.equal(sanitizeSyncChanges([{ kind: "feat", slug: "../x" }]), null);
 });
 
 test("non-GM clients do not contact the relay", async () => {
