@@ -5,6 +5,7 @@ import { classifySelections } from "./selections.js";
 import { resolveFormula, extraItemIds, containerParents } from "./formulas.js";
 import { homebrewSourceIds, isCustomItem } from "./custom-items.js";
 import { DOMAIN_BY_SPELL_SLUG } from "./domain-spells.js";
+import { missingAncestryWarnings } from "./wgui-books.js";
 // Pure mapping: WG JSON v4 export -> import plan. No Foundry globals here, so it is unit-testable in Node.
 
 export function sluggify(name) {
@@ -158,6 +159,7 @@ export function buildPlan(exp) {
   const focusBonus = Number(ct.raw_data_dump?.variables?.FOCUS_POINT_BONUS?.value ?? 0);
   const focusMax = (ct.focus_spells ?? []).length ? Math.min(3, 1 + Math.max(0, focusBonus)) : 0;
   const familiar = familiarPlan(exp);
+  const bookWarnings = missingAncestryWarnings(ch);
 
   return {
     wgId: ch.id,
@@ -174,6 +176,7 @@ export function buildPlan(exp) {
     entries,
     ...(skipped.length ? { skipped } : {}), ...(structural.length ? { structural } : {}), ...(grantedExtras.length ? { grantedExtras } : {}),
     ...(familiar ? { familiar } : {}),
+    ...(bookWarnings.length ? { bookWarnings } : {}),
   };
 }
 

@@ -2,6 +2,10 @@
 
 ## 0.2.0
 
+### Import
+
+- Warn when a Wanderer's Guide export has no ancestry and the character's enabled books omit Common Core (content source 3). API-created characters default to books `[1, 8, 7]`; core ancestries such as Human live in Common Core ([#166](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/166)).
+
 ### Tests and fixtures
 
 - Ingest seventeen campaign-42 gap-test WG exports into `test/fixtures/pcs/` (characters 85–88, 93–94, 96–97, 99–100, 101–103, 104, 107–109).

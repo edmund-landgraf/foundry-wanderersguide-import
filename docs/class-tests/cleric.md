@@ -37,7 +37,7 @@ No actor stats to compare. Screenshot (`D:\tmp\wgui-newpc\`, copy in `/workspace
 | CL1 | Deity | deity from WG | WG has no deity choice | WGUI | open ([WandersGuideUI #11](https://github.com/edmund-landgraf/WandersGuideUI/issues/11), same gap as Champion) |
 | CL2 | Doctrine | Cloistered Cleric from WG | prompt not answered | importer | open ([#42](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/42)) |
 | CL3 | Domain Initiate | Healing / Healer's Blessing from WG | no options without a deity; import hangs | importer | open ([#42](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/42)) |
-| CL4 | Human not in books | Human usable with Player Core | list_options lists Human 8, set_identity says NOT_IN_BOOKS | WGUI connector | noted (related to [WandersGuideUI #7](https://github.com/edmund-landgraf/WandersGuideUI/issues/7)) |
+| CL4 | Human not in books | Human usable with Player Core | list_options lists Human 8, set_identity says NOT_IN_BOOKS | WGUI connector | noted (related to [WandersGuideUI #7](https://github.com/edmund-landgraf/WandersGuideUI/issues/7) and [#166](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/166); Human is Common Core source 3) |
 ## Retest 2026-10-27: Liesl Starwhisper (103), Desna, on origin/main 7d96f4f
 
 Aldric (93) was left untouched. New level-1 Cleric built on local WGUI as fwi.gm@tester.com and joined to campaign 42.

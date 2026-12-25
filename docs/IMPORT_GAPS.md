@@ -18,6 +18,10 @@ Changing a feat in the Wanderer's Guide database did not change the exported JSO
 
 The WG connector cannot currently revise an already-answered choice ([WandersGuideUI #9](https://github.com/edmund-landgraf/WandersGuideUI/issues/9)). Exemplar ikon sub-choices are also not recorded in the WG export ([WandersGuideUI #10](https://github.com/edmund-landgraf/WandersGuideUI/issues/10)). These cannot be repaired safely in this importer without source evidence.
 
+API character creation writes default books `[1, 8, 7]` and does not persist Common Core (`content_source_id` 3). Remaster core ancestries such as Human (`id` 8) use content source 3, so a catalog lookup that filters on those enabled books returns no ancestry options ([#166](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/166)). The Wanderer's Guide sheet includes Common Core automatically. This importer cannot invent a missing ancestry; it reports the gap when the export has no ancestry and Common Core is absent from `content_sources.enabled`. WandersGuideUI tactics-mcp now adds Common Core when resolving ancestry and background (`booksForKind`, commit `b956d81`). Raw `find-ancestry` with only `[1, 8, 7]` still returns zero rows.
+
+
+
 ### Nested choices without PF2e targets
 
 Some `character.operation_data.selections` entries have no corresponding PF2e item or rule target. The importer records these as unresolved and leaves the choice for manual PF2e review. Automatically choosing an item would be unsafe. Resolving these requires a class-, ancestry-, or background-specific PF2e mapping with real WG evidence.
