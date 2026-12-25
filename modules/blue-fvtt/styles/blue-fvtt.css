@@ -41,17 +41,28 @@ body.blue-fvtt, body { --background-url: url("../assets/water-sky-bg.webp") !imp
 #pause img { content: url("../assets/d20-blue.webp") !important; }
 
 /* Foundry v14 game view (body.vtt.game) has no #main-background element: that div only exists in the
-   setup/join layout. When no scene is drawn, v14 hides canvas#board and body shows, and core sets
-   "body { background: black }". Paint the blue backdrop on body.game itself.
+   setup/join layout. When no scene is drawn, v14 hides canvas#board (Canvas#drawBlank) and the page
+   body shows. Core paints that backdrop with body.game / --background-url and an orange/red image.
+   Paint the blue water-and-sky art on html, body.game, and a blank #board so the backdrop always
+   shows behind the UI. !important beats core rules that sit in a higher cascade layer than modules.
    --blue-fvtt-background is set by applyBackground() (configured image or resolved default);
-   without JS it falls back to --background-url, then to the bundled art.
-   Module styles load in the "modules" cascade layer, after core "layouts", so this overrides core. */
-body.blue-fvtt.game {
+   without JS it falls back to --background-url, then to the bundled art. */
+html:has(body.blue-fvtt),
+body.blue-fvtt.game,
+body.blue-fvtt.vtt.game {
   --blue-fvtt-background: var(--background-url, url("../assets/water-sky-bg.webp"));
-  background-color: #0e1426;
-  background-image: var(--blue-fvtt-background);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  background-attachment: fixed;
+  background-color: #0e1426 !important;
+  background-image: var(--blue-fvtt-background) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+}
+body.blue-fvtt.blue-fvtt-no-scene canvas#board,
+body.blue-fvtt.blue-fvtt-no-scene #board {
+  background-color: #0e1426 !important;
+  background-image: var(--blue-fvtt-background, var(--background-url, url("../assets/water-sky-bg.webp"))) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: cover !important;
 }

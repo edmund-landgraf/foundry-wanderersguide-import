@@ -31,9 +31,37 @@ async function applyBackground() {
   const url = `url('${foundry.utils.getRoute(src)}')`;
   // --background-url feeds #main-background (setup/join layouts only).
   document.body.style.setProperty("--background-url", url);
+  document.documentElement.style.setProperty("--background-url", url);
   // Foundry v14 game view has no #main-background: with no scene drawn, canvas#board is hidden and
-  // body.game (core: background: black) is what shows. Paint the backdrop on body itself.
+  // body.game is what shows. Paint the backdrop on html and body, including inline styles so the
+  // image wins even if a core cascade layer outranks module CSS.
   document.body.style.setProperty("--blue-fvtt-background", url);
+  document.documentElement.style.setProperty("--blue-fvtt-background", url);
+  syncNoSceneBackdrop();
+}
+
+/** True when neither the active scene nor the viewed canvas scene is a real (non-default) scene. */
+function noRealSceneShowing() {
+  const active = game.scenes?.active ?? null;
+  const viewed = game.scenes?.viewed ?? (typeof canvas !== "undefined" ? canvas?.scene : null) ?? null;
+  const live = scene => scene && !isFoundryDefaultScene(scene);
+  return !live(active) && !live(viewed);
+}
+
+function syncNoSceneBackdrop() {
+  const blank = noRealSceneShowing();
+  document.body.classList.toggle("blue-fvtt-no-scene", blank);
+  if (!blank || !backdropSrc) return;
+  const url = `url('${foundry.utils.getRoute(backdropSrc)}')`;
+  // Inline body/html backgrounds beat layered core CSS if the canvas is hidden.
+  for (const el of [document.documentElement, document.body]) {
+    el.style.setProperty("background-color", "#0e1426");
+    el.style.setProperty("background-image", url);
+    el.style.setProperty("background-repeat", "no-repeat");
+    el.style.setProperty("background-position", "center");
+    el.style.setProperty("background-size", "cover");
+    el.style.setProperty("background-attachment", "fixed");
+  }
 }
 function applySheetTheme() {
   document.body.classList.toggle("blue-fvtt-sheets", game.settings.get(MOD, "sheetTheme"));
@@ -58,19 +86,17 @@ function isFoundryDefaultScene(scene) {
  * Decide what the GM client does on ready. Pure function (unit tested).
  * Returns "none" | "activate-existing" | "create".
  *  - A scene other than Foundry's default is active or viewed: never touch it ("none").
- *  - No scene active/viewed, or only Foundry's default scene is showing:
- *      - an existing "Blue FVTT" scene is activated;
- *      - otherwise, if the world has no scenes (or only the default scene is showing) a "Blue FVTT" scene is created;
- *      - otherwise (world has scenes, none active) nothing is created and the blue CSS backdrop on body shows.
+ *  - No real scene active/viewed (`!game.scenes.active` / `!canvas.scene`), including worlds
+ *    that already have other scenes: activate an existing "Blue FVTT" scene, or create one.
+ *  - Foundry's built-in default orange scene is treated as no real scene, so it is replaced
+ *    on GM load; a GM who wants it back can activate it again.
  */
-function decideDefaultScene({ isGM, sceneCount, activeScene, viewedScene, blueScene }) {
+function decideDefaultScene({ isGM, activeScene, viewedScene, blueScene }) {
   if (!isGM) return "none";
   if (activeScene && !isFoundryDefaultScene(activeScene)) return "none";
   if (viewedScene && !isFoundryDefaultScene(viewedScene)) return "none";
   if (blueScene) return blueScene.active && (viewedScene === blueScene || !viewedScene) ? "none" : "activate-existing";
-  const showingDefault = isFoundryDefaultScene(activeScene) || isFoundryDefaultScene(viewedScene);
-  if (sceneCount === 0 || showingDefault) return "create";
-  return "none";
+  return "create";
 }
 
 async function ensureDefaultScene() {
@@ -78,7 +104,6 @@ async function ensureDefaultScene() {
   const blueScene = scenes.find(s => s.name === SCENE_NAME && !isFoundryDefaultScene(s)) ?? null;
   const action = decideDefaultScene({
     isGM: game.user.isGM,
-    sceneCount: scenes.size,
     activeScene: scenes.active ?? null,
     viewedScene: scenes.viewed ?? canvas?.scene ?? null,
     blueScene
@@ -119,10 +144,12 @@ Hooks.once("setup", async () => {
 
 Hooks.on("renderGamePause", (app, html) => applyPause(html));
 
-Hooks.once("ready", () => { applyPause(); ui.pause?.render(); });
+Hooks.once("ready", () => { applyPause(); ui.pause?.render(); syncNoSceneBackdrop(); });
+Hooks.on("canvasReady", () => syncNoSceneBackdrop());
+Hooks.on("canvasTearDown", () => syncNoSceneBackdrop());
 // Default scene: a GM client makes sure the blue backdrop shows when no real scene is active.
 // See decideDefaultScene for the rules (never hijacks an active non-default scene).
-Hooks.once("ready", async () => { await ensureDefaultScene(); });
+Hooks.once("ready", async () => { await ensureDefaultScene(); syncNoSceneBackdrop(); });
 
 // Exposed for unit tests (no effect in Foundry).
-globalThis.BlueFvtt = { isFoundryDefaultScene, decideDefaultScene, ensureDefaultScene };
+globalThis.BlueFvtt = { isFoundryDefaultScene, decideDefaultScene, ensureDefaultScene, noRealSceneShowing };
