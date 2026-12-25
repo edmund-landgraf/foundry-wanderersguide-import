@@ -10,7 +10,8 @@ Put files in `D:\FoundryVTT\Data\modules\blue-fvtt\assets\` with these exact nam
 Any other name/format: set it in Game Settings > Configure Settings > Blue FVTT (file picker). Then press F5.
 
 ## What it overrides
-- `--background-url` CSS var on `<body>` (core default `ui/backgrounds/setup.webp`, used by `#main-background` when no scene is active).
+- `--background-url` CSS var on `<body>` (core default `ui/backgrounds/setup.webp`, used by `#main-background` when that element exists).
+- Foundry v14 game-view backdrop: `html`, `body.game`, and a blank `#board`, using `--blue-fvtt-background`.
 - `#pause img` src (core default `ui/pause.svg`, from `GamePause._prepareContext`) via the `renderGamePause` hook; blue band + caption via CSS.
 - `body.blue-fvtt-sheets` class (setting) enables the dark-blue PF2e sheet CSS (same rules as sheet-theme-dark-blue; disable that module to avoid doubling up).
 
@@ -18,14 +19,16 @@ Any other name/format: set it in Game Settings > Configure Settings > Blue FVTT 
 The Setup / Join (login) screens render before any module loads, so a module cannot change them.
 - Per world: Setup > edit world > "Background Image" sets the Join screen background.
 - Setup screen itself: only by editing core files (`resources/app/public/ui/backgrounds/setup.webp`), which updates overwrite.
-## Foundry v14 no-scene backdrop (#192)
-In the Foundry v14 game view, `<body>` is `body.vtt.game` and there is **no** `#main-background` element (that div only exists in the setup/join layout, which loads no modules). When no scene is drawn, v14 hides `canvas#board` (`Canvas#drawBlank`) and the page `body` shows; core sets `body { background: black }`. So `blue-fvtt.css` now paints the backdrop on `body.blue-fvtt.game` using `--blue-fvtt-background`, which `applyBackground()` sets to the configured background (or the resolved default art).
 
-The orange/red art seen in game is Foundry v14's built-in default scene "Foundry Virtual Tabletop" (`NUEDEFAULTSCENE0`, background `nue/defaultscene/fvtt-background.webp`, identical to `ui/backgrounds/setup.webp`).
+## Foundry v14 no-scene backdrop (#192)
+In the Foundry v14 game view, `<body>` is `body.vtt.game` and there is **no** `#main-background` element (that div only exists in the setup/join layout, which loads no modules). When no scene is drawn, v14 hides `canvas#board` (`Canvas#drawBlank`) and the page `body` shows. Core paints that no-scene backdrop on `body.game` (and related v14 background styling), which is why rules that only target `#main-background` / `--background-url` never change the game view.
+
+`blue-fvtt.css` paints the water-and-sky art on `html`, `body.blue-fvtt.game`, and a blank `#board`, using `--blue-fvtt-background`. `applyBackground()` sets that variable (and matching inline backgrounds while no real scene is showing) to the configured image or the resolved default art.
+
+The orange/red art seen in game is often Foundry v14's built-in default scene "Foundry Virtual Tabletop" (`NUEDEFAULTSCENE0`, background `nue/defaultscene/fvtt-background.webp`, identical to `ui/backgrounds/setup.webp`).
 
 Default-scene rules on `ready` (GM only):
 - A scene other than Foundry's default scene is active or viewed: do nothing (never hijack it).
-- No scene active/viewed, or Foundry's default scene is showing:
+- No real scene active/viewed (`!game.scenes.active` / `!canvas.scene`), including worlds that already have other scenes, or Foundry's default scene is showing:
   - if a `Blue FVTT` scene exists, activate it;
-  - otherwise, if the world has no scenes or Foundry's default scene is showing, create and activate `Blue FVTT`;
-  - otherwise (world has scenes, none active) create nothing; the blue `body.game` backdrop shows.
+  - otherwise create and activate `Blue FVTT`.

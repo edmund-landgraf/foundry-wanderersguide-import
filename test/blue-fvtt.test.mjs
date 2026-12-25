@@ -10,27 +10,37 @@ const css = readFileSync(cssPath, "utf8");
 
 function loadModule() {
   const hooks = [];
-  const body = {
-    classes: new Set(),
-    props: {},
-    classList: { add(c) { body.classes.add(c); }, toggle() {} },
-    style: { setProperty(k, v) { body.props[k] = v; } }
+  const makeEl = () => {
+    const el = {
+      classes: new Set(),
+      props: {},
+      classList: {
+        add(c) { el.classes.add(c); },
+        toggle(c, on) { if (on) el.classes.add(c); else el.classes.delete(c); }
+      },
+      style: { setProperty(k, v) { el.props[k] = v; } }
+    };
+    return el;
   };
+  const body = makeEl();
+  const documentElement = makeEl();
   const context = {
     console,
     Hooks: {
       once(name, fn) { hooks.push([name, fn]); },
       on(name, fn) { hooks.push([name, fn]); }
     },
-    document: { body, getElementById() { return null; } },
+    document: { body, documentElement, getElementById() { return null; } },
     Image: class {},
     HTMLElement: class {},
-    foundry: { utils: { getRoute: s => s } }
+    foundry: { utils: { getRoute: s => s } },
+    game: { scenes: { active: null, viewed: null }, user: { isGM: true } },
+    canvas: { scene: null }
   };
   context.globalThis = context;
   vm.createContext(context);
   vm.runInContext(source, context);
-  return { context, hooks, body };
+  return { context, hooks, body, documentElement };
 }
 
 const nue = { id: "NUEDEFAULTSCENE0", name: "Foundry Virtual Tabletop", active: true, levels: { contents: [{ background: { src: "nue/defaultscene/fvtt-background.webp" } }] } };
@@ -41,6 +51,7 @@ test("blue-fvtt.js loads and exposes decision helpers", () => {
   const { context } = loadModule();
   assert.equal(typeof context.BlueFvtt.decideDefaultScene, "function");
   assert.equal(typeof context.BlueFvtt.isFoundryDefaultScene, "function");
+  assert.equal(typeof context.BlueFvtt.noRealSceneShowing, "function");
 });
 
 test("recognizes Foundry v14's built-in default scene by id or level background", () => {
@@ -73,10 +84,10 @@ test("empty world creates the Blue FVTT scene", () => {
   assert.equal(d({ isGM: true, sceneCount: 0, activeScene: null, viewedScene: null, blueScene: null }), "create");
 });
 
-test("world with scenes but none active: activate existing Blue FVTT, else use CSS backdrop", () => {
+test("world with scenes but none active: activate existing Blue FVTT, else create it", () => {
   const d = loadModule().context.BlueFvtt.decideDefaultScene;
   assert.equal(d({ isGM: true, sceneCount: 6, activeScene: null, viewedScene: null, blueScene: blue() }), "activate-existing");
-  assert.equal(d({ isGM: true, sceneCount: 6, activeScene: null, viewedScene: null, blueScene: null }), "none");
+  assert.equal(d({ isGM: true, sceneCount: 6, activeScene: null, viewedScene: null, blueScene: null }), "create");
 });
 
 test("Foundry's default orange scene showing: switch to Blue FVTT (activate or create)", () => {
@@ -96,14 +107,34 @@ test("ready hook no longer bails just because the world has scenes", () => {
   assert.doesNotMatch(source, /game\.scenes\.size > 0\) return/);
 });
 
-test("CSS paints the v14 game-view backdrop on body.game, not only #main-background", () => {
-  const rule = css.match(/body\.blue-fvtt\.game\s*\{[^}]*\}/);
+test("noRealSceneShowing is true only when no adventure scene is active or viewed", () => {
+  const { context } = loadModule();
+  context.game.scenes.active = null;
+  context.game.scenes.viewed = null;
+  context.canvas.scene = null;
+  assert.equal(context.BlueFvtt.noRealSceneShowing(), true);
+  context.game.scenes.active = adventure;
+  context.canvas.scene = adventure;
+  assert.equal(context.BlueFvtt.noRealSceneShowing(), false);
+  context.game.scenes.active = nue;
+  context.game.scenes.viewed = nue;
+  context.canvas.scene = nue;
+  assert.equal(context.BlueFvtt.noRealSceneShowing(), true);
+});
+
+test("CSS paints the v14 game-view backdrop on body.game, html, and a blank #board", () => {
+  const rule = css.match(/body\.blue-fvtt\.game[\s\S]*?\{[^}]*\}/);
   assert.ok(rule, "missing body.blue-fvtt.game rule");
-  assert.match(rule[0], /background-image:\s*var\(--blue-fvtt-background\)/);
-  assert.match(rule[0], /background-size:\s*cover/);
+  assert.match(css, /html:has\(body\.blue-fvtt\)/);
+  assert.match(css, /background-image:\s*var\(--blue-fvtt-background\)\s*!important/);
+  assert.match(css, /background-size:\s*cover\s*!important/);
   assert.match(css, /--blue-fvtt-background:\s*var\(--background-url,\s*url\("\.\.\/assets\/water-sky-bg\.webp"\)\)/);
+  assert.match(css, /body\.blue-fvtt\.blue-fvtt-no-scene #board/);
+  assert.match(css, /#main-background/);
 });
 
 test("applyBackground sets --blue-fvtt-background on body for the configured image", () => {
   assert.match(source, /document\.body\.style\.setProperty\("--blue-fvtt-background"/);
+  assert.match(source, /document\.documentElement\.style\.setProperty\("--blue-fvtt-background"/);
+  assert.match(source, /blue-fvtt-no-scene/);
 });
