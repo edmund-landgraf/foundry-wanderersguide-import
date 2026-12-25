@@ -1289,7 +1289,7 @@ export async function planImport(exp, { host, matchCatalog = null }) {
     const feat = matched.find((x) => x.kind === "feat" && x.wgContentId === o.raw?.data?.abilityBlockId && x.data);
     if (feat) feat.data.flags[MODULE_ID] = { ...feat.data.flags[MODULE_ID], givenByCustomItem: { wgItemId: e.wgContentId, name: e.name } };
   }
-  const warnings = [...catalogInfo.warnings, ...spellSlotWarnings(exp, matched), ...assignContainers(matched, () => foundry.utils.randomID())];
+  const warnings = [...catalogInfo.warnings, ...(plan.bookWarnings ?? []), ...spellSlotWarnings(exp, matched), ...assignContainers(matched, () => foundry.utils.randomID())];
   const diff = diffPlan(plan, summarizeActor(actor));
   const homebrew = matched.filter((e) => !e.match && !e.custom && e.data);
   const coverage = auditImportCoverage(exp, { ...plan, entries: matched }, { applied: false, grantedSlugs: grantedSlugsOf(actor), choiceUsed: ctx.used, slug: sluggify });
