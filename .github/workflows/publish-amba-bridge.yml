@@ -2,8 +2,8 @@ name: Publish AMBA Bridge release
 
 on:
   push:
-    tags:
-      - "amba-bridge-v*"
+    branches:
+      - "release/amba-bridge-v*"
 
 permissions:
   contents: write
@@ -24,7 +24,8 @@ jobs:
           test -f "${source_dir}/module.json"
 
           version="$(jq -r .version "${source_dir}/module.json")"
-          test "amba-bridge-v${version}" = "${GITHUB_REF_NAME}"
+          release_tag="amba-bridge-v${version}"
+          test "release/${release_tag}" = "${GITHUB_REF_NAME}"
 
           rm -rf package
           mkdir package
@@ -39,7 +40,7 @@ jobs:
           (cd package && zip -qr ../module.zip .)
           unzip -l module.zip | grep -q 'module.json'
 
-          gh release create "${GITHUB_REF_NAME}" module.zip "${source_dir}/module.json" \
+          gh release create "${release_tag}" module.zip "${source_dir}/module.json" \
             --repo "${GITHUB_REPOSITORY}" \
             --title "AMBA Bridge ${version}" \
             --notes "Automated AMBA Bridge ${version} release."
