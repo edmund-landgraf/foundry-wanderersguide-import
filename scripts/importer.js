@@ -7,6 +7,7 @@ import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
 import { findDowntimeActivities } from "./api.js";
+import { appendDefaultExplorationActivities } from "./default-activities.js";
 import { buildPlan, downtimePlanEntries, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied, uniqueFamiliarAbility } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -1232,7 +1233,7 @@ export function forcedFields(plan, host, actor, existing) {
 
 /** Phase 1: everything an import needs, computed without writing to the world. */
 export async function planImport(exp, { host, matchCatalog = null, downtimeCatalog = null, api = null } = {}) {
-  const plan = buildPlan(exp);
+  const plan = appendDefaultExplorationActivities(buildPlan(exp), exp);
   let downtimeRows = downtimeCatalog;
   let downtimeWarning = null;
   if (downtimeRows == null && api) {
