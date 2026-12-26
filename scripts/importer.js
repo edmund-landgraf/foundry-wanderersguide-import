@@ -1393,11 +1393,11 @@ export function compendiumReviewHtml(entries = []) {
       const uuid = esc(entry.match.uuid);
       const label = esc(entry.name);
       const target = esc(entry.match.name ?? entry.name);
-      return `<li><span class="wgi-match-kind">\${esc(kind)}</span> \${label} &rarr; <a class="content-link" data-uuid="\${uuid}" data-id="\${uuid}" data-type="Item"><i class="fas fa-book-open"></i> \${target}</a></li>`;
+      return `<li><span class="wgi-match-kind">${esc(kind)}</span> ${label} &rarr; <a class="content-link" data-uuid="${uuid}" data-id="${uuid}" data-type="Item"><i class="fas fa-book-open"></i> ${target}</a></li>`;
     }).join("");
-    return `<details><summary>\${esc(kind)} (\${list.length})</summary><ul>\${items}</ul></details>`;
+    return `<details><summary>${esc(kind)} (${list.length})</summary><ul>${items}</ul></details>`;
   }).join("");
-  return `<section class="wgi-compendium-matches"><h4>Compendium matches</h4>\${groups}</section>`;
+  return `<section class="wgi-compendium-matches"><h4>Compendium matches</h4>${groups}</section>`;
 }
 
 export function reviewHtml(p) {
