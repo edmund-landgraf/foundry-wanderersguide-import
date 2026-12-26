@@ -1,0 +1,17 @@
+{
+  "AMBA_BRIDGE": {
+    "Title": "AMBA Bridge",
+    "Pickup": "Retrieve AMBA publish job",
+    "SaveCombatLog": "Save Combat Log to WGUI",
+    "EndSession": "End Session (batch unsent logs)",
+    "PairWgui": "Pair WGUI campaign",
+    "NoLiveWrites": "Combat runs locally. WGUI is updated only after End Combat.",
+    "MakeTokenArt": "Use creature art for tokens",
+    "MakeTokenArtHint": "Off: each copy gets a numbered letter token. On: use the creature's prototype art.",
+    "ImportPcTokens": "Import PC tokens (without WGUI)",
+    "ImportPcTokensHint": "Off by default. On: each active AMBA PC placeholder becomes one actorless token along the top of the scene. Skipped when the job already includes WGUI player characters.",
+    "NarrationPlay": "Read aloud to all players (right-click or Shift-click for voice and speed)",
+    "NarrationStop": "Stop narration",
+    "NarrationCancel": "Cancel narration"
+  }
+}
