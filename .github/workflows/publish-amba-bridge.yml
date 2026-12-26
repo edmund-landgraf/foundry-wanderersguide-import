@@ -14,13 +14,13 @@ jobs:
     steps:
       - name: Build and publish module archive
         env:
-          SOURCE_SHA: f2012ab754a380bb16b1eb8d811dab720b69e971
+          SOURCE_REF: main
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl -fsSL "https://github.com/edmund-landgraf/AdventureMakerByAct/archive/${SOURCE_SHA}.zip" -o source.zip
+          curl -fsSL "https://github.com/edmund-landgraf/AdventureMakerByAct/archive/refs/heads/${SOURCE_REF}.zip" -o source.zip
           unzip -q source.zip
-          source_dir="AdventureMakerByAct-${SOURCE_SHA}/foundry/amba-bridge"
+          source_dir="AdventureMakerByAct-${SOURCE_REF}/foundry/amba-bridge"
           test -f "${source_dir}/module.json"
 
           version="$(jq -r .version "${source_dir}/module.json")"
