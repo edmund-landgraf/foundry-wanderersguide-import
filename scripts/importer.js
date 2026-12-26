@@ -1380,7 +1380,7 @@ export function downtimeReviewHtml(p) {
 }
 
 export function compendiumReviewHtml(entries = []) {
-  const rows = (entries ?? []).filter((entry) => entry.match?.uuid);
+  const rows = (entries ?? []).filter((entry) => entry.match?.uuid && !["downtime-activity", "formula"].includes(entry.kind));
   if (!rows.length) return "";
   const byKind = new Map();
   for (const entry of rows) {
