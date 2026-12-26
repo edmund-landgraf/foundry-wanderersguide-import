@@ -125,9 +125,9 @@ test("database match catalog preserves the ambiguity gate", () => {
 
 test("PR74 catalog is forwarded through preview and real import planning", () => {
   const importer = readFileSync(new URL("../scripts/importer.js", import.meta.url), "utf8");
-  assert.match(importer, /previewImport\(exp, \{ host, matchCatalog = null \}\)/);
-  assert.match(importer, /const p = await planImport\(exp, \{ host, matchCatalog \}\);/);
-  assert.match(importer, /importCharacter\(exp, \{ host, matchCatalog = null,/);
+  assert.match(importer, /previewImport\(exp, \{ host, matchCatalog = null, downtimeCatalog = null, api = null \}/);
+  assert.match(importer, /const p = await planImport\(exp, \{ host, matchCatalog, downtimeCatalog, api \}\);/);
+  assert.match(importer, /importCharacter\(exp, \{ host, matchCatalog = null, downtimeCatalog = null, api = null,/);
 });
 
 test("PR74 log replacement serializes best-row updates and preserves supersession", () => {

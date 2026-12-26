@@ -6,7 +6,8 @@ import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
 import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
-import { buildPlan, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied, uniqueFamiliarAbility } from "./mapping.js";
+import { findDowntimeActivities } from "./api.js";
+import { buildPlan, downtimePlanEntries, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied, uniqueFamiliarAbility } from "./mapping.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -44,7 +45,18 @@ function homebrewItemData(entry, folderId) {
 /** Item kinds are created in this order. Deity comes after class so Deity (Cleric)'s
  *  {not:"deity"} ChoiceSet can run and record the selection before a standalone deity
  *  item exists (#143). Equipment still precedes class so ikon ChoiceSets can see gear. */
-export const APPLY_KIND_ORDER = Object.freeze(["ancestry", "heritage", "background", "lore", "equipment", "class", "deity", "feat", "spell"]);
+export const APPLY_KIND_ORDER = Object.freeze(["ancestry", "heritage", "background", "lore", "equipment", "class", "deity", "feat", "downtime-activity", "spell"]);
+
+/** Keep a GM-added downtime action. Managed copies stay in `managedIds` and are replaced on re-import. */
+export function existingDowntimeKeep(items, entry, managedIds = new Set()) {
+  const slug = entry?.slug;
+  if (!slug) return null;
+  return [...(items ?? [])].find((item) => {
+    if (managedIds.has(item.id)) return false;
+    if (item.type !== "action") return false;
+    return (item.system?.slug || sluggify(item.name)) === slug;
+  }) ?? null;
+}
 
 export function captureRuntimeState(actor) {
   if (!actor) return null;
@@ -813,8 +825,8 @@ export function summarizeActor(actor) {
 const findActor = (plan, host) => game.actors.find((a) => a.getFlag(MODULE_ID, "wgId") === plan.wgId && a.getFlag(MODULE_ID, "host") === host);
 
 /** Dry run (PLAN 8): what an import would change. Reads only; nothing is created or written. */
-export async function previewImport(exp, { host, matchCatalog = null }) {
-  const p = await planImport(exp, { host, matchCatalog });
+export async function previewImport(exp, { host, matchCatalog = null, downtimeCatalog = null, api = null } = {}) {
+  const p = await planImport(exp, { host, matchCatalog, downtimeCatalog, api });
   return { plan: p.plan, diff: p.diff, misses: p.misses, actor: p.actor, coverage: p.coverage, unresolved: p.ctx.unresolved, review: reviewHtml(p) };
 }
 
@@ -1219,18 +1231,30 @@ export function forcedFields(plan, host, actor, existing) {
 }
 
 /** Phase 1: everything an import needs, computed without writing to the world. */
-export async function planImport(exp, { host, matchCatalog = null }) {
+export async function planImport(exp, { host, matchCatalog = null, downtimeCatalog = null, api = null } = {}) {
   const plan = buildPlan(exp);
+  let downtimeRows = downtimeCatalog;
+  let downtimeWarning = null;
+  if (downtimeRows == null && api) {
+    try { downtimeRows = await findDowntimeActivities(api); }
+    catch (err) { downtimeRows = []; downtimeWarning = `Downtime catalog could not be loaded: ${err.message}`; }
+  }
+  if (downtimeRows) plan.entries.push(...downtimePlanEntries(downtimeRows));
   const index = await compendiumIndex();
   const catalogInfo = unwrapCatalog(matchCatalog);
   const catalog = normalizeMatchCatalog(catalogInfo.catalog);
   const matched = matchEntries(plan.entries, index, { catalog });
   for (const entry of matched) if (entry.kind === "class") entry.keyAbility = plan.keyAbility;
+  for (const entry of matched) {
+    if (entry.kind !== "downtime-activity" || entry.match || entry.via === "ambiguous") continue;
+    entry.unresolved = "no unambiguous PF2e action match; left unresolved (no homebrew copy created)";
+  }
   coverFeatureGaps(matched, findActor(plan, host) ?? null, index);
   const misses = missReport(matched);
   const actor = findActor(plan, host) ?? null;
   const ctx = choiceContext(exp, plan, index, actor, { semanticSuffixes: catalog.semanticSuffixes, catalog });
   for (const s of plan.structural ?? []) ctx.unresolved.push({ owner: `${s.kind}: ${s.name}`, flag: null, status: s.status, reason: s.reason });
+  for (const e of matched) if (e.kind === "downtime-activity" && e.unresolved) ctx.unresolved.push({ owner: `downtime-activity: ${e.name}`, flag: null, reason: e.unresolved });
   if (plan.familiar && familiarAbilityMinimum(plan.familiar) > 0) {
     const need = familiarAbilityMinimum(plan.familiar);
     ctx.unresolved.push({
@@ -1289,7 +1313,7 @@ export async function planImport(exp, { host, matchCatalog = null }) {
     const feat = matched.find((x) => x.kind === "feat" && x.wgContentId === o.raw?.data?.abilityBlockId && x.data);
     if (feat) feat.data.flags[MODULE_ID] = { ...feat.data.flags[MODULE_ID], givenByCustomItem: { wgItemId: e.wgContentId, name: e.name } };
   }
-  const warnings = [...catalogInfo.warnings, ...(plan.bookWarnings ?? []), ...spellSlotWarnings(exp, matched), ...assignContainers(matched, () => foundry.utils.randomID())];
+  const warnings = [...catalogInfo.warnings, ...(plan.bookWarnings ?? []), ...(downtimeWarning ? [downtimeWarning] : []), ...spellSlotWarnings(exp, matched), ...assignContainers(matched, () => foundry.utils.randomID())];
   const diff = diffPlan(plan, summarizeActor(actor));
   const homebrew = matched.filter((e) => !e.match && !e.custom && e.data);
   const coverage = auditImportCoverage(exp, { ...plan, entries: matched }, { applied: false, grantedSlugs: grantedSlugsOf(actor), choiceUsed: ctx.used, slug: sluggify });
@@ -1343,9 +1367,21 @@ export function coverageHtml(ledger) {
     + (c.dropped ? `<details class="wgi-cov-dropped"><summary>Dropped (${c.dropped})</summary>${ul(list("dropped"))}</details>` : "")
     + (c["leftover-preserved"] ? `<details><summary>Leftover-preserved (${c["leftover-preserved"]}, stored in flags.${MODULE_ID}.wgLeftovers)</summary>${ul(list("leftover-preserved"))}</details>` : "");
 }
+export function downtimeReviewHtml(p) {
+  const rows = (p.matched ?? []).filter((e) => e.kind === "downtime-activity");
+  if (!rows.length) return "";
+  const line = (e) => {
+    if (e.unresolved) return `${e.name}: ${e.unresolved}`;
+    if (e.match) return `${e.name} -> ${e.match.uuid}`;
+    return e.name;
+  };
+  return `<p>Downtime activities (${rows.length}):</p><ul>${rows.map((e) => `<li>${esc(line(e))}</li>`).join("")}</ul>`;
+}
+
 export function reviewHtml(p) {
   const li = (xs) => (xs.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "<p>none</p>");
   return `${diffHtml(p.plan, p.diff, p.misses)}`
+    + downtimeReviewHtml(p)
     + (p.homebrew.length ? `<p>World homebrew items to create or reuse (folder "${esc(HOMEBREW_FOLDER)}"):</p>${li(p.homebrew.map((e) => `${e.kind}: ${e.name}`))}` : "")
     + (p.notes.length ? `<p>Choices:</p>${li(p.notes)}` : "")
     + (p.ctx.unresolved.length ? `<p><strong>Unresolved (PF2e will ask you; nothing is guessed):</strong></p>${li(p.ctx.unresolved.map((u) => `${u.owner}${u.flag ? ` [${u.flag}]` : ""}: ${u.reason}`))}` : "")
@@ -1483,6 +1519,10 @@ async function applyImport(p, { onStep, parity, failAfter }) {
               for (const key of p.ctx.hints.keys?.get(sluggify(e.name)) ?? []) p.ctx.conflicts.set(key, `WG answer ${hints.join(", ")} for ${e.name}; PF2e's ${g.parent.name} grant fixes it (${selections.map(String).join(", ")}); kept PF2e's rule`);
             }
             continue;
+          }
+          if (kind === "downtime-activity") {
+            const keep = existingDowntimeKeep(actor.items, e, old);
+            if (keep) { e.outcome = "kept existing"; e.itemId = keep.id; continue; }
           }
           // Custom items: preserve the existing actor item and its manual edits.
           if (e.custom && existing) {
@@ -1668,9 +1708,9 @@ async function rollback({ actor, snapshot, createdActor, createdWorld, createdFo
  * Import one WG export. `confirm(planResult)` must resolve true before anything is written; returning
  * false cancels with no changes. Without a confirm callback the plan is applied directly.
  */
-export async function importCharacter(exp, { host, matchCatalog = null, onStep = () => {}, parity = false, confirm = null, failAfter = null }) {
+export async function importCharacter(exp, { host, matchCatalog = null, downtimeCatalog = null, api = null, onStep = () => {}, parity = false, confirm = null, failAfter = null } = {}) {
   const step = (s) => { console.debug(`${MODULE_ID} | ${s}`); onStep(s); };
-  const p = await planImport(exp, { host, matchCatalog });
+  const p = await planImport(exp, { host, matchCatalog, downtimeCatalog, api });
   step("plan");
   if (!p.valid) throw new Error(`plan invalid, nothing written: ${p.problems.join("; ")}`);
   if (confirm && !(await confirm(p))) {

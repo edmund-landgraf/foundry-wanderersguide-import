@@ -5,6 +5,7 @@ import { KIND_TYPES, PACK_TYPES, FORMULA_TYPES, typesForKind } from "../scripts/
 
 test("one shared kind map; catalog typeMap overrides; unknown kinds map to themselves", () => {
   assert.deepEqual(typesForKind("feat"), ["feat", "action"]);
+  assert.deepEqual(typesForKind("downtime-activity"), ["action"]);
   assert.deepEqual(typesForKind("feat", { feat: ["feat"] }), ["feat"]);
   assert.deepEqual(typesForKind("deity"), ["deity"]);
   assert.ok(PACK_TYPES.has("kit") && PACK_TYPES.has("action"));

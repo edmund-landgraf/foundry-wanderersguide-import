@@ -176,6 +176,17 @@ export function unsupportedExportMessage(json) {
   return `Export was not a JSON v4 character (version ${version}).`;
 }
 
+/** WG Downtime trait id. Catalog actions with this trait are the WGUI Downtime list. */
+export const DOWNTIME_TRAIT_ID = 1466;
+
+/** Shared downtime catalog: action ability blocks with the Downtime trait. */
+export async function findDowntimeActivities(opts) {
+  const json = await callFunction({ ...opts, fn: "find-ability-block", body: { type: "action", traits: [DOWNTIME_TRAIT_ID] } });
+  if (Array.isArray(json.data)) return json.data;
+  if (json.data && typeof json.data === "object") return [json.data];
+  throw new WgApiError(0, "find-ability-block: response did not include a downtime catalog.");
+}
+
 export async function exportCharacter(opts, id) {
   const body = { id: Number(id), format: "json" };
   let json;

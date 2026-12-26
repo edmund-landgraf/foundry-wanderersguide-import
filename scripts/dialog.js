@@ -57,7 +57,7 @@ async function runImport(ids, host, { dryRun = false, parity = false, review = t
       ui.notifications.info(`Wanderer's Guide: importing ${id}...`);
       const exp = await exportCharacter(opts(), id);
       phase = "plan";
-      const res = await importCharacter(exp, { host, matchCatalog: await loadMatchCatalog(), parity, confirm: review ? confirmPlan : null, failAfter });
+      const res = await importCharacter(exp, { host, matchCatalog: await loadMatchCatalog(), api: opts(), parity, confirm: review ? confirmPlan : null, failAfter });
       if (res.cancelled) {
         ui.notifications.info(`Wanderer's Guide: import of ${res.plan.name} cancelled; nothing changed.`);
         await ChatMessage.create({ whisper: [game.user.id], content: `<h3>WG import cancelled: ${esc(res.plan.name)}</h3><p>Nothing was written.</p>` }).catch(() => {});
@@ -79,7 +79,7 @@ async function runImport(ids, host, { dryRun = false, parity = false, review = t
 
 // Dry run (PLAN 8): fetch each export, diff it against the world, write nothing. Shown in a dialog and whispered to chat.
 async function runPreviewExport(exp, host) {
-  const { review } = await previewImport(exp, { host, matchCatalog: await loadMatchCatalog() });
+  const { review } = await previewImport(exp, { host, matchCatalog: await loadMatchCatalog(), api: opts() });
   const content = `<p><em>Preview only. Nothing was imported or changed.</em></p>${review}`;
   await ChatMessage.create({ whisper: [game.user.id], content });
 }
@@ -89,7 +89,7 @@ async function runPreview(ids, host) {
   for (const id of ids) {
     try {
       const exp = await exportCharacter(opts(), id);
-      const { review } = await previewImport(exp, { host, matchCatalog: await loadMatchCatalog() });
+      const { review } = await previewImport(exp, { host, matchCatalog: await loadMatchCatalog(), api: opts() });
       parts.push(review);
     } catch (e) {
       parts.push(`<h3>WG ${esc(id)}</h3><p>${esc(e.message)}</p>`);
@@ -177,7 +177,7 @@ export function addSheetHeaderButtons(app, buttons, { user, importLabel = "Impor
 }
 
 async function importParsedExport(exp, host, { parity = false, review = true } = {}) {
-  const res = await importCharacter(exp, { host, matchCatalog: await loadMatchCatalog(), parity, confirm: review ? confirmPlan : null, failAfter: CONFIG.wgiTest?.failAfter ?? null });
+  const res = await importCharacter(exp, { host, matchCatalog: await loadMatchCatalog(), api: opts(), parity, confirm: review ? confirmPlan : null, failAfter: CONFIG.wgiTest?.failAfter ?? null });
   if (res.cancelled) {
     ui.notifications.info(`Wanderer's Guide: import of ${res.plan.name} cancelled; nothing changed.`);
     return null;

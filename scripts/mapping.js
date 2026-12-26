@@ -59,6 +59,36 @@ function attrMod(v) {
   return 0;
 }
 
+/** WG Downtime trait id, matching WGUI Skills → Actions / Abilities → Downtime. */
+export const DOWNTIME_TRAIT_ID = 1466;
+
+function hasDowntimeTrait(row) {
+  const traits = row?.traits ?? row?.traitNames ?? [];
+  return (Array.isArray(traits) ? traits : []).some((t) => t === DOWNTIME_TRAIT_ID || t === String(DOWNTIME_TRAIT_ID) || String(t).toLowerCase() === "downtime");
+}
+
+/** Plan one downtime-activity entry per catalog action. Non-downtime rows are omitted. */
+export function downtimePlanEntries(rows) {
+  const seen = new Set();
+  const entries = [];
+  for (const row of Array.isArray(rows) ? rows : []) {
+    if (row?.type && row.type !== "action") continue;
+    if (!hasDowntimeTrait(row) || !row?.name) continue;
+    const slug = sluggify(row.name);
+    if (!slug || seen.has(slug)) continue;
+    seen.add(slug);
+    entries.push({
+      kind: "downtime-activity",
+      packType: "downtime-activity",
+      name: row.name,
+      slug,
+      wgContentId: row.id ?? null,
+      sourcePath: `downtime-catalog.${row.id ?? slug}`,
+    });
+  }
+  return entries.sort((a, b) => a.name.localeCompare(b.name));
+}
+
 export function buildPlan(exp) {
   const ch = exp.character ?? {};
   const ct = exp.content ?? {};
