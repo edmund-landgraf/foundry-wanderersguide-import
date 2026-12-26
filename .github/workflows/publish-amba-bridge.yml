@@ -1,0 +1,45 @@
+name: Publish AMBA Bridge release
+
+on:
+  push:
+    tags:
+      - "amba-bridge-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build and publish module archive
+        env:
+          SOURCE_SHA: f2012ab754a380bb16b1eb8d811dab720b69e971
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://github.com/edmund-landgraf/AdventureMakerByAct/archive/${SOURCE_SHA}.zip" -o source.zip
+          unzip -q source.zip
+          source_dir="AdventureMakerByAct-${SOURCE_SHA}/foundry/amba-bridge"
+          test -f "${source_dir}/module.json"
+
+          version="$(jq -r .version "${source_dir}/module.json")"
+          test "amba-bridge-v${version}" = "${GITHUB_REF_NAME}"
+
+          rm -rf package
+          mkdir package
+          cp "${source_dir}/module.json" package/
+          for directory in scripts styles lang templates packs assets icons images; do
+            if [ -d "${source_dir}/${directory}" ]; then
+              cp -R "${source_dir}/${directory}" package/
+            fi
+          done
+          find "${source_dir}" -maxdepth 1 -type f -name 'LICENSE*' -exec cp {} package/ \;
+
+          (cd package && zip -qr ../module.zip .)
+          unzip -l module.zip | grep -q 'module.json'
+
+          gh release create "${GITHUB_REF_NAME}" module.zip "${source_dir}/module.json" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "AMBA Bridge ${version}" \
+            --notes "Automated AMBA Bridge ${version} release."
