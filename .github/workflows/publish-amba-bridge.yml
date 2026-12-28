@@ -1,0 +1,46 @@
+name: Publish AMBA Bridge release
+
+on:
+  push:
+    branches:
+      - "release/amba-bridge-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out staged release source
+        uses: actions/checkout@v4
+
+      - name: Build and publish module archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          source_dir="${GITHUB_WORKSPACE}/release-source"
+          test -f "${source_dir}/module.json"
+
+          version="$(jq -r .version "${source_dir}/module.json")"
+          release_tag="amba-bridge-v${version}"
+          test "release/${release_tag}" = "${GITHUB_REF_NAME}"
+
+          rm -rf package
+          mkdir package
+          cp "${source_dir}/module.json" package/
+          for directory in scripts styles lang templates packs assets icons images; do
+            if [ -d "${source_dir}/${directory}" ]; then
+              cp -R "${source_dir}/${directory}" package/
+            fi
+          done
+          find "${source_dir}" -maxdepth 1 -type f -name 'LICENSE*' -exec cp {} package/ \;
+
+          (cd package && zip -qr ../module.zip .)
+          unzip -l module.zip | grep -q 'module.json'
+
+          gh release create "${release_tag}" module.zip "${source_dir}/module.json" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "AMBA Bridge ${version}" \
+            --notes "Automated AMBA Bridge ${version} release."

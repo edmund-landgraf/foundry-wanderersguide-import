@@ -1,0 +1,603 @@
+.amba-bridge-app {
+  padding: 0.5rem 0.75rem;
+}
+
+.amba-bridge-app label {
+  display: block;
+  margin: 0.35rem 0;
+}
+
+.amba-bridge-status {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.chat-message .amba-read-aloud-title,
+.amba-snapshot .amba-read-aloud-title {
+  margin: 0.15rem 0 0.55rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.chat-message .amba-read-aloud-body,
+.amba-snapshot .amba-read-aloud-body {
+  margin: 0;
+  padding: 0.65rem 0.8rem;
+  border-left: 4px solid #5b7f9a;
+  background: rgba(91, 127, 154, 0.14);
+  font-style: italic;
+}
+
+.chat-message .amba-read-aloud-body p,
+.amba-snapshot .amba-read-aloud-body p {
+  margin: 0.35rem 0;
+}
+
+.chat-message .amba-read-aloud-body p:first-child,
+.amba-snapshot .amba-read-aloud-body p:first-child {
+  margin-top: 0;
+}
+
+.chat-message .amba-read-aloud-body p:last-child,
+.amba-snapshot .amba-read-aloud-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Clue/art on pushed read-aloud cards: fixed chat thumbnail; click opens full ImagePopout. */
+.chat-message .amba-read-aloud .amba-chat-image-link,
+.amba-snapshot .amba-read-aloud .amba-chat-image-link {
+  display: block;
+  max-width: 280px;
+  width: fit-content;
+  margin: 0.35rem 0 0.55rem;
+  cursor: zoom-in;
+}
+
+.chat-message .amba-read-aloud .amba-chat-image,
+.amba-snapshot .amba-read-aloud .amba-chat-image {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Syndicated article opened inside Foundry. Classes match the AMBA registry. */
+.amba-synd-window {
+  max-height: calc(100vh - 1rem);
+}
+.amba-synd-window .window-content,
+.amba-synd-window .amba-synd-article {
+  overflow-x: auto;
+  overflow-y: auto;
+}
+.amba-synd-window .amba-synd-article {
+  max-height: calc(100vh - 7rem);
+  padding: 0.75rem 1rem 1.25rem;
+  line-height: 1.45;
+}
+.amba-synd-window .read-aloud,
+.amba-synd-window .readaloud,
+.amba-synd-window .boxed-text {
+  margin: 0.8rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #6ea8a0;
+  background: rgba(110, 168, 160, 0.14);
+  font-style: italic;
+}
+.amba-synd-window .player-handout,
+.amba-synd-window .handout,
+.amba-synd-window .handout-note {
+  margin: 0.8rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #7dcea0;
+  background: rgba(125, 206, 160, 0.12);
+}
+.amba-synd-window .gm-note,
+.amba-synd-window .designer-note,
+.amba-synd-window .sidebar,
+.amba-synd-window .sidebar-note,
+.amba-synd-window .callout {
+  margin: 0.8rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #c4a35a;
+  background: rgba(196, 163, 90, 0.14);
+}
+.amba-synd-window .warning-note,
+.amba-synd-window .danger-note,
+.amba-synd-window .danger-box {
+  margin: 0.8rem 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #d4766a;
+  background: rgba(212, 118, 106, 0.14);
+}
+.amba-synd-window .secret,
+.amba-synd-window .spoiler,
+.amba-synd-window .gm-only {
+  outline: 1px dashed rgba(196, 163, 90, 0.7);
+}
+.amba-synd-window .adventure-facts,
+.amba-synd-window .clue-list,
+.amba-synd-window .key-list,
+.amba-synd-window .objective-list,
+.amba-synd-window .dc-table,
+.amba-synd-window .stat-row,
+.amba-synd-window .check-result {
+  margin: 0.65rem 0;
+}
+.amba-synd-window .check-result + .check-result {
+  margin-top: 0.25rem;
+}
+
+/* Only AMBA-managed RollTable view mode; do not change native edit or other tables. */
+.amba-roll-table-sheet [data-application-part="summary"] {
+  flex: 0 0 auto;
+  height: auto;
+  min-height: 0;
+  padding-block: 0.25rem;
+}
+.amba-roll-table-sheet [data-application-part="summary"].amba-roll-empty-summary {
+  display: none;
+}
+.amba-roll-table-sheet [data-application-part="results"] {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.amba-roll-guidance-button {
+  width: fit-content;
+  margin: 0.25rem 0;
+  padding: 0.3rem 0.65rem;
+  color: #f8fafc;
+  background: #29384b;
+  border: 1px solid #a9bcd4;
+  font-weight: 600;
+}
+.amba-roll-guidance-button:hover, .amba-roll-guidance-button:focus-visible {
+  color: #ffffff;
+  background: #405675;
+  outline: 2px solid #a9bcd4;
+}
+.amba-roll-table-sheet .amba-roll-result-body,
+.chat-message .amba-roll-result-body {
+  color: inherit;
+  opacity: 1;
+  font-size: var(--font-size-14, 14px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+/* Explicit foreground/background pairs keep result prose readable regardless
+ * of the Foundry sheet theme or the PF2e parchment chat background. */
+.amba-roll-table-sheet .amba-roll-result-body {
+  color: #f5f7fa;
+  background: #263240;
+  padding: 0.2rem 0.35rem;
+  border-radius: 3px;
+}
+.chat-message .amba-roll-result-body {
+  color: #18232f;
+  background: #f4f6f8;
+  padding: 0.25rem 0.4rem;
+  border-radius: 3px;
+}
+.amba-roll-table-sheet .amba-roll-result-body a,
+.chat-message .amba-roll-result-body a {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+.amba-roll-table-sheet .amba-roll-result-body a[href^="http"] {
+  color: #b9dcff;
+}
+.chat-message .amba-roll-result-body a[href^="http"] {
+  color: #134c83;
+}
+/* Native content-link chips keep their own paired text/background colors. */
+
+/* GM-only, transient journal narration controls; never persisted into page HTML. */
+button.amba-journal-narration {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  width: 1.65rem;
+  min-width: 1.65rem;
+  height: 1.45rem;
+  margin-inline-start: .45rem;
+  padding: 0;
+  line-height: 1;
+  font-size: .85rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+button.amba-journal-chat-push {
+  margin-inline-start: .25em;
+  border: 0;
+  border-radius: 50%;
+  width: 1.55em;
+  height: 1.55em;
+  padding: 0;
+  color: #fff;
+  background: #2676d8;
+  cursor: pointer;
+  vertical-align: middle;
+}
+button.amba-journal-chat-push:hover:not(:disabled),
+button.amba-journal-chat-push:focus-visible { background: #3e8ff2; }
+button.amba-journal-chat-push:disabled { opacity: .55; cursor: wait; }
+button.amba-journal-narration:hover:not(:disabled),
+button.amba-journal-narration:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+button.amba-journal-narration:disabled { opacity: .45; }
+label.amba-journal-narration-volume {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  margin-inline-start: 0.35em;
+  vertical-align: middle;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+label.amba-journal-narration-volume input[type="range"] {
+  width: 6.5rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: #e2c15a;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* Scene directory header is a wrapping flex row. Extra AMBA buttons were
+   shrinking to a third of the row and wrapping each word onto its own line. */
+.directory .header-actions button[data-amba-publish],
+.directory .header-actions button[data-amba-reconnect],
+.directory .header-actions button[data-amba-archives] {
+  flex: 1 0 100%;
+  white-space: nowrap;
+  height: auto;
+  min-height: var(--button-size, 1.75rem);
+}
+
+/* Letter journals: load the AMBA handwriting faces and beat the sheet's body font. */
+@font-face {
+  font-family: "Homemade Apple";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/homemadeapple/v24/Qw3EZQFXECDrI2q789EKQZJob0x6XHg.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Caveat";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/caveat/v23/Wnz6HAc5bAfYB2Q7ZjYY.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Cedarville Cursive";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/cedarvillecursive/v18/yYL00g_a2veiudhUmxjo5VKkoqA-B_nuIrpw.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Dancing Script";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/dancingscript/v25/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BM1g.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Great Vibes";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN9XFiaQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Allura";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgW.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Sacramento";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sacramento/v17/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Marck Script";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/marckscript/v22/nwpTtK2oNgBA3Or78gapdwuyyCg_.woff2") format("woff2");
+}
+@font-face {
+  font-family: "La Belle Aurore";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/labelleaurore/v23/RrQIbot8-mNYKnGNDkWlocovHeI4HO2E.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nothing You Could Do";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/nothingyoucoulddo/v21/oY1B8fbBpaP5OX3DtrRYf_Q2BPB1SnfZb3OOnVs.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Satisfy";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/satisfy/v22/rP2Hp2yn6lkG50LoCZOIHQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Courgette";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/courgette/v19/wEO_EBrAnc9BLjLQAUk1VvoK.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Indie Flower";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/indieflower/v24/m8JVjfNVeKWVnh3QMuKkFcZVaUuH.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Gloria Hallelujah";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/gloriahallelujah/v24/LYjYdHv3kUk9BMV96EIswT9DIbW-MIS11zM.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Tangerine";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/tangerine/v17/IurY6Y5j_oScZZow4VOxCZZM.woff2") format("woff2");
+}
+
+.journal-entry-content :is(.artifact--letter, .syndication-artifact--letter),
+.journal-entry-content :is(.artifact--letter, .syndication-artifact--letter) :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Homemade Apple", "Segoe Script", cursive !important;
+  font-style: normal !important;
+  color: #4a2c12;
+}
+.journal-entry-content :is(.artifact--letter, .syndication-artifact--letter) :is(h1, h2, h3, .letter-salutation) {
+  color: #5c3310;
+}
+
+.journal-entry-content .artifact-text-font--caveat,
+.journal-entry-content .artifact-text-font--caveat :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Caveat", cursive !important;
+}
+.journal-entry-content .artifact-text-font--casual,
+.journal-entry-content .artifact-text-font--casual :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Cedarville Cursive", cursive !important;
+}
+.journal-entry-content .artifact-text-font--flourish,
+.journal-entry-content .artifact-text-font--flourish :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Dancing Script", cursive !important;
+}
+.journal-entry-content .artifact-text-font--vibes,
+.journal-entry-content .artifact-text-font--vibes :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Great Vibes", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--allura,
+.journal-entry-content .artifact-text-font--allura :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Allura", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--sacramento,
+.journal-entry-content .artifact-text-font--sacramento :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Sacramento", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--marck,
+.journal-entry-content .artifact-text-font--marck :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Marck Script", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--aurore,
+.journal-entry-content .artifact-text-font--aurore :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "La Belle Aurore", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--scrawl,
+.journal-entry-content .artifact-text-font--scrawl :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Nothing You Could Do", cursive !important;
+  font-weight: 400 !important;
+}
+.journal-entry-content .artifact-text-font--satisfy,
+.journal-entry-content .artifact-text-font--satisfy :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Satisfy", cursive !important;
+}
+.journal-entry-content .artifact-text-font--courgette,
+.journal-entry-content .artifact-text-font--courgette :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Courgette", cursive !important;
+}
+.journal-entry-content .artifact-text-font--indie,
+.journal-entry-content .artifact-text-font--indie :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Indie Flower", cursive !important;
+}
+.journal-entry-content .artifact-text-font--gloria,
+.journal-entry-content .artifact-text-font--gloria :is(h1, h2, h3, p, li, .letter-salutation, .letter-closing, .letter-body, .mail-header, .mail-header-line) {
+  font-family: "Gloria Hallelujah", cursive !important;
+}
+
+/* Published journals and player snapshots keep document structure after conversion. */
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document, .artifact) {
+  color: inherit;
+}
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document) :is(h1, h2, h3, h4) {
+  margin: 0.85rem 0 0.4rem;
+  line-height: 1.25;
+}
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document) :is(p, li) {
+  line-height: 1.5;
+}
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document) table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.7rem 0;
+}
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document) :is(th, td) {
+  border: 1px solid rgba(90, 70, 40, 0.28);
+  padding: 0.35rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+.journal-entry-content :is(.amba-journal-document, .amba-snapshot-document) .kicker {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.journal-entry-content .artifact.artifact--clue,
+.amba-snapshot-document .artifact.artifact--clue {
+  display: block;
+  padding: 1.15rem 1.35rem 1.3rem;
+  border: 1px solid #b8b0a0;
+  border-radius: 3px 10px 4px 11px;
+  background: linear-gradient(165deg, #ebe8df 0%, #e0dbd0 48%, #d6cfc2 100%);
+  color: #2c342e;
+  font-family: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+  line-height: 1.55;
+}
+.journal-entry-content .artifact.artifact--letter,
+.amba-snapshot-document .artifact.artifact--letter {
+  display: block;
+  padding: 1.35rem 1.5rem 1.55rem;
+  border: 1px solid #c4a574;
+  border-radius: 2px 14px 3px 12px;
+  background: linear-gradient(165deg, #f4e4c1 0%, #ead2a0 48%, #e0c089 100%);
+  color: #4a2c12;
+}
+.journal-entry-content .artifact.artifact--handout,
+.amba-snapshot-document .artifact.artifact--handout {
+  display: block;
+}
+.journal-entry-content .artifact.artifact--monster_block,
+.amba-snapshot-document .artifact.artifact--monster_block,
+.journal-entry-content .artifact.artifact--item,
+.amba-snapshot-document .artifact.artifact--item,
+.journal-entry-content .artifact.artifact--treasure,
+.amba-snapshot-document .artifact.artifact--treasure {
+  display: block;
+}
+.journal-entry-content .aon-stat-block,
+.amba-snapshot-document .aon-stat-block {
+  margin: 0.75rem 0;
+  border: 2px solid #b88b4c;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f7f2e8;
+  color: #211914;
+}
+.journal-entry-content .aon-stat-block-banner,
+.amba-snapshot-document .aon-stat-block-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  padding: 0.35rem 0.65rem 0.3rem;
+  background: linear-gradient(180deg, #7b321e, #3b170d);
+  border-bottom: 3px solid #b88b4c;
+}
+.journal-entry-content .aon-stat-block-banner h4,
+.amba-snapshot-document .aon-stat-block-banner h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #f7efe2;
+}
+.journal-entry-content .aon-stat-block-body,
+.amba-snapshot-document .aon-stat-block-body {
+  padding: 0.5rem 0.65rem 0.55rem;
+}
+.journal-entry-content .aon-traits,
+.amba-snapshot-document .aon-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0.5rem 0 0.75rem;
+}
+.journal-entry-content .aon-trait,
+.amba-snapshot-document .aon-trait {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border: 2px solid #d5c489;
+  background: #5d0000;
+  color: #fff;
+  font: 700 0.72rem/1.3 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.journal-entry-content .amba-stat-card-portrait,
+.amba-snapshot-document .amba-stat-card-portrait {
+  float: right;
+  width: min(40%, 280px);
+  max-width: 40%;
+  margin: 0 0 0.6rem 0.9rem;
+}
+.journal-entry-content .amba-stat-card-portrait img,
+.amba-snapshot-document .amba-stat-card-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.journal-entry-content .aon-item-block,
+.amba-snapshot-document .aon-item-block {
+  margin: 0.75rem 0;
+  border: 2px solid #a8792a;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #f7f2e8;
+  color: #211914;
+}
+.journal-entry-content .aon-item-block-banner,
+.amba-snapshot-document .aon-item-block-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  padding: 0.55rem 0.85rem;
+  background: rgba(168, 121, 42, 0.1);
+  border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+}
+.journal-entry-content .aon-item-block-banner h4,
+.amba-snapshot-document .aon-item-block-banner h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.journal-entry-content .aon-item-block-body,
+.amba-snapshot-document .aon-item-block-body {
+  padding: 0.5rem 0.65rem 0.55rem;
+}
+.journal-entry-content .aon-item-block .aon-item-block,
+.amba-snapshot-document .aon-item-block .aon-item-block {
+  margin: 0.75rem 0 0;
+  border-color: #c4a574;
+  background: #fbf6ea;
+}
+.journal-entry-content .aon-trait--uncommon,
+.amba-snapshot-document .aon-trait--uncommon { background: #98513d; }
