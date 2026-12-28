@@ -2,11 +2,7 @@
   "id": "amba-bridge",
   "title": "AMBA Bridge",
   "description": "Publishes Adventure Maker By Act adventures into Foundry V14/PF2e and optionally records public combat rolls locally for GM review and explicit WGUI archive submission.",
-<<<<<<< HEAD
   "version": "0.2.30",
-=======
-  "version": "0.2.28",
->>>>>>> origin/main
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -44,9 +40,5 @@
   "socket": true,
   "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
   "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/amba-bridge.json",
-<<<<<<< HEAD
   "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/amba-bridge-v0.2.30/module.zip"
-=======
-  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/amba-bridge-v0.2.28/module.zip"
->>>>>>> origin/main
 }
