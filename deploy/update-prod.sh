@@ -16,7 +16,7 @@ if test -f "$SRC/module.json"; then
 fi
 
 mkdir -p "$DST"
-rsync -a --delete \
+rsync -a --delete --delete-excluded \
   --exclude '.git/' \
   --exclude '.gitignore' \
   --exclude '.github/' \
