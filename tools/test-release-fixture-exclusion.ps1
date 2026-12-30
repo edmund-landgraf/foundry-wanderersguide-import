@@ -11,7 +11,8 @@ try {
     esmodules = @('scripts/runtime.mjs')
     styles = @('styles/runtime.css')
   }
-  $manifest | ConvertTo-Json -Depth 10 | Set-Content (Join-Path $src 'module.json')
+  $utf8 = New-Object System.Text.UTF8Encoding $false
+  [IO.File]::WriteAllText((Join-Path $src 'module.json'), ($manifest | ConvertTo-Json -Depth 10), $utf8)
   $files = @(
     'scripts/runtime.mjs', 'styles/runtime.css', 'assets/example.json',
     'scripts/fixtures/secret.json', 'scripts/fixture/secret.json', 'assets/__fixtures__/secret.json',
