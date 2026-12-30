@@ -47,7 +47,17 @@ function Test-ExcludedReleasePath([string] $RelativePath) {
 $SourceDir = (Resolve-Path $SourceDir).Path
 $mjPath = Join-Path $SourceDir 'module.json'
 if (-not (Test-Path $mjPath)) { throw "No module.json in $SourceDir" }
-$mj = [IO.File]::ReadAllText($mjPath) | ConvertFrom-Json
+# Foundry's JSON.parse rejects a UTF-8 BOM. Strip one if a bump wrote it, and
+# always package/publish module.json as UTF-8 without BOM.
+$mjBytes = [IO.File]::ReadAllBytes($mjPath)
+if ($mjBytes.Length -ge 3 -and $mjBytes[0] -eq 0xEF -and $mjBytes[1] -eq 0xBB -and $mjBytes[2] -eq 0xBF) {
+  Write-Warning "$mjPath starts with a UTF-8 BOM; stripping it from the release zip, release asset, and hosted manifest."
+  $stripped = New-Object byte[] ($mjBytes.Length - 3)
+  [Array]::Copy($mjBytes, 3, $stripped, 0, $stripped.Length)
+  $mjBytes = $stripped
+}
+$mjText = $utf8.GetString($mjBytes)
+$mj = $mjText | ConvertFrom-Json
 
 # --- validate ---
 $tag = "$ModuleId-v$($mj.version)"
@@ -122,10 +132,16 @@ if (Test-Path $zipPath) { Remove-Item $zipPath }
 $zip = [IO.Compression.ZipFile]::Open($zipPath, 'Create')
 try {
   foreach ($f in $files) {
-    [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $SourceDir $f), $f, 'Optimal')
+    if ($f -eq 'module.json') {
+      $entry = $zip.CreateEntry($f, 'Optimal')
+      $stream = $entry.Open()
+      try { $stream.Write($mjBytes, 0, $mjBytes.Length) } finally { $stream.Dispose() }
+    } else {
+      [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, (Join-Path $SourceDir $f), $f, 'Optimal')
+    }
   }
 } finally { $zip.Dispose() }
-Copy-Item $mjPath (Join-Path $outRoot 'module.json') -Force
+[IO.File]::WriteAllBytes((Join-Path $outRoot 'module.json'), $mjBytes)
 
 # --- verify zip layout ---
 $z = [IO.Compression.ZipFile]::OpenRead($zipPath)
@@ -148,7 +164,7 @@ try {
 $hash = (Get-FileHash $zipPath -Algorithm SHA256).Hash.ToLower()
 
 # --- hosted manifest preview ---
-$hosted = [IO.File]::ReadAllText($mjPath)
+$hosted = $mjText
 $previewPath = Join-Path $outRoot "$ModuleId.hosted.json"
 [IO.File]::WriteAllText($previewPath, $hosted, $utf8)
 $hostedTarget = Join-Path $hostRoot "manifests\$ModuleId.json"

@@ -1,4 +1,4 @@
-﻿{
+{
     "id":  "foundry-wanderersguide-import",
     "title":  "Wanderer\u0027s Guide Import",
     "description":  "Import Pathfinder 2e characters from Wanderer\u0027s Guide into Foundry, and (experimental) read player characters back to WGUI through a relay.",
