@@ -115,9 +115,10 @@ npm install   # no runtime dependencies; Node 20+ recommended
 npm test                    # gap-fixture plan/coverage contracts included
 npm run fixtures:ingest-gap # refresh test/fixtures/pcs from local WGUI exports
 npm run golden:update       # regenerate golden PC outputs after an intended mapping change
+npm run golden:ingest-foundry -- path/to/80.foundry.json  # validate a live Foundry capture into fixtures
 ```
 
-Tests cover mapping, golden PC fixtures (`test/fixtures/pcs`, `test/golden`), safe apply/rollback, selections, spells, formulas and custom items. Design notes live in [docs/](docs/) (plan, AMBA reuse plan, class rule registry, compendium match registry, import gaps, resolved/unresolved choices, per-class test notes).
+Tests cover mapping, golden PC fixtures (`test/fixtures/pcs`, `test/golden`), safe apply/rollback, selections, spells, formulas and custom items. Design notes live in [docs/](docs/) (plan, AMBA reuse plan, class rule registry, compendium match registry, import gaps, resolved/unresolved choices, per-class test notes). Adding a golden PC, including **80** and **81**, is documented in [docs/GOLDEN_CAPTURE.md](docs/GOLDEN_CAPTURE.md).
 
 ## Databases and row counts
 

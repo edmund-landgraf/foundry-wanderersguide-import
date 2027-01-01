@@ -1,12 +1,16 @@
-// Golden snapshots of the pure import pipeline for the eight sanitized test PCs (AMBA_REUSE_PLAN gate 1).
+// Golden snapshots of the pure import pipeline for sanitized test PCs (AMBA_REUSE_PLAN gate 1).
 // Regenerate deliberately with `npm run golden:update` and review the diff before committing.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { buildPlan, matchEntries, missReport, wgChoiceHints, spellcastingPlan, diffPlan, parityCheck } from "../../scripts/mapping.js";
 import { diffHtml, parityHtml } from "../../scripts/importer.js";
 import { auditImportCoverage } from "../../scripts/coverage.js";
 import { sluggify } from "../../scripts/mapping.js";
 
-export const PCS = [63, 64, 66, 71, 72, 74, 76, 78];
+export const CORE_PCS = [63, 64, 66, 71, 72, 74, 76, 78];
+/** Summoner / Necromancer: exports exist; .foundry.json must be a live Foundry capture (issue #25). */
+export const PENDING_GOLDEN_IDS = [80, 81];
+const hasFoundry = (id) => existsSync(new URL(`../fixtures/pcs/${id}.foundry.json`, import.meta.url));
+export const PCS = [...CORE_PCS, ...PENDING_GOLDEN_IDS.filter(hasFoundry)];
 const fixture = (name) => JSON.parse(readFileSync(new URL(`../fixtures/pcs/${name}`, import.meta.url)));
 
 export function goldenFor(id) {
