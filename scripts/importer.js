@@ -5,7 +5,8 @@ import { DOMAIN_PROMPT, DEITY_PROMPT } from "./prompt-data.js";
 import { customItemData, customItemsHtml } from "./custom-items.js";
 import { mergeFormulas, assignContainers, formulasHtml } from "./formulas.js";
 import { auditImportCoverage, leftoverValues, CLASS_SUPPORT_NOTE } from "./coverage.js";
-import { unwrapCatalog, CATALOG_NOT_LOADED } from "./match-catalog.js";
+import { unwrapCatalog, CATALOG_NOT_LOADED, loadMatchCatalog } from "./match-catalog.js";
+import { formatFoundryGolden, relevantIndexRows, stringifyFoundryGolden, validateFoundryGolden } from "./golden-capture.js";
 import { findDowntimeActivities } from "./api.js";
 import { appendDefaultExplorationActivities } from "./default-activities.js";
 import { buildPlan, downtimePlanEntries, matchEntries, missReport, sluggify, resolveImageUrl, imageUrlFoundryAccepts, FALLBACK_IMG, wgChoiceHints, matchChoice, choiceNameKeys, defaultFlag, spellcastingPlan, spellSlotWarnings, preparedSlotUpdates, entryKeyFor, diffPlan, parityCheck, normalizeMatchCatalog, selectedKeyAttributeAnswers, familiarNeedsAbilityBrowser, familiarAbilityMinimum, familiarAbilityCount, familiarAbilitiesSatisfied, uniqueFamiliarAbility } from "./mapping.js";
@@ -824,6 +825,43 @@ export function summarizeActor(actor) {
   };
 }
 const findActor = (plan, host) => game.actors.find((a) => a.getFlag(MODULE_ID, "wgId") === plan.wgId && a.getFlag(MODULE_ID, "host") === host);
+
+function actorByWgId(wgId) {
+  const id = Number(wgId);
+  return game.actors.find((a) => a.getFlag(MODULE_ID, "wgId") === id || a.getFlag(MODULE_ID, "wgId") === wgId) ?? null;
+}
+
+/**
+ * Live golden capture for test/fixtures/pcs/<id>.foundry.json.
+ * Requires the WG v4 export (same shape as the sanitized fixture) and an imported actor in this world.
+ * Saves a JSON download; does not synthesize UUIDs.
+ */
+export async function captureGoldenFromWorld(wgId, exp, { matchCatalog = null, download = true } = {}) {
+  if (!exp) throw new Error("captureGoldenFromWorld needs the WG v4 export for this PC");
+  const plan = buildPlan(exp);
+  const catalogInfo = unwrapCatalog(matchCatalog ?? await loadMatchCatalog());
+  const index = await compendiumIndex();
+  const matched = matchEntries(plan.entries, index, { catalog: catalogInfo.catalog });
+  const actorDoc = actorByWgId(wgId) ?? actorByWgId(plan.wgId);
+  if (!actorDoc) throw new Error(`No imported actor with flags.${MODULE_ID}.wgId = ${wgId}. Import the PC first.`);
+  const payload = formatFoundryGolden({
+    index: relevantIndexRows(matched),
+    actor: summarizeActor(actorDoc),
+    foundry: game.release?.version ?? game.version ?? "v14",
+    pf2e: game.system?.version ?? "unknown",
+  });
+  const errors = validateFoundryGolden(payload);
+  if (errors.length) throw new Error(`Golden capture invalid: ${errors.join("; ")}`);
+  if (download && globalThis.document) {
+    const blob = new Blob([stringifyFoundryGolden(payload)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `${wgId}.foundry.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+  return payload;
+}
 
 /** Dry run (PLAN 8): what an import would change. Reads only; nothing is created or written. */
 export async function previewImport(exp, { host, matchCatalog = null, downtimeCatalog = null, api = null } = {}) {

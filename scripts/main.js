@@ -1,5 +1,6 @@
 import { MODULE_ID, DEFAULT_FUNCTIONS_URL } from "./constants.js";
 import { addSheetHeaderButtons, exportHandoffMessage, importLinkedCharacter, openImportDialog } from "./dialog.js";
+import { captureGoldenFromWorld } from "./importer.js";
 import { DEFAULT_RELAY_URL, createRelayLease, foundryCombatPushBody, generateFoundryConnectionCode, getFoundryReadRelayStatus, getFoundryRelaySession, pushFoundryCombat, relayUrlForWorld, runFoundryReadRelay, setFoundryReadRelayStatus, validateReadConfig } from "./foundry-read-relay.js";
 import { assertSecureFunctionsUrl } from "./api.js";
 
@@ -232,6 +233,8 @@ Hooks.once("ready", async () => {
     await game.settings.set(MODULE_ID, "wgServer", "custom");
   }
   console.log(`${MODULE_ID} | ready (server: ${game.settings.get(MODULE_ID, "wgServer")})`);
+  const mod = game.modules.get(MODULE_ID);
+  if (mod) mod.api = { ...(mod.api ?? {}), captureGoldenFromWorld };
   startFoundryReadRelay();
 });
 

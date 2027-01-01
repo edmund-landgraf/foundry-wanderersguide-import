@@ -42,7 +42,7 @@ The next implementation targets are tracked as issues:
 - [#22](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/22): apply the same evidence-backed ChoiceSet approach to Necromancer Clan Weapon, Scholar skill, and Assurance.
 - [#23](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/23): verify or report Necromancer Consume Thrall when the installed PF2e compendium lacks it.
 - [#24](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/24): finish rules checks for Summoner/Necromancer HP, focus pool, proficiency, and spell slots.
-- [#25](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/25): capture Foundry golden fixtures for PCs 80 and 81 (exports are in-repo; `.foundry.json` still needed).
+- [#25](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/25): capture Foundry golden fixtures for PCs 80 and 81 (exports are in-repo; live `.foundry.json` still needed — procedure in [GOLDEN_CAPTURE.md](GOLDEN_CAPTURE.md)).
 - **0.2.0 gap fixtures:** `test/gap-fixtures.test.mjs` covers **34** sanitized WG exports (campaign 42 gap set, including **105**, **106**, **110**, **111**).
 - [#21](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/21): create and idempotently update a linked Summoner eidolon actor after WG exports the eidolon block.
 

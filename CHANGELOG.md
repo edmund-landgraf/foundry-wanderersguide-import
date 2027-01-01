@@ -16,7 +16,7 @@
 
 ### Follow-up
 
-- Golden snapshots for PCs **80** and **81** ([#25](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/25)) — need `.foundry.json` captures from a PF2e world.
+- Golden snapshots for PCs **80** and **81** ([#25](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/25)) — need `.foundry.json` captures from a PF2e world. Capture/ingest procedure: `docs/GOLDEN_CAPTURE.md`; `npm run golden:ingest-foundry`.
 
 ### UI
 
