@@ -7,6 +7,7 @@ import {
   generateFoundryConnectionCode, relayUrlForWorld, HOSTED_RELAY_URL, DEFAULT_RELAY_URL,
   foundryCombatPushBody,
   foundryCombatState,
+  pushFoundryCombat,
 } from "../scripts/foundry-read-relay.js";
 
 const CODE = "random-test-code-0123456789";
@@ -388,6 +389,25 @@ test("a combat push marks hazards and ignores a non-GM or a nameless monster", (
   assert.equal(body.combatants[0].kind, "hazard");
   assert.equal(body.combatants[0].system, undefined);
   assert.equal(foundryCombatPushBody({ user: { isGM: false }, world: { id: "price-of-prophecy-test" } }, { id: "combat9" }), null);
+});
+
+test("pushFoundryCombat posts the combat on the session and fails without one", async () => {
+  const calls = [];
+  const fetchImpl = async (url, init) => {
+    calls.push({ url, init });
+    return { ok: true, json: async () => ({ ok: true, encounterId: 11, message: "Created.", linkedActorIds: ["ACTOR123"] }) };
+  };
+  await assert.rejects(() => pushFoundryCombat({ fetchImpl, relayUrl: "http://127.0.0.1:8787", session: null, body: {} }), /did not answer/);
+  const result = await pushFoundryCombat({
+    fetchImpl,
+    relayUrl: "http://127.0.0.1:8787",
+    session: "opaque-session-0123456789",
+    body: { combatId: "combat1", worldId: "price-of-prophecy-test", combatants: [] },
+  });
+  assert.equal(calls[0].url, "http://127.0.0.1:8787/foundry-relay/v1/push");
+  assert.equal(calls[0].init.headers["X-WGI-Relay-Session"], "opaque-session-0123456789");
+  assert.equal(result.encounterId, 11);
+  assert.deepEqual(result.linkedActorIds, ["ACTOR123"]);
 });
 
 test("queued Sync writes accept only mapped row kinds", () => {
