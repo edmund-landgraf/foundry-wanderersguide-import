@@ -14,6 +14,12 @@ Any other name/format: set it in Game Settings > Configure Settings > Green FVTT
 - `#pause img` src (core default `ui/pause.svg`, from `GamePause._prepareContext`) via the `renderGamePause` hook; green band + caption via CSS.
 - `body.green-fvtt-sheets` class (setting) enables the dark-green PF2e sheet CSS (same rules as sheet-theme-green; disable that module to avoid doubling up).
 
+## Other modules
+These rules stay on the world backdrop, pause icon, and (optional) PF2e sheets. They do not restyle chat, the action HUD, or force-show hidden UI.
+- A GM Panel theme switcher can take the backdrop if this module is disabled, or if it removes `body.green-fvtt`.
+- RNK Chat, Stylish Action HUD, and RNK Hide 'Em keep chat, HUD, and hidden chrome.
+- Sheet-header buttons (Relations Tracker, importer, close) pick up the dark-green header colors when Dark green PF2e sheets is on.
+
 ## Limits
 The Setup / Join (login) screens render before any module loads, so a module cannot change them.
 - Per world: Setup > edit world > "Background Image" sets the Join screen background.

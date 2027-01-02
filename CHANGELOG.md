@@ -21,6 +21,8 @@
 ### UI
 
 - Combat tracker push button row placement and flex layout (commit on `main`).
+- Sheet themes color actor-sheet header buttons (Relations Tracker and other header controls) ([#188](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/188)).
+- Scope green-fvtt and blue-fvtt backdrop/pause rules to their body class so they do not paint chat, HUD, or a GM Panel theme switcher ([#184](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/184)–[#187](https://github.com/edmund-landgraf/foundry-wanderersguide-import/issues/187)).
 
 ## 0.1.9
 

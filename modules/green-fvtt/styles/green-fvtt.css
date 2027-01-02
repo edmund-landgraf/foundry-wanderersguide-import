@@ -35,7 +35,26 @@ body.green-fvtt-sheets .actor.sheet.character section.window-content .crb-style 
 body.green-fvtt-sheets .actor.sheet.character section.window-content .crb-style aside .sidebar .armor-class .shield.hp {
   filter: hue-rotate(130deg) saturate(0.8);
 }
-/* Hard CSS defaults (no JS needed) */
-body.green-fvtt, body { --background-url: url("../assets/forest-bg.webp") !important; }
-#main-background { background-image: url("../assets/forest-bg.webp") !important; background-size: cover !important; background-position: center !important; }
-#pause img { content: url("../assets/d20-green.webp") !important; }
+body.green-fvtt-sheets .actor.sheet .window-header {
+  background: var(--color-pf-primary-darker);
+  color: #e9d7a1;
+  border-bottom-color: var(--color-pf-primary-light);
+}
+body.green-fvtt-sheets .actor.sheet .window-header .header-button,
+body.green-fvtt-sheets .actor.sheet .window-header .header-control,
+body.green-fvtt-sheets .actor.sheet .window-header button {
+  color: #e9d7a1;
+  background: transparent;
+}
+body.green-fvtt-sheets .actor.sheet .window-header .header-button:hover,
+body.green-fvtt-sheets .actor.sheet .window-header .header-control:hover,
+body.green-fvtt-sheets .actor.sheet .window-header button:hover {
+  color: #fff6d8;
+  background: var(--color-pf-primary);
+}
+/* Backdrop and pause only while this module's body class is present. Do not paint
+   chat or HUD, so a GM Panel theme switcher, RNK Chat, Stylish Action HUD, and Hide 'Em
+   can own those surfaces. */
+body.green-fvtt { --background-url: url("../assets/forest-bg.webp") !important; }
+body.green-fvtt #main-background { background-image: url("../assets/forest-bg.webp") !important; background-size: cover !important; background-position: center !important; }
+body.green-fvtt #pause img { content: url("../assets/d20-green.webp") !important; }

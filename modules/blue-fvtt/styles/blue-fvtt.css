@@ -35,10 +35,29 @@ body.blue-fvtt-sheets .actor.sheet.character section.window-content .crb-style a
 body.blue-fvtt-sheets .actor.sheet.character section.window-content .crb-style aside .sidebar .armor-class .shield.hp {
   filter: hue-rotate(220deg) saturate(0.8);
 }
-/* Hard CSS defaults (no JS needed) */
-body.blue-fvtt, body { --background-url: url("../assets/water-sky-bg.webp") !important; }
-#main-background { background-image: url("../assets/water-sky-bg.webp") !important; background-size: cover !important; background-position: center !important; }
-#pause img { content: url("../assets/d20-blue.webp") !important; }
+body.blue-fvtt-sheets .actor.sheet .window-header {
+  background: var(--color-pf-primary-darker);
+  color: #e9d7a1;
+  border-bottom-color: var(--color-pf-primary-light);
+}
+body.blue-fvtt-sheets .actor.sheet .window-header .header-button,
+body.blue-fvtt-sheets .actor.sheet .window-header .header-control,
+body.blue-fvtt-sheets .actor.sheet .window-header button {
+  color: #e9d7a1;
+  background: transparent;
+}
+body.blue-fvtt-sheets .actor.sheet .window-header .header-button:hover,
+body.blue-fvtt-sheets .actor.sheet .window-header .header-control:hover,
+body.blue-fvtt-sheets .actor.sheet .window-header button:hover {
+  color: #fff6d8;
+  background: var(--color-pf-primary);
+}
+/* Backdrop and pause only while this module's body class is present. Do not paint
+   chat or HUD, so a GM Panel theme switcher, RNK Chat, Stylish Action HUD, and Hide 'Em
+   can own those surfaces. */
+body.blue-fvtt { --background-url: url("../assets/water-sky-bg.webp") !important; }
+body.blue-fvtt #main-background { background-image: url("../assets/water-sky-bg.webp") !important; background-size: cover !important; background-position: center !important; }
+body.blue-fvtt #pause img { content: url("../assets/d20-blue.webp") !important; }
 
 /* Foundry v14 game view (body.vtt.game) has no #main-background element: that div only exists in the
    setup/join layout. When no scene is drawn, v14 hides canvas#board (Canvas#drawBlank) and the page

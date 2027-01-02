@@ -31,3 +31,22 @@
 .actor.sheet.character section.window-content .crb-style aside .sidebar .armor-class .shield.hp {
   filter: hue-rotate(130deg) saturate(0.8);
 }
+/* Window-header buttons (Relations Tracker and any other sheet-header control).
+   Leave chat, HUD, and hidden UI alone so RNK Chat, Stylish Action HUD, and Hide 'Em keep those surfaces. */
+.actor.sheet .window-header {
+  background: var(--color-pf-primary-darker);
+  color: #e9d7a1;
+  border-bottom-color: var(--color-pf-primary-light);
+}
+.actor.sheet .window-header .header-button,
+.actor.sheet .window-header .header-control,
+.actor.sheet .window-header button {
+  color: #e9d7a1;
+  background: transparent;
+}
+.actor.sheet .window-header .header-button:hover,
+.actor.sheet .window-header .header-control:hover,
+.actor.sheet .window-header button:hover {
+  color: #fff6d8;
+  background: var(--color-pf-primary);
+}
