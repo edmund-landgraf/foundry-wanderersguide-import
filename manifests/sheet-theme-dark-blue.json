@@ -2,7 +2,7 @@
   "id": "sheet-theme-dark-blue",
   "title": "Sheet Theme: Dark Blue",
   "description": "Recolors the PF2e character sheet from crimson to dark blue.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "Edmund Landgraf"
@@ -25,5 +25,5 @@
   ],
   "url": "https://github.com/edmund-landgraf/foundry-wanderersguide-import",
   "manifest": "https://raw.githubusercontent.com/edmund-landgraf/foundry-wanderersguide-import/main/manifests/sheet-theme-dark-blue.json",
-  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/sheet-theme-dark-blue-v1.0.0/module.zip"
+  "download": "https://github.com/edmund-landgraf/foundry-wanderersguide-import/releases/download/sheet-theme-dark-blue-v1.0.1/module.zip"
 }
